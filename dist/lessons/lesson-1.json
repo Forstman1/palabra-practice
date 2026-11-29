@@ -1,0 +1,281 @@
+{
+  "title": "Lesson 1 · Greetings & introductions",
+  "source": "ELE Actual A1, Lección preparatoria 1, pp. 10–17",
+  "words": [
+    {
+      "word": "hola",
+      "translation": "hello / hi",
+      "hint": "¡Hola, Sami! ¿Qué tal?"
+    },
+    {
+      "word": "buenos días",
+      "translation": "good morning",
+      "hint": "Buenos días, profesora."
+    },
+    {
+      "word": "buenas tardes",
+      "translation": "good afternoon",
+      "hint": "Buenas tardes, señor García."
+    },
+    {
+      "word": "buenas noches",
+      "translation": "good evening / good night",
+      "hint": "Buenas noches, hasta mañana."
+    },
+    {
+      "word": "adiós",
+      "translation": "goodbye / bye",
+      "hint": "Adiós, nos vemos mañana."
+    },
+    {
+      "word": "hasta mañana",
+      "translation": "see you tomorrow",
+      "hint": "Hasta mañana, María."
+    },
+    {
+      "word": "el nombre",
+      "translation": "first name / name",
+      "hint": "Mi nombre es Sami."
+    },
+    {
+      "word": "el apellido",
+      "translation": "surname / last name",
+      "hint": "Mi apellido es Hafid."
+    },
+    {
+      "word": "llamarse",
+      "translation": "to be called",
+      "hint": "Mi amiga quiere llamarse Ana."
+    },
+    {
+      "word": "me llamo",
+      "translation": "my name is",
+      "hint": "Hola, me llamo Sami."
+    },
+    {
+      "word": "te llamas",
+      "translation": "your name is",
+      "hint": "¿Te llamas María?"
+    },
+    {
+      "word": "¿Cómo te llamas?",
+      "translation": "what is your name / what’s your name / what's your name",
+      "hint": "¿Cómo te llamas? — Me llamo Sami."
+    },
+    {
+      "word": "apellidarse",
+      "translation": "to have a surname",
+      "hint": "En español, usamos «apellidarse» para hablar del apellido."
+    },
+    {
+      "word": "me apellido",
+      "translation": "my surname is / my last name is",
+      "hint": "Me apellido Hafid."
+    },
+    {
+      "word": "te apellidas",
+      "translation": "your surname is / your last name is",
+      "hint": "¿Te apellidas García?"
+    },
+    {
+      "word": "¿Cómo te apellidas?",
+      "translation": "what is your surname / what is your last name / what's your surname / what's your last name",
+      "hint": "¿Cómo te apellidas? — Me apellido Hafid."
+    },
+    {
+      "word": "¿Y tú?",
+      "translation": "and you",
+      "hint": "Yo soy de Marruecos. ¿Y tú?"
+    },
+    {
+      "word": "yo",
+      "translation": "I",
+      "hint": "Yo me llamo Sami."
+    },
+    {
+      "word": "tú",
+      "translation": "you",
+      "hint": "Tú te llamas María."
+    },
+    {
+      "word": "¿Cómo?",
+      "translation": "what / how",
+      "hint": "¿Cómo? No entiendo."
+    },
+    {
+      "word": "¿Cómo se escribe?",
+      "translation": "how do you spell it / how is it written",
+      "hint": "¿Cómo se escribe tu apellido?"
+    },
+    {
+      "word": "no entiendo",
+      "translation": "I don't understand / I do not understand",
+      "hint": "No entiendo. ¿Puedes repetir?"
+    },
+    {
+      "word": "¿Puedes repetir, por favor?",
+      "translation": "can you repeat please / can you repeat, please",
+      "hint": "¿Puedes repetir, por favor?"
+    },
+    {
+      "word": "repetir",
+      "translation": "to repeat / repeat",
+      "hint": "¿Puedes repetir tu nombre?"
+    },
+    {
+      "word": "por favor",
+      "translation": "please",
+      "hint": "Habla más despacio, por favor."
+    },
+    {
+      "word": "¿Está bien así?",
+      "translation": "is it right like this / is it okay like this",
+      "hint": "¿Está bien así? — Sí, está bien."
+    },
+    {
+      "word": "sí",
+      "translation": "yes",
+      "hint": "¿Te llamas Sami? — Sí."
+    },
+    {
+      "word": "no",
+      "translation": "no",
+      "hint": "¿Te llamas Juan? — No."
+    },
+    {
+      "word": "bien",
+      "translation": "well / good / fine",
+      "hint": "Estoy bien, gracias."
+    },
+    {
+      "word": "mal",
+      "translation": "badly / wrong",
+      "hint": "Mi nombre está mal escrito."
+    },
+    {
+      "word": "así",
+      "translation": "like this / this way",
+      "hint": "¿Se escribe así?"
+    },
+    {
+      "word": "la letra",
+      "translation": "letter / the letter",
+      "hint": "La letra «a» está en mi nombre."
+    },
+    {
+      "word": "deletrear",
+      "translation": "to spell out / spell out",
+      "hint": "¿Puedes deletrear tu apellido?"
+    },
+    {
+      "word": "escucha",
+      "translation": "listen",
+      "hint": "Escucha al profesor."
+    },
+    {
+      "word": "lee",
+      "translation": "read",
+      "hint": "Lee la palabra en voz alta."
+    },
+    {
+      "word": "escribe",
+      "translation": "write",
+      "hint": "Escribe tu nombre en la pizarra."
+    },
+    {
+      "word": "repite",
+      "translation": "repeat",
+      "hint": "Repite la palabra, por favor."
+    },
+    {
+      "word": "pregunta",
+      "translation": "ask",
+      "hint": "Pregunta a tu compañero."
+    },
+    {
+      "word": "mira",
+      "translation": "look",
+      "hint": "Mira la pizarra."
+    },
+    {
+      "word": "marca",
+      "translation": "mark / tick",
+      "hint": "Marca la respuesta correcta."
+    },
+    {
+      "word": "subraya",
+      "translation": "underline",
+      "hint": "Subraya tu nombre."
+    },
+    {
+      "word": "observa",
+      "translation": "observe / look at",
+      "hint": "Observa el dibujo."
+    },
+    {
+      "word": "habla",
+      "translation": "speak / talk",
+      "hint": "Habla más despacio, por favor."
+    },
+    {
+      "word": "habla con tu compañero",
+      "translation": "speak with your classmate / talk to your classmate",
+      "hint": "Habla con tu compañero de clase."
+    },
+    {
+      "word": "el compañero / la compañera",
+      "translation": "classmate / partner",
+      "hint": "El compañero y la compañera hablan español."
+    },
+    {
+      "word": "el profesor / la profesora",
+      "translation": "teacher",
+      "hint": "El profesor y la profesora saludan a la clase."
+    },
+    {
+      "word": "el español",
+      "translation": "Spanish",
+      "hint": "Aprendo el español en clase."
+    },
+    {
+      "word": "la palabra",
+      "translation": "word / the word",
+      "hint": "¿Cómo se escribe la palabra «hola»?"
+    },
+    {
+      "word": "la lengua",
+      "translation": "language / the language",
+      "hint": "El español es una lengua."
+    },
+    {
+      "word": "el dibujo",
+      "translation": "drawing / picture",
+      "hint": "Mira el dibujo en el libro."
+    },
+    {
+      "word": "la pizarra",
+      "translation": "board / the board",
+      "hint": "Escribe tu nombre en la pizarra."
+    },
+    {
+      "word": "la instrucción",
+      "translation": "instruction",
+      "hint": "Lee la instrucción, por favor."
+    },
+    {
+      "word": "el saludo",
+      "translation": "greeting",
+      "hint": "«Hola» es un saludo."
+    },
+    {
+      "word": "presentarse",
+      "translation": "to introduce oneself / introduce oneself",
+      "hint": "Es importante presentarse en clase."
+    },
+    {
+      "word": "despedirse",
+      "translation": "to say goodbye / say goodbye",
+      "hint": "Es hora de despedirse: ¡adiós!"
+    }
+  ]
+}

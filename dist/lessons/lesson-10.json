@@ -1,0 +1,376 @@
+{
+  "title": "Lesson 10 · Neighborhood and weather",
+  "source": "ELE Actual A1, Lesson 10",
+  "words": [
+    {
+      "word": "el barrio",
+      "translation": "neighborhood / neighbourhood",
+      "hint": "Mi barrio tiene un parque."
+    },
+    {
+      "word": "la calle",
+      "translation": "street",
+      "hint": "Vivo en una calle tranquila."
+    },
+    {
+      "word": "la calle peatonal",
+      "translation": "pedestrian street",
+      "hint": "En la calle peatonal no pasan coches."
+    },
+    {
+      "word": "el parque",
+      "translation": "park",
+      "hint": "Los niños juegan en el parque."
+    },
+    {
+      "word": "la iglesia",
+      "translation": "church",
+      "hint": "La iglesia está en el centro."
+    },
+    {
+      "word": "el colegio",
+      "translation": "school",
+      "hint": "El colegio está cerca de mi casa."
+    },
+    {
+      "word": "la biblioteca",
+      "translation": "library",
+      "hint": "Leo libros en la biblioteca."
+    },
+    {
+      "word": "el hospital",
+      "translation": "hospital",
+      "hint": "El médico trabaja en el hospital."
+    },
+    {
+      "word": "la farmacia",
+      "translation": "pharmacy",
+      "hint": "Compro medicinas en la farmacia."
+    },
+    {
+      "word": "el supermercado",
+      "translation": "supermarket",
+      "hint": "Compro comida en el supermercado."
+    },
+    {
+      "word": "la tienda",
+      "translation": "shop / store",
+      "hint": "La tienda abre a las diez."
+    },
+    {
+      "word": "el centro comercial",
+      "translation": "shopping center / shopping centre",
+      "hint": "Hay muchas tiendas en el centro comercial."
+    },
+    {
+      "word": "el ayuntamiento",
+      "translation": "town hall",
+      "hint": "El ayuntamiento está en la plaza."
+    },
+    {
+      "word": "el aparcamiento",
+      "translation": "parking lot / car park",
+      "hint": "El coche está en el aparcamiento."
+    },
+    {
+      "word": "la estación de metro",
+      "translation": "metro station",
+      "hint": "La estación de metro está cerca."
+    },
+    {
+      "word": "la parada de autobús",
+      "translation": "bus stop",
+      "hint": "Espero el autobús en la parada de autobús."
+    },
+    {
+      "word": "la oficina de información",
+      "translation": "information office",
+      "hint": "Pregunto en la oficina de información."
+    },
+    {
+      "word": "el cajero automático",
+      "translation": "ATM / cash machine",
+      "hint": "Saco dinero del cajero automático."
+    },
+    {
+      "word": "el cine",
+      "translation": "cinema",
+      "hint": "Vamos al cine esta noche."
+    },
+    {
+      "word": "el teatro",
+      "translation": "theater / theatre",
+      "hint": "El teatro está en el centro."
+    },
+    {
+      "word": "el restaurante",
+      "translation": "restaurant",
+      "hint": "Comemos en un restaurante."
+    },
+    {
+      "word": "la hora",
+      "translation": "time / hour",
+      "hint": "¿Sabes la hora?"
+    },
+    {
+      "word": "¿Qué hora es?",
+      "translation": "what time is it",
+      "hint": "¿Qué hora es? — Son las dos."
+    },
+    {
+      "word": "¿A qué hora…?",
+      "translation": "at what time",
+      "hint": "¿A qué hora abre la tienda?"
+    },
+    {
+      "word": "en punto",
+      "translation": "exactly / o'clock",
+      "hint": "La tienda abre a las diez en punto."
+    },
+    {
+      "word": "y media",
+      "translation": "half past",
+      "hint": "Son las dos y media."
+    },
+    {
+      "word": "menos diez",
+      "translation": "ten to",
+      "hint": "Son las tres menos diez."
+    },
+    {
+      "word": "el horario",
+      "translation": "schedule / opening hours",
+      "hint": "Miro el horario de la tienda."
+    },
+    {
+      "word": "abierto / abierta",
+      "translation": "open",
+      "hint": "El museo está abierto y la tienda está abierta."
+    },
+    {
+      "word": "cerrado / cerrada",
+      "translation": "closed",
+      "hint": "El museo está cerrado y la tienda está cerrada."
+    },
+    {
+      "word": "abre",
+      "translation": "it opens",
+      "hint": "La farmacia abre a las nueve."
+    },
+    {
+      "word": "cierra",
+      "translation": "it closes",
+      "hint": "La tienda cierra a las ocho."
+    },
+    {
+      "word": "por la mañana",
+      "translation": "in the morning",
+      "hint": "Trabajo por la mañana."
+    },
+    {
+      "word": "por la tarde",
+      "translation": "in the afternoon",
+      "hint": "Estudio por la tarde."
+    },
+    {
+      "word": "de lunes a viernes",
+      "translation": "from Monday to Friday",
+      "hint": "Trabajo de lunes a viernes."
+    },
+    {
+      "word": "antes",
+      "translation": "before",
+      "hint": "Desayuno antes de trabajar."
+    },
+    {
+      "word": "después",
+      "translation": "after",
+      "hint": "Estudio después del trabajo."
+    },
+    {
+      "word": "lunes",
+      "translation": "Monday",
+      "hint": "El lunes estudio español."
+    },
+    {
+      "word": "martes",
+      "translation": "Tuesday",
+      "hint": "El martes estudio español."
+    },
+    {
+      "word": "miércoles",
+      "translation": "Wednesday",
+      "hint": "El miércoles estudio español."
+    },
+    {
+      "word": "jueves",
+      "translation": "Thursday",
+      "hint": "El jueves estudio español."
+    },
+    {
+      "word": "viernes",
+      "translation": "Friday",
+      "hint": "El viernes estudio español."
+    },
+    {
+      "word": "sábado",
+      "translation": "Saturday",
+      "hint": "El sábado estudio español."
+    },
+    {
+      "word": "domingo",
+      "translation": "Sunday",
+      "hint": "El domingo estudio español."
+    },
+    {
+      "word": "enero",
+      "translation": "January",
+      "hint": "Mi viaje es en enero."
+    },
+    {
+      "word": "febrero",
+      "translation": "February",
+      "hint": "Mi viaje es en febrero."
+    },
+    {
+      "word": "marzo",
+      "translation": "March",
+      "hint": "Mi viaje es en marzo."
+    },
+    {
+      "word": "abril",
+      "translation": "April",
+      "hint": "Mi viaje es en abril."
+    },
+    {
+      "word": "mayo",
+      "translation": "May",
+      "hint": "Mi viaje es en mayo."
+    },
+    {
+      "word": "junio",
+      "translation": "June",
+      "hint": "Mi viaje es en junio."
+    },
+    {
+      "word": "julio",
+      "translation": "July",
+      "hint": "Mi viaje es en julio."
+    },
+    {
+      "word": "agosto",
+      "translation": "August",
+      "hint": "Mi viaje es en agosto."
+    },
+    {
+      "word": "septiembre",
+      "translation": "September",
+      "hint": "Mi viaje es en septiembre."
+    },
+    {
+      "word": "octubre",
+      "translation": "October",
+      "hint": "Mi viaje es en octubre."
+    },
+    {
+      "word": "noviembre",
+      "translation": "November",
+      "hint": "Mi viaje es en noviembre."
+    },
+    {
+      "word": "diciembre",
+      "translation": "December",
+      "hint": "Mi viaje es en diciembre."
+    },
+    {
+      "word": "la primavera",
+      "translation": "spring",
+      "hint": "En primavera hay flores."
+    },
+    {
+      "word": "el verano",
+      "translation": "summer",
+      "hint": "En verano hace calor."
+    },
+    {
+      "word": "el otoño",
+      "translation": "autumn / fall",
+      "hint": "En otoño las hojas cambian de color."
+    },
+    {
+      "word": "el invierno",
+      "translation": "winter",
+      "hint": "En invierno hace frío."
+    },
+    {
+      "word": "el tiempo",
+      "translation": "weather / time",
+      "hint": "Hoy el tiempo es bueno."
+    },
+    {
+      "word": "¿Qué tiempo hace?",
+      "translation": "what's the weather like / what is the weather like",
+      "hint": "¿Qué tiempo hace? — Hace sol."
+    },
+    {
+      "word": "hace calor",
+      "translation": "it's hot / it is hot",
+      "hint": "En verano hace calor."
+    },
+    {
+      "word": "hace frío",
+      "translation": "it's cold / it is cold",
+      "hint": "En invierno hace frío."
+    },
+    {
+      "word": "hace sol",
+      "translation": "it's sunny / it is sunny",
+      "hint": "Hoy hace sol."
+    },
+    {
+      "word": "hace viento",
+      "translation": "it's windy / it is windy",
+      "hint": "En la playa hace viento."
+    },
+    {
+      "word": "hace buen tiempo",
+      "translation": "the weather is good",
+      "hint": "Hoy hace buen tiempo."
+    },
+    {
+      "word": "hace mal tiempo",
+      "translation": "the weather is bad",
+      "hint": "Hoy hace mal tiempo y llueve."
+    },
+    {
+      "word": "llueve",
+      "translation": "it's raining / it is raining",
+      "hint": "Hoy llueve en mi ciudad."
+    },
+    {
+      "word": "nieva",
+      "translation": "it's snowing / it is snowing",
+      "hint": "En invierno nieva en las montañas."
+    },
+    {
+      "word": "está nublado",
+      "translation": "it's cloudy / it is cloudy",
+      "hint": "El cielo está nublado."
+    },
+    {
+      "word": "hay niebla",
+      "translation": "it's foggy / it is foggy",
+      "hint": "Esta mañana hay niebla."
+    },
+    {
+      "word": "el clima",
+      "translation": "climate",
+      "hint": "El clima de esta ciudad es seco."
+    },
+    {
+      "word": "preferido / preferida",
+      "translation": "favorite / favourite",
+      "hint": "Mi mes preferido es mayo y mi estación preferida es la primavera."
+    }
+  ]
+}

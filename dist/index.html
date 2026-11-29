@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#131613">
+  <meta name="description" content="Practice Spanish with an endless deck of flashcards.">
+  <title>Palabra — Spanish flashcards</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./practice.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>palabra<span class="brand-period">.</span></span>
+      </div>
+      <span class="header-caption">Spanish flashcards</span>
+    </div>
+  </header>
+
+  <main class="shell workspace">
+    <header class="study-heading">
+      <div>
+        <h1>Practice</h1>
+        <p class="deck-meta"><span id="deckName">My word list</span><span id="groupRange" hidden></span></p>
+      </div>
+      <button class="button quiet" id="manageWords" type="button">View words <span class="word-count" id="count">0</span></button>
+    </header>
+
+    <details id="setup" class="setup" open>
+      <summary>Practice setup</summary>
+      <div class="setup-fields">
+        <div class="field">
+          <label for="pool">Word pool</label>
+          <select id="pool">
+              <option value="custom">My word list</option>
+              <option value="lesson-1">Lesson 1 · Greetings</option>
+              <option value="lesson-2">Lesson 2 · Origin and languages</option>
+              <option value="lesson-3">Lesson 3 · Personal information</option>
+              <option value="lesson-4">Lesson 4 · Tú or usted?</option>
+              <option value="lesson-5">Lesson 5 · Family</option>
+              <option value="lesson-6">Lesson 6 · Objects and shopping</option>
+              <option value="lesson-7">Lesson 7 · Towns and cities</option>
+              <option value="lesson-8">Lesson 8 · Home and rooms</option>
+              <option value="lesson-9">Lesson 9 · Likes and activities</option>
+              <option value="lesson-10">Lesson 10 · Neighborhood and weather</option>
+              <option value="lesson-11">Lesson 11 · Daily routine</option>
+              <option value="lesson-12">Lesson 12 · The weekend</option>
+              <option value="lesson-13">Lesson 13 · Work and transport</option>
+              <option value="lesson-14">Lesson 14 · Skills and opinions</option>
+              <option value="lesson-15">Optional · Yesterday</option>
+          </select>
+        </div>
+        <form id="lessonOptions" class="group-form" hidden novalidate>
+          <div class="group-fields">
+            <div class="field"><label for="startAt">Start at word</label><input id="startAt" type="number" min="1" value="1" inputmode="numeric"></div>
+            <div class="field"><label for="groupSize">Group size</label><input id="groupSize" type="number" min="1" value="10" inputmode="numeric"></div>
+          </div>
+          <p id="poolInfo" class="meta" aria-live="polite"></p>
+          <button class="button quiet" id="startLesson" type="submit">Start group</button>
+        </form>
+        <p id="poolStatus" class="meta" role="status" hidden></p>
+        <div class="field">
+          <label for="mode">Translate from</label>
+          <select id="mode">
+            <option value="mixed">Both directions</option>
+            <option value="es">Spanish</option>
+            <option value="en">English</option>
+          </select>
+        </div>
+      </div>
+      <div class="setup-footer"><button class="button quiet" id="edit" type="button">Edit my word list</button></div>
+    </details>
+
+    <section class="practice" aria-label="Flashcard practice">
+      <div class="card-stack">
+        <div class="flashcard-stage" id="flashcard">
+          <div class="flashcard-inner">
+            <div class="flashcard-face card-front" id="frontFace">
+              <div class="card-meta"><span id="direction"></span><span id="cardCount"></span></div>
+              <div class="card-content">
+                <p class="card-label" id="frontLabel">Translate this</p>
+                <p class="word" id="word"></p>
+              </div>
+            </div>
+            <div class="flashcard-face card-back" id="backFace" aria-hidden="true">
+              <div class="card-meta"><span id="backDirection"></span><span id="backNumber"></span></div>
+              <div class="card-content">
+                <p class="card-label" id="backLabel"></p>
+                <p class="word" id="backWord"></p>
+                <p class="back-context" id="backContext" hidden></p>
+              </div>
+            </div>
+          </div>
+          <div class="sparks" id="sparks" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <form id="answerForm" class="answer-form" novalidate>
+        <label for="answer">Your translation</label>
+        <div class="answer-row">
+          <input id="answer" placeholder="Type your translation" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-describedby="answerError">
+          <button class="button primary" id="check" type="submit">Check answer</button>
+        </div>
+        <p class="meta error" id="answerError" hidden>Type a translation or show the answer.</p>
+      </form>
+      <div class="answer-actions">
+        <button class="button text-button" id="hintButton" type="button" aria-expanded="false" aria-controls="hintContent" hidden>Show hint</button>
+        <button class="button text-button" id="reveal" type="button">Show answer</button>
+        <div class="hint-content" id="hintContent" hidden><span>In context</span><p id="hintText" lang="es"></p></div>
+        <div class="result-actions" id="resultActions" hidden>
+          <p class="your-answer" id="yourAnswer" hidden></p>
+          <button class="button primary" id="next" type="button">Next word</button>
+        </div>
+      </div>
+      <div class="sr-only" id="announcement" role="status"></div>
+      <div class="session" aria-label="Session progress">
+        <h2>This session</h2>
+        <dl><div><dt>Answered</dt><dd id="attempts">0</dd></div><div><dt>Correct</dt><dd id="correct">0</dd></div></dl>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="modal" aria-labelledby="editTitle">
+    <div class="dialog-body">
+      <h2 id="editTitle">My word list</h2>
+      <p>Enter one pair per line as <strong>Spanish = English</strong>. Use <strong>/</strong> for alternatives and <strong>|</strong> before an optional example.</p>
+      <label class="field" for="list">Word pairs</label>
+      <textarea id="list" spellcheck="false" rows="7" placeholder="hola = hello / hi | Hola, ¿cómo estás?&#10;despacio = slowly"></textarea>
+      <div class="import-section">
+        <label for="jsonFile">Import JSON</label>
+        <input type="file" id="jsonFile" accept=".json,application/json">
+        <details class="json-example"><summary>See JSON format</summary><pre>[
+  {"word": "hola", "translation": "hello", "context": "¡Hola!"}
+]</pre></details>
+      </div>
+      <p id="importStatus" class="meta" role="status" hidden></p>
+      <p class="error" id="error" role="alert" hidden></p>
+    </div>
+    <div class="dialog-actions">
+      <button class="button quiet" id="cancel" type="button">Cancel</button>
+      <button class="button primary" id="save" type="button">Save &amp; start</button>
+    </div>
+  </dialog>
+
+  <dialog id="wordsModal" aria-labelledby="wordsTitle">
+    <div class="dialog-body">
+      <h2 id="wordsTitle">Words in this group</h2>
+      <p class="group-help">Paused words stay in this list and skip practice until you resume them. Changes are saved in this browser.</p>
+      <p id="wordsStatus" role="status"></p>
+      <p id="wordEditStatus" class="sr-only" role="status"></p>
+      <ul class="word-list" id="wordsList"></ul>
+    </div>
+    <div class="dialog-actions">
+      <button class="button primary" id="wordsClose" type="button" autofocus>Done</button>
+    </div>
+  </dialog>
+  <template id="wordEditor">
+    <form class="word-editor">
+      <label class="field">Spanish word or phrase
+        <input name="word" lang="es" autocomplete="off" spellcheck="false" required>
+      </label>
+      <label class="field">English translation
+        <input name="translation" lang="en" autocomplete="off" required>
+      </label>
+      <p class="meta">Use / between accepted translations.</p>
+      <p class="meta error" role="alert" hidden></p>
+      <div class="word-actions">
+        <button class="button quiet" type="button">Cancel</button>
+        <button class="button primary" type="submit">Save changes</button>
+      </div>
+    </form>
+  </template>
+</body>
+</html>

@@ -1,0 +1,246 @@
+{
+  "title": "Lesson 9 · Likes and activities",
+  "source": "ELE Actual A1, Lesson 9",
+  "words": [
+    {
+      "word": "gustar",
+      "translation": "to like",
+      "hint": "El verbo «gustar» expresa una preferencia."
+    },
+    {
+      "word": "me gusta",
+      "translation": "I like",
+      "hint": "Me gusta el fútbol."
+    },
+    {
+      "word": "me gustan",
+      "translation": "I like",
+      "hint": "Me gustan los libros."
+    },
+    {
+      "word": "no me gusta",
+      "translation": "I don't like / I do not like",
+      "hint": "No me gusta el café."
+    },
+    {
+      "word": "no me gustan",
+      "translation": "I don't like / I do not like",
+      "hint": "No me gustan las películas de terror."
+    },
+    {
+      "word": "¿Te gusta…?",
+      "translation": "do you like",
+      "hint": "¿Te gusta la música?"
+    },
+    {
+      "word": "¿Te gustan…?",
+      "translation": "do you like",
+      "hint": "¿Te gustan los conciertos?"
+    },
+    {
+      "word": "me gusta mucho",
+      "translation": "I really like",
+      "hint": "Me gusta mucho viajar."
+    },
+    {
+      "word": "no me gusta nada",
+      "translation": "I don't like it at all / I do not like it at all",
+      "hint": "No me gusta nada correr."
+    },
+    {
+      "word": "encantar",
+      "translation": "to love / to really like",
+      "hint": "El verbo «encantar» expresa que algo gusta mucho."
+    },
+    {
+      "word": "me encanta",
+      "translation": "I love",
+      "hint": "Me encanta el cine."
+    },
+    {
+      "word": "le gusta",
+      "translation": "he likes / she likes",
+      "hint": "A mi hermana le gusta bailar."
+    },
+    {
+      "word": "nos gusta",
+      "translation": "we like",
+      "hint": "Nos gusta viajar en verano."
+    },
+    {
+      "word": "a mí también",
+      "translation": "me too",
+      "hint": "—Me gusta el fútbol. —A mí también."
+    },
+    {
+      "word": "a mí tampoco",
+      "translation": "me neither",
+      "hint": "—No me gusta correr. —A mí tampoco."
+    },
+    {
+      "word": "pero",
+      "translation": "but",
+      "hint": "Me gusta el café, pero no la leche."
+    },
+    {
+      "word": "ni",
+      "translation": "nor / neither",
+      "hint": "No me gusta el café ni el té."
+    },
+    {
+      "word": "¿verdad?",
+      "translation": "right / isn't that so",
+      "hint": "Te gusta el fútbol, ¿verdad?"
+    },
+    {
+      "word": "el gusto",
+      "translation": "taste / preference",
+      "hint": "Cada persona tiene su propio gusto."
+    },
+    {
+      "word": "el tiempo libre",
+      "translation": "free time",
+      "hint": "Leo en mi tiempo libre."
+    },
+    {
+      "word": "el fútbol",
+      "translation": "football / soccer",
+      "hint": "Juego al fútbol con mis amigos."
+    },
+    {
+      "word": "el tenis",
+      "translation": "tennis",
+      "hint": "Me gusta jugar al tenis."
+    },
+    {
+      "word": "el esquí",
+      "translation": "skiing",
+      "hint": "Me gusta el esquí."
+    },
+    {
+      "word": "el baile",
+      "translation": "dancing",
+      "hint": "El baile es divertido."
+    },
+    {
+      "word": "la lectura",
+      "translation": "reading",
+      "hint": "La lectura es mi actividad favorita."
+    },
+    {
+      "word": "el viaje",
+      "translation": "trip / journey",
+      "hint": "El viaje a España es largo."
+    },
+    {
+      "word": "los juegos",
+      "translation": "games",
+      "hint": "Me gustan los juegos de mesa."
+    },
+    {
+      "word": "el teatro",
+      "translation": "theater / theatre",
+      "hint": "Vamos al teatro el sábado."
+    },
+    {
+      "word": "el cine",
+      "translation": "cinema / movies",
+      "hint": "Me gusta el cine español."
+    },
+    {
+      "word": "el concierto",
+      "translation": "concert",
+      "hint": "Vamos a un concierto de música."
+    },
+    {
+      "word": "la película",
+      "translation": "film / movie",
+      "hint": "La película es muy buena."
+    },
+    {
+      "word": "la música",
+      "translation": "music",
+      "hint": "Escucho música en casa."
+    },
+    {
+      "word": "la discoteca",
+      "translation": "nightclub",
+      "hint": "Mis amigos van a la discoteca."
+    },
+    {
+      "word": "la moto",
+      "translation": "motorcycle",
+      "hint": "Mi moto está en el garaje."
+    },
+    {
+      "word": "el coche",
+      "translation": "car",
+      "hint": "El coche está delante de la casa."
+    },
+    {
+      "word": "el ordenador",
+      "translation": "computer",
+      "hint": "Uso el ordenador para estudiar."
+    },
+    {
+      "word": "leer",
+      "translation": "to read / read",
+      "hint": "Me gusta leer libros."
+    },
+    {
+      "word": "bailar",
+      "translation": "to dance / dance",
+      "hint": "A mi amiga le gusta bailar."
+    },
+    {
+      "word": "viajar",
+      "translation": "to travel / travel",
+      "hint": "Queremos viajar a España."
+    },
+    {
+      "word": "correr",
+      "translation": "to run / run",
+      "hint": "Me gusta correr en el parque."
+    },
+    {
+      "word": "hablar",
+      "translation": "to speak / speak",
+      "hint": "Quiero hablar español."
+    },
+    {
+      "word": "escribir",
+      "translation": "to write / write",
+      "hint": "Me gusta escribir cartas."
+    },
+    {
+      "word": "escuchar",
+      "translation": "to listen / listen",
+      "hint": "Me gusta escuchar música."
+    },
+    {
+      "word": "salir",
+      "translation": "to go out / go out",
+      "hint": "Me gusta salir con mis amigos."
+    },
+    {
+      "word": "ir al cine",
+      "translation": "to go to the cinema / go to the cinema",
+      "hint": "Quiero ir al cine este sábado."
+    },
+    {
+      "word": "ir a conciertos",
+      "translation": "to go to concerts / go to concerts",
+      "hint": "Nos gusta ir a conciertos."
+    },
+    {
+      "word": "ver la televisión",
+      "translation": "to watch television / watch television",
+      "hint": "Me gusta ver la televisión por la noche."
+    },
+    {
+      "word": "estar en casa",
+      "translation": "to be at home / be at home",
+      "hint": "Me gusta estar en casa los domingos."
+    }
+  ]
+}

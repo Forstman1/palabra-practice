@@ -1,0 +1,406 @@
+{
+  "title": "Lesson 4 · Tú or usted?",
+  "source": "ELE Actual A1, Lección 4, pp. 38–47",
+  "words": [
+    {
+      "word": "tú",
+      "translation": "you, informal / you",
+      "hint": "¿Tú estudias español?"
+    },
+    {
+      "word": "usted",
+      "translation": "you, formal / you",
+      "hint": "¿Usted trabaja aquí?"
+    },
+    {
+      "word": "¿Qué tal?",
+      "translation": "how are things / how are you",
+      "hint": "Hola, ¿qué tal?"
+    },
+    {
+      "word": "¿Qué tal estás?",
+      "translation": "how are you / how are things",
+      "hint": "Hola, María. ¿Qué tal estás?"
+    },
+    {
+      "word": "¿Qué tal está?",
+      "translation": "how are you / how are things",
+      "hint": "Buenos días, señora. ¿Qué tal está?"
+    },
+    {
+      "word": "estoy bien",
+      "translation": "I'm well / I'm fine / I am well / I am fine",
+      "hint": "Estoy bien, gracias."
+    },
+    {
+      "word": "bien",
+      "translation": "well / fine",
+      "hint": "Estoy bien, gracias."
+    },
+    {
+      "word": "muy bien",
+      "translation": "very well",
+      "hint": "Estoy muy bien hoy."
+    },
+    {
+      "word": "gracias",
+      "translation": "thank you / thanks",
+      "hint": "Muy bien, gracias."
+    },
+    {
+      "word": "¿Y tú?",
+      "translation": "and you",
+      "hint": "Estoy bien. ¿Y tú?"
+    },
+    {
+      "word": "¿Y usted?",
+      "translation": "and you",
+      "hint": "Estoy bien. ¿Y usted?"
+    },
+    {
+      "word": "también",
+      "translation": "also / too",
+      "hint": "Yo también estudio español."
+    },
+    {
+      "word": "muy",
+      "translation": "very",
+      "hint": "Estoy muy bien."
+    },
+    {
+      "word": "mira",
+      "translation": "look",
+      "hint": "Mira, esta es mi amiga."
+    },
+    {
+      "word": "mire",
+      "translation": "look",
+      "hint": "Mire, este es el señor Cortés."
+    },
+    {
+      "word": "le presento a…",
+      "translation": "let me introduce you to",
+      "hint": "Señora, le presento a mi profesora."
+    },
+    {
+      "word": "este es…",
+      "translation": "this is",
+      "hint": "Este es mi amigo Sami."
+    },
+    {
+      "word": "esta es…",
+      "translation": "this is",
+      "hint": "Esta es mi amiga María."
+    },
+    {
+      "word": "encantado",
+      "translation": "nice to meet you",
+      "hint": "Encantado, me llamo Sami."
+    },
+    {
+      "word": "encantada",
+      "translation": "nice to meet you",
+      "hint": "Encantada, me llamo María."
+    },
+    {
+      "word": "mucho gusto",
+      "translation": "nice to meet you",
+      "hint": "Mucho gusto, soy Sami."
+    },
+    {
+      "word": "un amigo mío",
+      "translation": "a friend of mine",
+      "hint": "Este es un amigo mío."
+    },
+    {
+      "word": "una compañera de trabajo",
+      "translation": "a female colleague / a colleague",
+      "hint": "María es una compañera de trabajo."
+    },
+    {
+      "word": "el amigo / la amiga",
+      "translation": "friend",
+      "hint": "El amigo y la amiga hablan."
+    },
+    {
+      "word": "el compañero / la compañera de trabajo",
+      "translation": "colleague",
+      "hint": "Mi compañero de trabajo se llama Luis."
+    },
+    {
+      "word": "el señor",
+      "translation": "Mr / the gentleman",
+      "hint": "El señor Cortés trabaja aquí."
+    },
+    {
+      "word": "la señora",
+      "translation": "Mrs / Ms / the lady",
+      "hint": "La señora García es profesora."
+    },
+    {
+      "word": "la señorita",
+      "translation": "Miss / young lady",
+      "hint": "La señorita López está aquí."
+    },
+    {
+      "word": "señor",
+      "translation": "sir",
+      "hint": "Buenos días, señor."
+    },
+    {
+      "word": "señora",
+      "translation": "madam / ma'am",
+      "hint": "Buenas tardes, señora."
+    },
+    {
+      "word": "señorita",
+      "translation": "miss",
+      "hint": "Perdón, señorita."
+    },
+    {
+      "word": "un momento, por favor",
+      "translation": "one moment please / one moment, please",
+      "hint": "Un momento, por favor."
+    },
+    {
+      "word": "¿El señor Cortés, por favor?",
+      "translation": "may I speak to Mr Cortés please / may I speak to Mr. Cortés, please",
+      "hint": "¿El señor Cortés, por favor? — Un momento."
+    },
+    {
+      "word": "sí, soy yo",
+      "translation": "yes, that's me / yes that is me",
+      "hint": "¿Es usted Sami? — Sí, soy yo."
+    },
+    {
+      "word": "¿Cómo te llamas?",
+      "translation": "what's your name / what is your name",
+      "hint": "¿Cómo te llamas? — Me llamo Sami."
+    },
+    {
+      "word": "¿Cómo se llama?",
+      "translation": "what's your name / what is your name",
+      "hint": "¿Cómo se llama? — Me llamo García."
+    },
+    {
+      "word": "¿De dónde eres?",
+      "translation": "where are you from",
+      "hint": "¿De dónde eres? — De Marruecos."
+    },
+    {
+      "word": "¿De dónde es?",
+      "translation": "where are you from",
+      "hint": "¿De dónde es usted? — De España."
+    },
+    {
+      "word": "¿Dónde vives?",
+      "translation": "where do you live",
+      "hint": "¿Dónde vives? — En Casablanca."
+    },
+    {
+      "word": "¿Dónde vive?",
+      "translation": "where do you live",
+      "hint": "¿Dónde vive usted? — En Madrid."
+    },
+    {
+      "word": "¿Dónde trabajas?",
+      "translation": "where do you work",
+      "hint": "¿Dónde trabajas? — En una tienda."
+    },
+    {
+      "word": "¿Dónde trabaja?",
+      "translation": "where do you work",
+      "hint": "¿Dónde trabaja usted? — En un banco."
+    },
+    {
+      "word": "¿Qué estudias?",
+      "translation": "what do you study",
+      "hint": "¿Qué estudias? — Medicina."
+    },
+    {
+      "word": "¿Qué estudia?",
+      "translation": "what do you study",
+      "hint": "¿Qué estudia usted? — Física."
+    },
+    {
+      "word": "¿Tienes teléfono?",
+      "translation": "do you have a phone",
+      "hint": "¿Tienes teléfono? — Sí."
+    },
+    {
+      "word": "¿Tiene teléfono?",
+      "translation": "do you have a phone",
+      "hint": "¿Tiene teléfono? — Sí."
+    },
+    {
+      "word": "¿Hablas francés?",
+      "translation": "do you speak French",
+      "hint": "¿Hablas francés? — Sí."
+    },
+    {
+      "word": "¿Habla alemán?",
+      "translation": "do you speak German",
+      "hint": "¿Habla alemán? — Un poco."
+    },
+    {
+      "word": "¿Eres estudiante?",
+      "translation": "are you a student",
+      "hint": "¿Eres estudiante? — Sí."
+    },
+    {
+      "word": "¿Es usted médico?",
+      "translation": "are you a doctor",
+      "hint": "¿Es usted médico? — Sí."
+    },
+    {
+      "word": "eres",
+      "translation": "you are",
+      "hint": "Tú eres estudiante."
+    },
+    {
+      "word": "es",
+      "translation": "you are / he is / she is",
+      "hint": "Usted es profesor."
+    },
+    {
+      "word": "estás",
+      "translation": "you are",
+      "hint": "¿Estás bien?"
+    },
+    {
+      "word": "está",
+      "translation": "you are / he is / she is",
+      "hint": "¿Está bien, señora?"
+    },
+    {
+      "word": "te llamas",
+      "translation": "your name is",
+      "hint": "¿Te llamas Sami?"
+    },
+    {
+      "word": "se llama",
+      "translation": "your name is / his name is / her name is",
+      "hint": "¿Cómo se llama usted?"
+    },
+    {
+      "word": "hablas",
+      "translation": "you speak",
+      "hint": "¿Hablas español?"
+    },
+    {
+      "word": "habla",
+      "translation": "you speak / he speaks / she speaks",
+      "hint": "¿Habla usted español?"
+    },
+    {
+      "word": "trabajas",
+      "translation": "you work",
+      "hint": "¿Trabajas aquí?"
+    },
+    {
+      "word": "trabaja",
+      "translation": "you work / he works / she works",
+      "hint": "¿Trabaja usted aquí?"
+    },
+    {
+      "word": "estudias",
+      "translation": "you study",
+      "hint": "¿Estudias medicina?"
+    },
+    {
+      "word": "estudia",
+      "translation": "you study / he studies / she studies",
+      "hint": "¿Estudia usted medicina?"
+    },
+    {
+      "word": "vives",
+      "translation": "you live",
+      "hint": "¿Vives en Madrid?"
+    },
+    {
+      "word": "vive",
+      "translation": "you live / he lives / she lives",
+      "hint": "¿Vive usted en Madrid?"
+    },
+    {
+      "word": "tienes",
+      "translation": "you have",
+      "hint": "¿Tienes móvil?"
+    },
+    {
+      "word": "tiene",
+      "translation": "you have / he has / she has",
+      "hint": "¿Tiene usted móvil?"
+    },
+    {
+      "word": "formal",
+      "translation": "formal",
+      "hint": "«Usted» es formal."
+    },
+    {
+      "word": "informal",
+      "translation": "informal",
+      "hint": "«Tú» es informal."
+    },
+    {
+      "word": "nuevo / nueva",
+      "translation": "new",
+      "hint": "Mi compañero es nuevo y mi compañera es nueva."
+    },
+    {
+      "word": "la persona",
+      "translation": "person",
+      "hint": "María es una persona amable."
+    },
+    {
+      "word": "la fiesta",
+      "translation": "party",
+      "hint": "Estamos en una fiesta."
+    },
+    {
+      "word": "la casa",
+      "translation": "house / home",
+      "hint": "Mi casa está en Madrid."
+    },
+    {
+      "word": "el gimnasio",
+      "translation": "gym",
+      "hint": "Voy al gimnasio."
+    },
+    {
+      "word": "el autobús",
+      "translation": "bus",
+      "hint": "Espero el autobús."
+    },
+    {
+      "word": "la tienda",
+      "translation": "shop / store",
+      "hint": "Trabajo en una tienda."
+    },
+    {
+      "word": "un poco",
+      "translation": "a little",
+      "hint": "Hablo un poco de español."
+    },
+    {
+      "word": "¿no?",
+      "translation": "right / isn't that so",
+      "hint": "Eres de Marruecos, ¿no?"
+    },
+    {
+      "word": "otra vez",
+      "translation": "again",
+      "hint": "¿Puedes repetir otra vez?"
+    },
+    {
+      "word": "el",
+      "translation": "the",
+      "hint": "El amigo de María es Sami."
+    },
+    {
+      "word": "la",
+      "translation": "the",
+      "hint": "La amiga de Sami es María."
+    }
+  ]
+}

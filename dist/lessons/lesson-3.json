@@ -1,0 +1,516 @@
+{
+  "title": "Lesson 3 · Personal information",
+  "source": "ELE Actual A1, Lección 3",
+  "words": [
+    {
+      "word": "¿Qué haces?",
+      "translation": "what do you do",
+      "hint": "¿Qué haces? — Trabajo en una oficina."
+    },
+    {
+      "word": "¿Estudias o trabajas?",
+      "translation": "do you study or work",
+      "hint": "¿Estudias o trabajas? — Estudio."
+    },
+    {
+      "word": "trabajar",
+      "translation": "to work / work",
+      "hint": "Quiero trabajar en un hospital."
+    },
+    {
+      "word": "trabajo",
+      "translation": "I work",
+      "hint": "Trabajo en una oficina."
+    },
+    {
+      "word": "trabajas",
+      "translation": "you work",
+      "hint": "¿Trabajas en Madrid?"
+    },
+    {
+      "word": "trabaja",
+      "translation": "he works / she works",
+      "hint": "Mi hermana trabaja en un banco."
+    },
+    {
+      "word": "¿Dónde trabajas?",
+      "translation": "where do you work",
+      "hint": "¿Dónde trabajas? — En una tienda."
+    },
+    {
+      "word": "estudiar",
+      "translation": "to study / study",
+      "hint": "Me gusta estudiar español."
+    },
+    {
+      "word": "estudio",
+      "translation": "I study",
+      "hint": "Estudio español en casa."
+    },
+    {
+      "word": "estudias",
+      "translation": "you study",
+      "hint": "¿Estudias medicina?"
+    },
+    {
+      "word": "estudia",
+      "translation": "he studies / she studies",
+      "hint": "Mi amigo estudia física."
+    },
+    {
+      "word": "¿Qué estudias?",
+      "translation": "what do you study",
+      "hint": "¿Qué estudias? — Estudio español."
+    },
+    {
+      "word": "el trabajo",
+      "translation": "work / job",
+      "hint": "Mi trabajo está cerca de casa."
+    },
+    {
+      "word": "los estudios",
+      "translation": "studies",
+      "hint": "Mis estudios son importantes para mí."
+    },
+    {
+      "word": "la profesión",
+      "translation": "profession / occupation",
+      "hint": "¿Cuál es tu profesión?"
+    },
+    {
+      "word": "el lugar de trabajo",
+      "translation": "workplace",
+      "hint": "Mi lugar de trabajo es una oficina."
+    },
+    {
+      "word": "el estudiante / la estudiante",
+      "translation": "student",
+      "hint": "El estudiante y la estudiante leen."
+    },
+    {
+      "word": "el médico / la médica",
+      "translation": "doctor",
+      "hint": "El médico y la médica trabajan en el hospital."
+    },
+    {
+      "word": "el profesor / la profesora",
+      "translation": "teacher",
+      "hint": "El profesor y la profesora hablan español."
+    },
+    {
+      "word": "el periodista / la periodista",
+      "translation": "journalist",
+      "hint": "El periodista escribe en el periódico."
+    },
+    {
+      "word": "el camarero / la camarera",
+      "translation": "waiter / waitress",
+      "hint": "La camarera trabaja en un restaurante."
+    },
+    {
+      "word": "el dependiente / la dependienta",
+      "translation": "shop assistant",
+      "hint": "La dependienta trabaja en una tienda."
+    },
+    {
+      "word": "el secretario / la secretaria",
+      "translation": "secretary",
+      "hint": "La secretaria trabaja en una oficina."
+    },
+    {
+      "word": "el abogado / la abogada",
+      "translation": "lawyer",
+      "hint": "La abogada trabaja en una empresa."
+    },
+    {
+      "word": "el ingeniero / la ingeniera",
+      "translation": "engineer",
+      "hint": "El ingeniero trabaja en una empresa."
+    },
+    {
+      "word": "el director / la directora",
+      "translation": "director / manager",
+      "hint": "La directora trabaja en una escuela."
+    },
+    {
+      "word": "soy médico",
+      "translation": "I am a doctor / I'm a doctor",
+      "hint": "Soy médico y trabajo en un hospital."
+    },
+    {
+      "word": "la oficina",
+      "translation": "office",
+      "hint": "Trabajo en una oficina."
+    },
+    {
+      "word": "el hospital",
+      "translation": "hospital",
+      "hint": "La médica trabaja en el hospital."
+    },
+    {
+      "word": "la tienda",
+      "translation": "shop / store",
+      "hint": "Compro leche en la tienda."
+    },
+    {
+      "word": "la escuela",
+      "translation": "school",
+      "hint": "La profesora trabaja en la escuela."
+    },
+    {
+      "word": "el colegio",
+      "translation": "school",
+      "hint": "Mi hija estudia en el colegio."
+    },
+    {
+      "word": "la universidad",
+      "translation": "university",
+      "hint": "Estudio en la universidad."
+    },
+    {
+      "word": "el banco",
+      "translation": "bank",
+      "hint": "Mi hermana trabaja en un banco."
+    },
+    {
+      "word": "el restaurante",
+      "translation": "restaurant",
+      "hint": "Comemos en un restaurante."
+    },
+    {
+      "word": "el bar",
+      "translation": "bar",
+      "hint": "Tomamos café en el bar."
+    },
+    {
+      "word": "el periódico",
+      "translation": "newspaper",
+      "hint": "Leo el periódico por la mañana."
+    },
+    {
+      "word": "la empresa",
+      "translation": "company",
+      "hint": "Trabajo en una empresa."
+    },
+    {
+      "word": "el campo",
+      "translation": "countryside / field",
+      "hint": "Mi abuelo vive en el campo."
+    },
+    {
+      "word": "la medicina",
+      "translation": "medicine",
+      "hint": "Mi hermana estudia medicina."
+    },
+    {
+      "word": "la física",
+      "translation": "physics",
+      "hint": "Estudio física en la universidad."
+    },
+    {
+      "word": "la psicología",
+      "translation": "psychology",
+      "hint": "Ella estudia psicología."
+    },
+    {
+      "word": "vivir",
+      "translation": "to live / live",
+      "hint": "Quiero vivir en España."
+    },
+    {
+      "word": "vivo",
+      "translation": "I live",
+      "hint": "Vivo en Casablanca."
+    },
+    {
+      "word": "vives",
+      "translation": "you live",
+      "hint": "¿Vives en Madrid?"
+    },
+    {
+      "word": "vive",
+      "translation": "he lives / she lives",
+      "hint": "Mi amigo vive en Granada."
+    },
+    {
+      "word": "¿Dónde vives?",
+      "translation": "where do you live",
+      "hint": "¿Dónde vives? — Vivo en Casablanca."
+    },
+    {
+      "word": "la dirección",
+      "translation": "address",
+      "hint": "¿Cuál es tu dirección?"
+    },
+    {
+      "word": "la calle",
+      "translation": "street",
+      "hint": "Vivo en la calle Mayor."
+    },
+    {
+      "word": "la avenida",
+      "translation": "avenue",
+      "hint": "La tienda está en la avenida."
+    },
+    {
+      "word": "la plaza",
+      "translation": "square",
+      "hint": "El café está en la plaza."
+    },
+    {
+      "word": "el paseo",
+      "translation": "avenue / promenade",
+      "hint": "Caminamos por el paseo."
+    },
+    {
+      "word": "el número",
+      "translation": "number",
+      "hint": "Mi casa es el número diez."
+    },
+    {
+      "word": "¿En qué número?",
+      "translation": "at what number",
+      "hint": "¿En qué número vives?"
+    },
+    {
+      "word": "la ciudad",
+      "translation": "city",
+      "hint": "Casablanca es una ciudad."
+    },
+    {
+      "word": "el código postal",
+      "translation": "postal code / postcode / zip code",
+      "hint": "¿Cuál es tu código postal?"
+    },
+    {
+      "word": "el piso",
+      "translation": "floor / apartment",
+      "hint": "Vivo en el segundo piso."
+    },
+    {
+      "word": "el teléfono",
+      "translation": "telephone / phone",
+      "hint": "¿Tienes teléfono?"
+    },
+    {
+      "word": "el número de teléfono",
+      "translation": "phone number",
+      "hint": "Mi número de teléfono es el 123."
+    },
+    {
+      "word": "el móvil",
+      "translation": "mobile phone / cell phone",
+      "hint": "Mi móvil está en casa."
+    },
+    {
+      "word": "el correo electrónico",
+      "translation": "email / electronic mail",
+      "hint": "Escribo un correo electrónico."
+    },
+    {
+      "word": "la dirección de correo electrónico",
+      "translation": "email address",
+      "hint": "¿Cuál es tu dirección de correo electrónico?"
+    },
+    {
+      "word": "los datos personales",
+      "translation": "personal details",
+      "hint": "Escribe tus datos personales."
+    },
+    {
+      "word": "¿Cuál es tu dirección de correo electrónico?",
+      "translation": "what is your email address / what's your email address",
+      "hint": "¿Cuál es tu dirección de correo electrónico?"
+    },
+    {
+      "word": "¿Qué número de teléfono tienes?",
+      "translation": "what is your phone number / what's your phone number",
+      "hint": "¿Qué número de teléfono tienes?"
+    },
+    {
+      "word": "tener",
+      "translation": "to have / have",
+      "hint": "Quiero tener un móvil."
+    },
+    {
+      "word": "tengo",
+      "translation": "I have",
+      "hint": "Tengo un hermano."
+    },
+    {
+      "word": "tienes",
+      "translation": "you have",
+      "hint": "¿Tienes un teléfono?"
+    },
+    {
+      "word": "tiene",
+      "translation": "he has / she has",
+      "hint": "María tiene un móvil."
+    },
+    {
+      "word": "no tengo",
+      "translation": "I don't have / I do not have",
+      "hint": "No tengo coche."
+    },
+    {
+      "word": "¿Tienes móvil?",
+      "translation": "do you have a mobile phone / do you have a cell phone",
+      "hint": "¿Tienes móvil? — Sí, tengo uno."
+    },
+    {
+      "word": "veintiuno",
+      "translation": "twenty-one / twenty one",
+      "hint": "El número es veintiuno."
+    },
+    {
+      "word": "veintidós",
+      "translation": "twenty-two / twenty two",
+      "hint": "El número es veintidós."
+    },
+    {
+      "word": "treinta",
+      "translation": "thirty",
+      "hint": "El número es treinta."
+    },
+    {
+      "word": "cuarenta",
+      "translation": "forty",
+      "hint": "El número es cuarenta."
+    },
+    {
+      "word": "cincuenta",
+      "translation": "fifty",
+      "hint": "El número es cincuenta."
+    },
+    {
+      "word": "sesenta",
+      "translation": "sixty",
+      "hint": "El número es sesenta."
+    },
+    {
+      "word": "setenta",
+      "translation": "seventy",
+      "hint": "El número es setenta."
+    },
+    {
+      "word": "ochenta",
+      "translation": "eighty",
+      "hint": "El número es ochenta."
+    },
+    {
+      "word": "noventa",
+      "translation": "ninety",
+      "hint": "El número es noventa."
+    },
+    {
+      "word": "cien",
+      "translation": "one hundred / a hundred",
+      "hint": "El número es cien."
+    },
+    {
+      "word": "y",
+      "translation": "and",
+      "hint": "Hablo español y francés."
+    },
+    {
+      "word": "treinta y uno",
+      "translation": "thirty-one / thirty one",
+      "hint": "Tengo treinta y un años."
+    },
+    {
+      "word": "cuarenta y dos",
+      "translation": "forty-two / forty two",
+      "hint": "El número de mi casa es cuarenta y dos."
+    },
+    {
+      "word": "primero",
+      "translation": "first",
+      "hint": "Vivo en el primero piso."
+    },
+    {
+      "word": "segundo",
+      "translation": "second",
+      "hint": "Vivo en el segundo piso."
+    },
+    {
+      "word": "tercero",
+      "translation": "third",
+      "hint": "Vivo en el tercero piso."
+    },
+    {
+      "word": "cuarto",
+      "translation": "fourth",
+      "hint": "Vivo en el cuarto piso."
+    },
+    {
+      "word": "quinto",
+      "translation": "fifth",
+      "hint": "Vivo en el quinto piso."
+    },
+    {
+      "word": "sexto",
+      "translation": "sixth",
+      "hint": "Vivo en el sexto piso."
+    },
+    {
+      "word": "séptimo",
+      "translation": "seventh",
+      "hint": "Vivo en el séptimo piso."
+    },
+    {
+      "word": "octavo",
+      "translation": "eighth",
+      "hint": "Vivo en el octavo piso."
+    },
+    {
+      "word": "noveno",
+      "translation": "ninth",
+      "hint": "Vivo en el noveno piso."
+    },
+    {
+      "word": "décimo",
+      "translation": "tenth",
+      "hint": "Vivo en el décimo piso."
+    },
+    {
+      "word": "qué",
+      "translation": "what",
+      "hint": "¿Qué estudias?"
+    },
+    {
+      "word": "cuál",
+      "translation": "which / what",
+      "hint": "¿Cuál es tu nombre?"
+    },
+    {
+      "word": "dónde",
+      "translation": "where",
+      "hint": "¿Dónde trabajas?"
+    },
+    {
+      "word": "en",
+      "translation": "in / at",
+      "hint": "Trabajo en una oficina."
+    },
+    {
+      "word": "un",
+      "translation": "a / an",
+      "hint": "Tengo un hermano."
+    },
+    {
+      "word": "una",
+      "translation": "a / an",
+      "hint": "Tengo una hermana."
+    },
+    {
+      "word": "o",
+      "translation": "or",
+      "hint": "¿Estudias o trabajas?"
+    },
+    {
+      "word": "pero",
+      "translation": "but",
+      "hint": "Hablo francés, pero no alemán."
+    }
+  ]
+}

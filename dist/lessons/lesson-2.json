@@ -1,0 +1,406 @@
+{
+  "title": "Lesson 2 · Origin and languages",
+  "source": "ELE Actual A1, lección preparatoria 2, pp. 18–27",
+  "words": [
+    {
+      "word": "¿De dónde eres?",
+      "translation": "where are you from",
+      "hint": "¿De dónde eres? — Soy de Marruecos."
+    },
+    {
+      "word": "¿De dónde es?",
+      "translation": "where is he from / where is she from / where are you from",
+      "hint": "¿De dónde es usted? — Soy de España."
+    },
+    {
+      "word": "de",
+      "translation": "from / of",
+      "hint": "Soy de Marruecos."
+    },
+    {
+      "word": "dónde",
+      "translation": "where",
+      "hint": "¿Dónde está María?"
+    },
+    {
+      "word": "ser",
+      "translation": "to be",
+      "hint": "Quiero ser profesor."
+    },
+    {
+      "word": "soy",
+      "translation": "I am",
+      "hint": "Soy de Casablanca."
+    },
+    {
+      "word": "eres",
+      "translation": "you are",
+      "hint": "¿Eres de España?"
+    },
+    {
+      "word": "es",
+      "translation": "he is / she is / it is",
+      "hint": "Ella es marroquí."
+    },
+    {
+      "word": "él",
+      "translation": "he",
+      "hint": "Él habla español."
+    },
+    {
+      "word": "ella",
+      "translation": "she",
+      "hint": "Ella es de Madrid."
+    },
+    {
+      "word": "Marruecos",
+      "translation": "Morocco",
+      "hint": "Marruecos está en África."
+    },
+    {
+      "word": "marroquí",
+      "translation": "Moroccan",
+      "hint": "Soy marroquí y vivo en Casablanca."
+    },
+    {
+      "word": "España",
+      "translation": "Spain",
+      "hint": "España está en Europa."
+    },
+    {
+      "word": "español",
+      "translation": "Spanish",
+      "hint": "Mi amigo es español."
+    },
+    {
+      "word": "española",
+      "translation": "Spanish",
+      "hint": "Mi amiga es española."
+    },
+    {
+      "word": "el país",
+      "translation": "country / the country",
+      "hint": "Marruecos es un país."
+    },
+    {
+      "word": "la nacionalidad",
+      "translation": "nationality / the nationality",
+      "hint": "Mi nacionalidad es marroquí."
+    },
+    {
+      "word": "la lengua",
+      "translation": "language / the language",
+      "hint": "El español es una lengua."
+    },
+    {
+      "word": "hablar",
+      "translation": "to speak / speak",
+      "hint": "Quiero hablar español."
+    },
+    {
+      "word": "hablo",
+      "translation": "I speak",
+      "hint": "Hablo árabe y francés."
+    },
+    {
+      "word": "hablas",
+      "translation": "you speak",
+      "hint": "¿Hablas español?"
+    },
+    {
+      "word": "habla",
+      "translation": "he speaks / she speaks",
+      "hint": "Ella habla francés."
+    },
+    {
+      "word": "¿Qué lenguas hablas?",
+      "translation": "what languages do you speak",
+      "hint": "¿Qué lenguas hablas? — Hablo árabe."
+    },
+    {
+      "word": "¿Qué lengua se habla en…?",
+      "translation": "what language is spoken in",
+      "hint": "¿Qué lengua se habla en España?"
+    },
+    {
+      "word": "se habla",
+      "translation": "is spoken / people speak",
+      "hint": "En España se habla español."
+    },
+    {
+      "word": "el español / el castellano",
+      "translation": "Spanish",
+      "hint": "El español también se llama castellano."
+    },
+    {
+      "word": "el inglés",
+      "translation": "English",
+      "hint": "Estudio el inglés en casa."
+    },
+    {
+      "word": "el francés",
+      "translation": "French",
+      "hint": "Mi amigo habla el francés."
+    },
+    {
+      "word": "el alemán",
+      "translation": "German",
+      "hint": "Aprendo el alemán en clase."
+    },
+    {
+      "word": "el catalán",
+      "translation": "Catalan",
+      "hint": "El catalán se habla en Cataluña."
+    },
+    {
+      "word": "el gallego",
+      "translation": "Galician",
+      "hint": "El gallego se habla en Galicia."
+    },
+    {
+      "word": "el vasco",
+      "translation": "Basque",
+      "hint": "El vasco se habla en el País Vasco."
+    },
+    {
+      "word": "no sé",
+      "translation": "I don't know / I do not know",
+      "hint": "No sé la respuesta."
+    },
+    {
+      "word": "sé",
+      "translation": "I know",
+      "hint": "Sé hablar francés."
+    },
+    {
+      "word": "¿Cómo se dice…?",
+      "translation": "how do you say",
+      "hint": "¿Cómo se dice «hello» en español?"
+    },
+    {
+      "word": "se dice…",
+      "translation": "it is said / you say",
+      "hint": "En español se dice «hola»."
+    },
+    {
+      "word": "¿Cómo se dice esto?",
+      "translation": "how do you say this",
+      "hint": "¿Cómo se dice esto en español?"
+    },
+    {
+      "word": "esto",
+      "translation": "this",
+      "hint": "¿Cómo se escribe esto?"
+    },
+    {
+      "word": "en",
+      "translation": "in",
+      "hint": "Vivo en Casablanca."
+    },
+    {
+      "word": "más",
+      "translation": "more",
+      "hint": "Habla más despacio."
+    },
+    {
+      "word": "menos",
+      "translation": "less",
+      "hint": "Quiero menos café, por favor."
+    },
+    {
+      "word": "despacio",
+      "translation": "slowly",
+      "hint": "Habla despacio, por favor."
+    },
+    {
+      "word": "más despacio, por favor",
+      "translation": "more slowly please / more slowly, please",
+      "hint": "Más despacio, por favor."
+    },
+    {
+      "word": "más alto, por favor",
+      "translation": "louder please / louder, please",
+      "hint": "Más alto, por favor. No oigo bien."
+    },
+    {
+      "word": "¿Cómo se escribe?",
+      "translation": "how do you spell it / how is it written",
+      "hint": "¿Cómo se escribe tu nombre?"
+    },
+    {
+      "word": "por favor",
+      "translation": "please",
+      "hint": "Un café, por favor."
+    },
+    {
+      "word": "cero",
+      "translation": "zero",
+      "hint": "El número es cero."
+    },
+    {
+      "word": "uno",
+      "translation": "one",
+      "hint": "El número es uno."
+    },
+    {
+      "word": "dos",
+      "translation": "two",
+      "hint": "El número es dos."
+    },
+    {
+      "word": "tres",
+      "translation": "three",
+      "hint": "El número es tres."
+    },
+    {
+      "word": "cuatro",
+      "translation": "four",
+      "hint": "El número es cuatro."
+    },
+    {
+      "word": "cinco",
+      "translation": "five",
+      "hint": "El número es cinco."
+    },
+    {
+      "word": "seis",
+      "translation": "six",
+      "hint": "El número es seis."
+    },
+    {
+      "word": "siete",
+      "translation": "seven",
+      "hint": "El número es siete."
+    },
+    {
+      "word": "ocho",
+      "translation": "eight",
+      "hint": "El número es ocho."
+    },
+    {
+      "word": "nueve",
+      "translation": "nine",
+      "hint": "El número es nueve."
+    },
+    {
+      "word": "diez",
+      "translation": "ten",
+      "hint": "El número es diez."
+    },
+    {
+      "word": "once",
+      "translation": "eleven",
+      "hint": "El número es once."
+    },
+    {
+      "word": "doce",
+      "translation": "twelve",
+      "hint": "El número es doce."
+    },
+    {
+      "word": "trece",
+      "translation": "thirteen",
+      "hint": "El número es trece."
+    },
+    {
+      "word": "catorce",
+      "translation": "fourteen",
+      "hint": "El número es catorce."
+    },
+    {
+      "word": "quince",
+      "translation": "fifteen",
+      "hint": "El número es quince."
+    },
+    {
+      "word": "dieciséis",
+      "translation": "sixteen",
+      "hint": "El número es dieciséis."
+    },
+    {
+      "word": "diecisiete",
+      "translation": "seventeen",
+      "hint": "El número es diecisiete."
+    },
+    {
+      "word": "dieciocho",
+      "translation": "eighteen",
+      "hint": "El número es dieciocho."
+    },
+    {
+      "word": "diecinueve",
+      "translation": "nineteen",
+      "hint": "El número es diecinueve."
+    },
+    {
+      "word": "veinte",
+      "translation": "twenty",
+      "hint": "El número es veinte."
+    },
+    {
+      "word": "agua",
+      "translation": "water",
+      "hint": "Un vaso de agua, por favor."
+    },
+    {
+      "word": "café",
+      "translation": "coffee",
+      "hint": "Quiero un café, por favor."
+    },
+    {
+      "word": "leche",
+      "translation": "milk",
+      "hint": "La leche está fría."
+    },
+    {
+      "word": "café con leche",
+      "translation": "coffee with milk",
+      "hint": "Un café con leche, por favor."
+    },
+    {
+      "word": "cerveza",
+      "translation": "beer",
+      "hint": "Quiero una cerveza."
+    },
+    {
+      "word": "vino",
+      "translation": "wine",
+      "hint": "Una copa de vino, por favor."
+    },
+    {
+      "word": "bocadillo",
+      "translation": "sandwich",
+      "hint": "Quiero un bocadillo."
+    },
+    {
+      "word": "habitación",
+      "translation": "room",
+      "hint": "La habitación está en el segundo piso."
+    },
+    {
+      "word": "gracias",
+      "translation": "thank you / thanks",
+      "hint": "Gracias por tu ayuda."
+    },
+    {
+      "word": "perdón",
+      "translation": "sorry / excuse me",
+      "hint": "Perdón, ¿dónde está la estación?"
+    },
+    {
+      "word": "¿Cuánto es?",
+      "translation": "how much is it",
+      "hint": "¿Cuánto es? — Son cinco euros."
+    },
+    {
+      "word": "verdadero",
+      "translation": "true",
+      "hint": "La respuesta es verdadero."
+    },
+    {
+      "word": "falso",
+      "translation": "false",
+      "hint": "La respuesta es falso."
+    }
+  ]
+}

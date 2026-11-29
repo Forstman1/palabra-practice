@@ -1,0 +1,386 @@
+{
+  "title": "Lesson 7 · Towns and cities",
+  "source": "ELE Actual A1, Lesson 7",
+  "words": [
+    {
+      "word": "el pueblo",
+      "translation": "town / village",
+      "hint": "Mi abuelo vive en un pueblo pequeño."
+    },
+    {
+      "word": "la ciudad",
+      "translation": "city",
+      "hint": "Casablanca es una ciudad grande."
+    },
+    {
+      "word": "la capital",
+      "translation": "capital city nel país|country",
+      "hint": "Madrid es la capital de España."
+    },
+    {
+      "word": "el habitante",
+      "translation": "inhabitant",
+      "hint": "Cada habitante vive en la ciudad."
+    },
+    {
+      "word": "la población",
+      "translation": "population / town",
+      "hint": "La población de este pueblo es pequeña."
+    },
+    {
+      "word": "el mapa",
+      "translation": "map",
+      "hint": "Busco la ciudad en el mapa."
+    },
+    {
+      "word": "la costa",
+      "translation": "coast",
+      "hint": "Casablanca está en la costa."
+    },
+    {
+      "word": "la playa",
+      "translation": "beach",
+      "hint": "Vamos a la playa en verano."
+    },
+    {
+      "word": "el puerto",
+      "translation": "port",
+      "hint": "El puerto está cerca del centro."
+    },
+    {
+      "word": "la isla",
+      "translation": "island",
+      "hint": "Mallorca es una isla."
+    },
+    {
+      "word": "el río",
+      "translation": "river",
+      "hint": "El río pasa por la ciudad."
+    },
+    {
+      "word": "el océano",
+      "translation": "ocean",
+      "hint": "El océano está al oeste de Marruecos."
+    },
+    {
+      "word": "el desierto",
+      "translation": "desert",
+      "hint": "El desierto es muy grande."
+    },
+    {
+      "word": "el bosque",
+      "translation": "forest",
+      "hint": "Hay árboles en el bosque."
+    },
+    {
+      "word": "el parque",
+      "translation": "park",
+      "hint": "Paseamos por el parque."
+    },
+    {
+      "word": "el museo",
+      "translation": "museum",
+      "hint": "Visitamos el museo de la ciudad."
+    },
+    {
+      "word": "el monumento",
+      "translation": "monument",
+      "hint": "Este monumento es antiguo."
+    },
+    {
+      "word": "¿Dónde está?",
+      "translation": "where is it",
+      "hint": "¿Dónde está el museo?"
+    },
+    {
+      "word": "está",
+      "translation": "it is",
+      "hint": "El museo está en el centro."
+    },
+    {
+      "word": "el norte",
+      "translation": "north",
+      "hint": "Tánger está en el norte de Marruecos."
+    },
+    {
+      "word": "el sur",
+      "translation": "south",
+      "hint": "Agadir está al sur de Casablanca."
+    },
+    {
+      "word": "el este",
+      "translation": "east",
+      "hint": "Oujda está en el este de Marruecos."
+    },
+    {
+      "word": "el oeste",
+      "translation": "west",
+      "hint": "El océano está al oeste de Marruecos."
+    },
+    {
+      "word": "el noreste",
+      "translation": "northeast",
+      "hint": "Oujda está en el noreste de Marruecos."
+    },
+    {
+      "word": "el noroeste",
+      "translation": "northwest",
+      "hint": "Tánger está en el noroeste de Marruecos."
+    },
+    {
+      "word": "el sureste",
+      "translation": "southeast",
+      "hint": "Errachidia está en el sureste de Marruecos."
+    },
+    {
+      "word": "el suroeste",
+      "translation": "southwest",
+      "hint": "Agadir está en el suroeste de Marruecos."
+    },
+    {
+      "word": "el centro",
+      "translation": "center / centre",
+      "hint": "La tienda está en el centro."
+    },
+    {
+      "word": "cerca de",
+      "translation": "near / close to",
+      "hint": "La playa está cerca del puerto."
+    },
+    {
+      "word": "lejos de",
+      "translation": "far from",
+      "hint": "El desierto está lejos de esta ciudad."
+    },
+    {
+      "word": "entre",
+      "translation": "between",
+      "hint": "El parque está entre el museo y la estación."
+    },
+    {
+      "word": "en la costa",
+      "translation": "on the coast",
+      "hint": "Casablanca está en la costa."
+    },
+    {
+      "word": "en el norte",
+      "translation": "in the north",
+      "hint": "Tánger está en el norte."
+    },
+    {
+      "word": "al sur de",
+      "translation": "south of",
+      "hint": "Agadir está al sur de Casablanca."
+    },
+    {
+      "word": "grande",
+      "translation": "big / large",
+      "hint": "Casablanca es una ciudad grande."
+    },
+    {
+      "word": "pequeño / pequeña",
+      "translation": "small",
+      "hint": "El pueblo es pequeño y la ciudad es pequeña."
+    },
+    {
+      "word": "bonito / bonita",
+      "translation": "beautiful / pretty",
+      "hint": "El parque es bonito y la playa es bonita."
+    },
+    {
+      "word": "tranquilo / tranquila",
+      "translation": "quiet / calm",
+      "hint": "El pueblo es tranquilo y la playa es tranquila."
+    },
+    {
+      "word": "moderno / moderna",
+      "translation": "modern",
+      "hint": "El museo es moderno y la estación es moderna."
+    },
+    {
+      "word": "antiguo / antigua",
+      "translation": "old / ancient",
+      "hint": "El edificio es antiguo y la iglesia es antigua."
+    },
+    {
+      "word": "importante",
+      "translation": "important",
+      "hint": "El puerto es importante para la ciudad."
+    },
+    {
+      "word": "famoso / famosa",
+      "translation": "famous",
+      "hint": "El museo es famoso y la playa es famosa."
+    },
+    {
+      "word": "turístico / turística",
+      "translation": "touristy",
+      "hint": "El centro es turístico y la zona es turística."
+    },
+    {
+      "word": "dinámico / dinámica",
+      "translation": "dynamic",
+      "hint": "El barrio es dinámico y la ciudad es dinámica."
+    },
+    {
+      "word": "aburrido / aburrida",
+      "translation": "boring",
+      "hint": "El pueblo es aburrido y la ciudad es aburrida."
+    },
+    {
+      "word": "muchos / muchas",
+      "translation": "many / a lot of",
+      "hint": "Hay muchos museos y muchas tiendas."
+    },
+    {
+      "word": "¿Cómo es?",
+      "translation": "what is it like",
+      "hint": "¿Cómo es tu ciudad? — Es grande."
+    },
+    {
+      "word": "tiene",
+      "translation": "it has",
+      "hint": "Mi ciudad tiene un museo."
+    },
+    {
+      "word": "porque",
+      "translation": "because",
+      "hint": "Me gusta la ciudad porque es tranquila."
+    },
+    {
+      "word": "por",
+      "translation": "for / because of",
+      "hint": "Paseamos por el parque."
+    },
+    {
+      "word": "es famoso por…",
+      "translation": "it is famous for",
+      "hint": "Granada es famosa por la Alhambra."
+    },
+    {
+      "word": "¿Cuál es la capital de…?",
+      "translation": "what is the capital of",
+      "hint": "¿Cuál es la capital de España? — Madrid."
+    },
+    {
+      "word": "¿Cuántos habitantes tiene?",
+      "translation": "how many inhabitants does it have",
+      "hint": "¿Cuántos habitantes tiene el pueblo?"
+    },
+    {
+      "word": "más de",
+      "translation": "more than",
+      "hint": "Este pueblo tiene más de mil habitantes."
+    },
+    {
+      "word": "menos de",
+      "translation": "fewer than / less than",
+      "hint": "Este pueblo tiene menos de mil habitantes."
+    },
+    {
+      "word": "casi",
+      "translation": "almost",
+      "hint": "La ciudad tiene casi un millón de habitantes."
+    },
+    {
+      "word": "aproximadamente",
+      "translation": "approximately",
+      "hint": "El pueblo tiene aproximadamente mil habitantes."
+    },
+    {
+      "word": "cien mil",
+      "translation": "one hundred thousand",
+      "hint": "La ciudad tiene cien mil habitantes."
+    },
+    {
+      "word": "un millón",
+      "translation": "one million",
+      "hint": "La ciudad tiene un millón de habitantes."
+    },
+    {
+      "word": "dos millones",
+      "translation": "two million",
+      "hint": "La ciudad tiene dos millones de habitantes."
+    },
+    {
+      "word": "medio millón",
+      "translation": "half a million",
+      "hint": "La ciudad tiene medio millón de habitantes."
+    },
+    {
+      "word": "la región",
+      "translation": "region",
+      "hint": "Andalucía es una región de España."
+    },
+    {
+      "word": "el mar",
+      "translation": "sea",
+      "hint": "El mar está cerca de la ciudad."
+    },
+    {
+      "word": "la cordillera",
+      "translation": "mountain range",
+      "hint": "El Atlas es una cordillera."
+    },
+    {
+      "word": "la geografía",
+      "translation": "geography",
+      "hint": "Estudio geografía en la escuela."
+    },
+    {
+      "word": "la situación",
+      "translation": "location / situation",
+      "hint": "La situación del museo es buena: está en el centro."
+    },
+    {
+      "word": "la situación geográfica",
+      "translation": "geographical location",
+      "hint": "La situación geográfica de Tánger es interesante."
+    },
+    {
+      "word": "el recuerdo",
+      "translation": "souvenir / memory",
+      "hint": "Compro un recuerdo en el mercado."
+    },
+    {
+      "word": "histórico / histórica",
+      "translation": "historic",
+      "hint": "El centro histórico y la ciudad histórica son bonitos."
+    },
+    {
+      "word": "industrial",
+      "translation": "industrial",
+      "hint": "Esta es una ciudad industrial."
+    },
+    {
+      "word": "el mundo",
+      "translation": "world",
+      "hint": "Hay muchas ciudades en el mundo."
+    },
+    {
+      "word": "¿Por qué?",
+      "translation": "why",
+      "hint": "¿Por qué estudias español?"
+    },
+    {
+      "word": "¿Por qué vives en este pueblo?",
+      "translation": "why do you live in this town",
+      "hint": "¿Por qué vives en este pueblo? — Porque es tranquilo."
+    },
+    {
+      "word": "unos / unas",
+      "translation": "approximately / about",
+      "hint": "El pueblo tiene unos mil habitantes."
+    },
+    {
+      "word": "un millón y medio",
+      "translation": "one and a half million",
+      "hint": "La ciudad tiene un millón y medio de habitantes."
+    },
+    {
+      "word": "doscientos mil",
+      "translation": "two hundred thousand",
+      "hint": "La ciudad tiene doscientos mil habitantes."
+    }
+  ]
+}

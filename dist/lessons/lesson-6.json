@@ -1,0 +1,396 @@
+{
+  "title": "Lesson 6 · Objects and shopping",
+  "source": "ELE Actual A1, Lesson 6",
+  "words": [
+    {
+      "word": "el objeto",
+      "translation": "object",
+      "hint": "¿Qué es este objeto?"
+    },
+    {
+      "word": "el ordenador",
+      "translation": "computer",
+      "hint": "Mi ordenador está en la mesa."
+    },
+    {
+      "word": "el teléfono móvil",
+      "translation": "mobile phone / cell phone",
+      "hint": "Mi teléfono móvil está en el bolso."
+    },
+    {
+      "word": "el libro",
+      "translation": "book",
+      "hint": "Leo un libro en casa."
+    },
+    {
+      "word": "el cuaderno",
+      "translation": "notebook",
+      "hint": "Escribo en mi cuaderno."
+    },
+    {
+      "word": "el diccionario",
+      "translation": "dictionary",
+      "hint": "Busco la palabra en el diccionario."
+    },
+    {
+      "word": "el periódico",
+      "translation": "newspaper",
+      "hint": "Leo el periódico por la mañana."
+    },
+    {
+      "word": "el mapa",
+      "translation": "map",
+      "hint": "Miro el mapa de España."
+    },
+    {
+      "word": "la postal",
+      "translation": "postcard",
+      "hint": "Envío una postal a mi familia."
+    },
+    {
+      "word": "la carta",
+      "translation": "letter",
+      "hint": "Escribo una carta a mi amiga."
+    },
+    {
+      "word": "el sobre",
+      "translation": "envelope",
+      "hint": "La carta está dentro del sobre."
+    },
+    {
+      "word": "el sello",
+      "translation": "stamp",
+      "hint": "Pongo un sello en la carta."
+    },
+    {
+      "word": "el bolígrafo",
+      "translation": "pen",
+      "hint": "Escribo con un bolígrafo azul."
+    },
+    {
+      "word": "la goma de borrar",
+      "translation": "eraser",
+      "hint": "Tengo una goma de borrar."
+    },
+    {
+      "word": "la hoja de papel",
+      "translation": "sheet of paper",
+      "hint": "Necesito una hoja de papel."
+    },
+    {
+      "word": "la agenda",
+      "translation": "diary / planner",
+      "hint": "Escribo la cita en mi agenda."
+    },
+    {
+      "word": "el bolso",
+      "translation": "handbag / bag",
+      "hint": "Mi bolso está en la silla."
+    },
+    {
+      "word": "la llave",
+      "translation": "key",
+      "hint": "La llave está en la mesa."
+    },
+    {
+      "word": "la mesa",
+      "translation": "table",
+      "hint": "El libro está sobre la mesa."
+    },
+    {
+      "word": "la silla",
+      "translation": "chair",
+      "hint": "Hay una silla junto a la mesa."
+    },
+    {
+      "word": "la lámpara",
+      "translation": "lamp",
+      "hint": "La lámpara está en el salón."
+    },
+    {
+      "word": "hay",
+      "translation": "there is / there are",
+      "hint": "Hay un libro en la mesa."
+    },
+    {
+      "word": "quiero",
+      "translation": "I want",
+      "hint": "Quiero comprar un diccionario."
+    },
+    {
+      "word": "quería",
+      "translation": "I wanted / I would like",
+      "hint": "Quería un café, por favor."
+    },
+    {
+      "word": "¿Tienen…?",
+      "translation": "do you have",
+      "hint": "¿Tienen diccionarios de español?"
+    },
+    {
+      "word": "¿Puedo ver…?",
+      "translation": "can I see",
+      "hint": "¿Puedo ver ese libro, por favor?"
+    },
+    {
+      "word": "¿Cuánto cuesta?",
+      "translation": "how much does it cost",
+      "hint": "¿Cuánto cuesta este libro?"
+    },
+    {
+      "word": "¿Cuánto cuestan?",
+      "translation": "how much do they cost",
+      "hint": "¿Cuánto cuestan estas gafas?"
+    },
+    {
+      "word": "el precio",
+      "translation": "price",
+      "hint": "El precio del libro es diez euros."
+    },
+    {
+      "word": "la moneda",
+      "translation": "currency / coin",
+      "hint": "Esta moneda es de un euro."
+    },
+    {
+      "word": "el billete",
+      "translation": "banknote",
+      "hint": "Pago con un billete de veinte euros."
+    },
+    {
+      "word": "el euro",
+      "translation": "euro",
+      "hint": "El bolígrafo cuesta un euro."
+    },
+    {
+      "word": "el dólar",
+      "translation": "dollar",
+      "hint": "El precio es de un dólar."
+    },
+    {
+      "word": "el mercado",
+      "translation": "market",
+      "hint": "Compro fruta en el mercado."
+    },
+    {
+      "word": "la tienda",
+      "translation": "shop / store",
+      "hint": "Hay una tienda cerca de mi casa."
+    },
+    {
+      "word": "comprar",
+      "translation": "to buy / buy",
+      "hint": "Quiero comprar un libro."
+    },
+    {
+      "word": "este",
+      "translation": "this",
+      "hint": "Este libro es interesante."
+    },
+    {
+      "word": "esta",
+      "translation": "this",
+      "hint": "Esta silla es roja."
+    },
+    {
+      "word": "ese",
+      "translation": "that",
+      "hint": "Ese libro es de María."
+    },
+    {
+      "word": "esa",
+      "translation": "that",
+      "hint": "Esa lámpara es bonita."
+    },
+    {
+      "word": "estos / estas",
+      "translation": "these",
+      "hint": "Estos libros y estas revistas son nuevos."
+    },
+    {
+      "word": "esos / esas",
+      "translation": "those",
+      "hint": "Esos libros y esas revistas son de Ana."
+    },
+    {
+      "word": "unos / unas",
+      "translation": "some",
+      "hint": "Quiero unos libros y unas revistas."
+    },
+    {
+      "word": "cien",
+      "translation": "one hundred",
+      "hint": "El precio es de cien euros."
+    },
+    {
+      "word": "ciento uno",
+      "translation": "one hundred and one / one hundred one",
+      "hint": "El precio es de ciento uno euros."
+    },
+    {
+      "word": "doscientos",
+      "translation": "two hundred",
+      "hint": "El precio es de doscientos euros."
+    },
+    {
+      "word": "trescientos",
+      "translation": "three hundred",
+      "hint": "El precio es de trescientos euros."
+    },
+    {
+      "word": "cuatrocientos",
+      "translation": "four hundred",
+      "hint": "El precio es de cuatrocientos euros."
+    },
+    {
+      "word": "quinientos",
+      "translation": "five hundred",
+      "hint": "El precio es de quinientos euros."
+    },
+    {
+      "word": "seiscientos",
+      "translation": "six hundred",
+      "hint": "El precio es de seiscientos euros."
+    },
+    {
+      "word": "setecientos",
+      "translation": "seven hundred",
+      "hint": "El precio es de setecientos euros."
+    },
+    {
+      "word": "ochocientos",
+      "translation": "eight hundred",
+      "hint": "El precio es de ochocientos euros."
+    },
+    {
+      "word": "novecientos",
+      "translation": "nine hundred",
+      "hint": "El precio es de novecientos euros."
+    },
+    {
+      "word": "mil",
+      "translation": "one thousand / a thousand",
+      "hint": "El precio es de mil euros."
+    },
+    {
+      "word": "dos mil",
+      "translation": "two thousand",
+      "hint": "El precio es de dos mil euros."
+    },
+    {
+      "word": "diez mil",
+      "translation": "ten thousand",
+      "hint": "El precio es de diez mil euros."
+    },
+    {
+      "word": "el cliente / la clienta",
+      "translation": "customer",
+      "hint": "El cliente pregunta a la dependienta."
+    },
+    {
+      "word": "el dependiente / la dependienta",
+      "translation": "shop assistant",
+      "hint": "La dependienta trabaja en la tienda."
+    },
+    {
+      "word": "la librería",
+      "translation": "bookshop / bookstore",
+      "hint": "Compro un libro en la librería."
+    },
+    {
+      "word": "la papelería",
+      "translation": "stationery shop",
+      "hint": "Compro papel en la papelería."
+    },
+    {
+      "word": "el estanco",
+      "translation": "tobacco shop",
+      "hint": "Compro un sello en el estanco."
+    },
+    {
+      "word": "la revista",
+      "translation": "magazine",
+      "hint": "Leo una revista en el tren."
+    },
+    {
+      "word": "el reloj",
+      "translation": "watch / clock",
+      "hint": "Mi reloj está en la mesa."
+    },
+    {
+      "word": "las gafas",
+      "translation": "glasses",
+      "hint": "Mis gafas están en el bolso."
+    },
+    {
+      "word": "el céntimo",
+      "translation": "cent",
+      "hint": "Esta moneda es de un céntimo."
+    },
+    {
+      "word": "rojo / roja",
+      "translation": "red",
+      "hint": "El libro es rojo y la mesa es roja."
+    },
+    {
+      "word": "negro / negra",
+      "translation": "black",
+      "hint": "El bolso es negro y la silla es negra."
+    },
+    {
+      "word": "aquí",
+      "translation": "here",
+      "hint": "El libro está aquí."
+    },
+    {
+      "word": "aquí están",
+      "translation": "here they are",
+      "hint": "Aquí están tus gafas."
+    },
+    {
+      "word": "tenemos",
+      "translation": "we have",
+      "hint": "Tenemos diccionarios de español."
+    },
+    {
+      "word": "¿Puedo ver ese rojo?",
+      "translation": "can I see that red one",
+      "hint": "¿Puedo ver ese rojo?"
+    },
+    {
+      "word": "¿Qué quiere?",
+      "translation": "what would you like",
+      "hint": "¿Qué quiere? — Un libro, por favor."
+    },
+    {
+      "word": "vale",
+      "translation": "okay / ok",
+      "hint": "Vale, gracias."
+    },
+    {
+      "word": "me lo llevo",
+      "translation": "I'll take it / I will take it",
+      "hint": "Me lo llevo, gracias."
+    },
+    {
+      "word": "cuesta",
+      "translation": "it costs",
+      "hint": "El libro cuesta diez euros."
+    },
+    {
+      "word": "cuestan",
+      "translation": "they cost",
+      "hint": "Las gafas cuestan veinte euros."
+    },
+    {
+      "word": "¿Cuánto cuesta este diccionario?",
+      "translation": "how much does this dictionary cost",
+      "hint": "¿Cuánto cuesta este diccionario? — Diez euros."
+    },
+    {
+      "word": "¿Cuánto cuestan estas gafas?",
+      "translation": "how much do these glasses cost",
+      "hint": "¿Cuánto cuestan estas gafas? — Veinte euros."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "title": "Lesson 13 · Work and transport",
+  "source": "ELE Actual A1, Lesson 13",
+  "words": [
+    {
+      "word": "el trabajo",
+      "translation": "work / job"
+    },
+    {
+      "word": "trabajar",
+      "translation": "to work / work"
+    },
+    {
+      "word": "los estudios",
+      "translation": "studies"
+    },
+    {
+      "word": "el jefe / la jefa",
+      "translation": "boss"
+    },
+    {
+      "word": "el cliente / la clienta",
+      "translation": "customer / client"
+    },
+    {
+      "word": "la empresa",
+      "translation": "company"
+    },
+    {
+      "word": "la oficina",
+      "translation": "office"
+    },
+    {
+      "word": "la reunión",
+      "translation": "meeting"
+    },
+    {
+      "word": "la reunión de equipo",
+      "translation": "team meeting"
+    },
+    {
+      "word": "el sueldo",
+      "translation": "salary / pay"
+    },
+    {
+      "word": "las vacaciones",
+      "translation": "vacation / holidays"
+    },
+    {
+      "word": "las condiciones de trabajo",
+      "translation": "working conditions"
+    },
+    {
+      "word": "estar en paro",
+      "translation": "to be unemployed / be unemployed"
+    },
+    {
+      "word": "estoy en paro",
+      "translation": "I'm unemployed / I am unemployed"
+    },
+    {
+      "word": "ganar",
+      "translation": "to earn / earn"
+    },
+    {
+      "word": "gano poco",
+      "translation": "I earn little / I don't earn much / I do not earn much"
+    },
+    {
+      "word": "trabajar mucho",
+      "translation": "to work a lot / work a lot"
+    },
+    {
+      "word": "hablar por teléfono",
+      "translation": "to talk on the phone / talk on the phone"
+    },
+    {
+      "word": "enviar correos electrónicos",
+      "translation": "to send emails / send emails"
+    },
+    {
+      "word": "llegar tarde",
+      "translation": "to arrive late / arrive late"
+    },
+    {
+      "word": "ir al extranjero",
+      "translation": "to go abroad / go abroad"
+    },
+    {
+      "word": "el taxista / la taxista",
+      "translation": "taxi driver"
+    },
+    {
+      "word": "el fotógrafo / la fotógrafa",
+      "translation": "photographer"
+    },
+    {
+      "word": "el músico / la música",
+      "translation": "musician"
+    },
+    {
+      "word": "el peluquero / la peluquera",
+      "translation": "hairdresser"
+    },
+    {
+      "word": "el funcionario / la funcionaria",
+      "translation": "civil servant"
+    },
+    {
+      "word": "el empresario / la empresaria",
+      "translation": "businessperson"
+    },
+    {
+      "word": "la azafata",
+      "translation": "flight attendant"
+    },
+    {
+      "word": "el profesor / la profesora",
+      "translation": "teacher"
+    },
+    {
+      "word": "hacer fotos",
+      "translation": "to take photos / take photos"
+    },
+    {
+      "word": "dar clases",
+      "translation": "to teach / give classes"
+    },
+    {
+      "word": "conducir",
+      "translation": "to drive / drive"
+    },
+    {
+      "word": "cortar el pelo",
+      "translation": "to cut hair / cut hair"
+    },
+    {
+      "word": "tocar la guitarra",
+      "translation": "to play the guitar / play the guitar"
+    },
+    {
+      "word": "tener una empresa",
+      "translation": "to own a company / have a company"
+    },
+    {
+      "word": "el medio de transporte",
+      "translation": "means of transport"
+    },
+    {
+      "word": "el metro",
+      "translation": "metro / subway"
+    },
+    {
+      "word": "el autobús",
+      "translation": "bus"
+    },
+    {
+      "word": "el tren",
+      "translation": "train"
+    },
+    {
+      "word": "el avión",
+      "translation": "plane"
+    },
+    {
+      "word": "el coche",
+      "translation": "car"
+    },
+    {
+      "word": "la bicicleta",
+      "translation": "bicycle"
+    },
+    {
+      "word": "la moto",
+      "translation": "motorcycle"
+    },
+    {
+      "word": "el taxi",
+      "translation": "taxi"
+    },
+    {
+      "word": "a pie",
+      "translation": "on foot"
+    },
+    {
+      "word": "andando",
+      "translation": "walking / on foot"
+    },
+    {
+      "word": "en coche",
+      "translation": "by car"
+    },
+    {
+      "word": "en autobús",
+      "translation": "by bus"
+    },
+    {
+      "word": "en tren",
+      "translation": "by train"
+    },
+    {
+      "word": "en avión",
+      "translation": "by plane"
+    },
+    {
+      "word": "ir",
+      "translation": "to go / go"
+    },
+    {
+      "word": "venir",
+      "translation": "to come / come"
+    },
+    {
+      "word": "¿Cómo vas al trabajo?",
+      "translation": "how do you get to work"
+    },
+    {
+      "word": "¿Cómo vienes a clase?",
+      "translation": "how do you come to class"
+    },
+    {
+      "word": "¿Cuánto tardas?",
+      "translation": "how long does it take you"
+    },
+    {
+      "word": "tardar",
+      "translation": "to take time / take time"
+    },
+    {
+      "word": "una vez al día",
+      "translation": "once a day"
+    },
+    {
+      "word": "una vez a la semana",
+      "translation": "once a week"
+    },
+    {
+      "word": "tres veces al mes",
+      "translation": "three times a month"
+    },
+    {
+      "word": "cuatro veces al año",
+      "translation": "four times a year"
+    },
+    {
+      "word": "muchas veces al día",
+      "translation": "many times a day"
+    },
+    {
+      "word": "una vez cada tres días",
+      "translation": "once every three days"
+    },
+    {
+      "word": "¿Con qué frecuencia…?",
+      "translation": "how often"
+    },
+    {
+      "word": "¿Cuántas horas trabajas al día?",
+      "translation": "how many hours do you work per day"
+    },
+    {
+      "word": "¿Qué horario tienes?",
+      "translation": "what is your schedule / what's your schedule"
+    },
+    {
+      "word": "¿Te gusta tu trabajo?",
+      "translation": "do you like your job"
+    },
+    {
+      "word": "¿Qué es lo que más te gusta de tu trabajo?",
+      "translation": "what do you like most about your job"
+    },
+    {
+      "word": "¿Qué es lo que menos te gusta de tu trabajo?",
+      "translation": "what do you like least about your job"
+    }
+  ]
+}
