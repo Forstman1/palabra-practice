@@ -21,6 +21,12 @@ const lessonCardSettings = readSetting('palabra-lesson-cards', {});
 const savedMode = localStorage.getItem('palabra-mode');
 let mode = ['es', 'en', 'mixed'].includes(savedMode) ? savedMode : 'mixed';
 
+// Standalone verb forms are separated explicitly so nouns such as “trabajo”
+// remain vocabulary even when they can also be a verb form.
+const verbForms = new Set(`llamarse|me llamo|te llamas|apellidarse|me apellido|te apellidas|repetir|deletrear|escucha|lee|escribe|repite|pregunta|mira|marca|subraya|observa|habla|presentarse|despedirse|ser|soy|eres|es|hablar|hablo|hablas|se habla|sé|se dice…|trabajar|trabajas|trabaja|estudiar|estudias|estudia|vivir|vivo|vives|vive|tener|tengo|tienes|tiene|estás|está|mire|se llama|tenemos|tenéis|hay|quiero|quería|comprar|cuesta|cuestan|abre|cierra|llueve|nieva|levantarse|me levanto|ducharse|me ducho|lavarse|desayunar|comer|como|cenar|ceno|terminar|volver|acostarse|me acuesto|leer|salir|hacer|hago|pasear|cocinar|esquiar|descansar|nos levantamos|nos acostamos|comemos|cenamos|paseamos|salimos|vamos|leemos|hacemos|ganar|conducir|ir|venir|tardar|saber|sabes|no sé|conocer|conozco|conoces|no conozco|nadar|cantar|pintar|bailar|viajar|creer|tomar|quedar|estar|hice|hiciste|hizo|hicimos|vine|viniste|vino|vinimos|fui|fuiste|fue|fuimos|estuve|estuviste|estuvo|estuvimos|tomé|volví|volviste|salí|saliste|me acosté|me levanté|conocí|bailamos|paseó|vio|comió|utilizó|envió|se acostó|gustar|encantar|viajar|correr|escribir|escuchar|me gusta|me gustan|no me gusta|no me gustan|me encanta|le gusta|nos gusta|correr|escribir|escuchar`.split('|'));
+let section = 'vocabulary';
+let savedProgress = readSetting('palabra-vocabulary-progress', null);
+let restoringProgress = false;
 let activePool = 'custom';
 let lessonWords = [];
 let groupStart = 0;
@@ -49,8 +55,17 @@ function keyOf(pair) {
   return JSON.stringify([pair[0], pair[1], pair[2] || '']);
 }
 
+function isVerb(pair) {
+  const word = pair[0].trim().toLocaleLowerCase();
+  return pair[5] ? pair[5] === 'verb' : verbForms.has(word);
+}
+
+function sourceWords() {
+  return (activePool === 'custom' ? customPairs : lessonWords).filter(pair => section === 'verbs' ? isVerb(pair) : !isVerb(pair));
+}
+
 function getGroup() {
-  const source = activePool === 'custom' ? customPairs : lessonWords;
+  const source = sourceWords();
   return source.slice(groupStart, groupStart + groupLength);
 }
 
@@ -89,7 +104,7 @@ function updateVisibleWords() {
   $('count').textContent = visibleWords.length;
   $('deckName').textContent = Array.from($('pool').options).find(option => option.value === activePool).textContent;
   $('groupRange').hidden = activePool === 'custom';
-  $('groupRange').textContent = `Words ${groupStart + 1}–${groupStart + groupLength}`;
+  $('groupRange').textContent = groupLength ? `Words ${groupStart + 1}–${groupStart + groupLength}` : 'No words in this section';
 }
 
 function pickWord() {
@@ -239,13 +254,17 @@ function applyGroup(start, length) {
   groupLength = length;
   updateVisibleWords();
   resetSession();
+  if (section === 'vocabulary' && activePool !== 'custom' && !restoringProgress) {
+    localStorage.setItem('palabra-vocabulary-progress', JSON.stringify({ pool: activePool, start, length }));
+  }
+  $('savedProgress').textContent = !length ? 'No words in this section. Choose another lesson.' : section === 'verbs' ? 'Practice verb forms from the selected list.' : activePool === 'custom' ? 'Choose a lesson to save your vocabulary position.' : `Saved in this browser: ${$('deckName').textContent}, words ${start + 1}–${start + length}.`;
 }
 
 function useCustomList() {
   activePool = 'custom';
   $('pool').value = 'custom';
   $('lessonOptions').hidden = true;
-  applyGroup(0, customPairs.length);
+  applyGroup(0, sourceWords().length);
 }
 
 function showPoolStatus(message) {
@@ -272,16 +291,21 @@ $('pool').addEventListener('change', async event => {
     if (!response.ok) throw new Error('Lesson unavailable');
     const lesson = await response.json();
     if (request.signal.aborted) return;
-    lessonWords = lesson.words.map(word => [word.word, word.translation, word.context || '', undefined, word.hint || '']);
+    lessonWords = lesson.words.map(word => [word.word, word.translation, word.context || '', undefined, word.hint || '', word.type]);
     activePool = chosen;
-    $('startAt').max = $('groupSize').max = lessonWords.length;
-    $('startAt').value = 1;
-    $('groupSize').value = Math.min(10, lessonWords.length);
+    const total = sourceWords().length;
+    const resume = restoringProgress && savedProgress?.pool === chosen;
+    const start = resume ? Math.min(Math.max(0, savedProgress.start || 0), Math.max(0, total - 1)) : 0;
+    const size = Math.min(resume ? (savedProgress.length || 10) : 10, total - start);
+    $('startAt').max = $('groupSize').max = total;
+    $('startAt').value = start + 1;
+    $('groupSize').value = size;
     $('poolInfo').classList.remove('error');
-    $('poolInfo').textContent = `${lessonWords.length} words and phrases in this lesson.`;
-    $('lessonOptions').hidden = false;
+    $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words and phrases'} in this lesson.`;
+    $('lessonOptions').hidden = total === 0;
     showPoolStatus('');
-    applyGroup(0, Number($('groupSize').value));
+    applyGroup(start, size);
+    restoringProgress = false;
   } catch {
     if (request.signal.aborted) return;
     $('pool').value = activePool;
@@ -298,14 +322,14 @@ $('lessonOptions').addEventListener('submit', event => {
   event.preventDefault();
   const start = $('startAt').valueAsNumber;
   const size = $('groupSize').valueAsNumber;
-  if (!Number.isInteger(start) || !Number.isInteger(size) || start < 1 || size < 1 || start + size - 1 > lessonWords.length) {
-    $('poolInfo').textContent = `Choose a range within words 1–${lessonWords.length}.`;
+  if (!Number.isInteger(start) || !Number.isInteger(size) || start < 1 || size < 1 || start + size - 1 > sourceWords().length) {
+    $('poolInfo').textContent = `Choose a range within words 1–${sourceWords().length}.`;
     $('poolInfo').classList.add('error');
     return;
   }
 
   $('poolInfo').classList.remove('error');
-  $('poolInfo').textContent = `${lessonWords.length} words and phrases in this lesson.`;
+  $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words and phrases'} in this lesson.`;
   applyGroup(start - 1, size);
   if (compact.matches) $('setup').open = false;
   if (!$('answerForm').hidden) $('answer').focus({ preventScroll: true });
@@ -541,8 +565,35 @@ $('save').addEventListener('click', () => {
   else $('manageWords').focus({ preventScroll: true });
 });
 
-updateVisibleWords();
-nextWord();
+$('vocabularySection').addEventListener('click', () => switchSection('vocabulary'));
+$('verbsSection').addEventListener('click', () => switchSection('verbs'));
+function switchSection(nextSection) {
+  if (section === nextSection) return;
+  section = nextSection;
+  $('vocabularySection').setAttribute('aria-pressed', String(section === 'vocabulary'));
+  $('verbsSection').setAttribute('aria-pressed', String(section === 'verbs'));
+  const progress = readSetting('palabra-vocabulary-progress', null);
+  if (section === 'vocabulary' && progress && Array.from($('pool').options).some(option => option.value === progress.pool)) {
+    // Reload saved progress when returning to vocabulary.
+    savedProgress = progress;
+    restoringProgress = true;
+    $('pool').value = progress.pool;
+    $('pool').dispatchEvent(new Event('change'));
+  } else if (activePool === 'custom') {
+    useCustomList();
+  } else {
+    $('pool').dispatchEvent(new Event('change'));
+  }
+}
+
+if (savedProgress && Array.from($('pool').options).some(option => option.value === savedProgress.pool)) {
+  restoringProgress = true;
+  $('pool').value = savedProgress.pool;
+  $('pool').dispatchEvent(new Event('change'));
+} else {
+  $('pool').value = 'lesson-1';
+  $('pool').dispatchEvent(new Event('change'));
+}
 
 $('hintButton').addEventListener('click', () => {
   const open = $('hintContent').hidden;

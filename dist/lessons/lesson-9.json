@@ -5,242 +5,290 @@
     {
       "word": "gustar",
       "translation": "to like",
-      "hint": "El verbo «gustar» expresa una preferencia."
+      "hint": "El verbo «gustar» expresa una preferencia.",
+      "type": "verb"
     },
     {
       "word": "me gusta",
       "translation": "I like",
-      "hint": "Me gusta el fútbol."
+      "hint": "Me gusta el fútbol.",
+      "type": "verb"
     },
     {
       "word": "me gustan",
       "translation": "I like",
-      "hint": "Me gustan los libros."
+      "hint": "Me gustan los libros.",
+      "type": "verb"
     },
     {
       "word": "no me gusta",
       "translation": "I don't like / I do not like",
-      "hint": "No me gusta el café."
+      "hint": "No me gusta el café.",
+      "type": "verb"
     },
     {
       "word": "no me gustan",
       "translation": "I don't like / I do not like",
-      "hint": "No me gustan las películas de terror."
+      "hint": "No me gustan las películas de terror.",
+      "type": "verb"
     },
     {
       "word": "¿Te gusta…?",
       "translation": "do you like",
-      "hint": "¿Te gusta la música?"
+      "hint": "¿Te gusta la música?",
+      "type": "vocabulary"
     },
     {
       "word": "¿Te gustan…?",
       "translation": "do you like",
-      "hint": "¿Te gustan los conciertos?"
+      "hint": "¿Te gustan los conciertos?",
+      "type": "vocabulary"
     },
     {
       "word": "me gusta mucho",
       "translation": "I really like",
-      "hint": "Me gusta mucho viajar."
+      "hint": "Me gusta mucho viajar.",
+      "type": "vocabulary"
     },
     {
       "word": "no me gusta nada",
       "translation": "I don't like it at all / I do not like it at all",
-      "hint": "No me gusta nada correr."
+      "hint": "No me gusta nada correr.",
+      "type": "vocabulary"
     },
     {
       "word": "encantar",
       "translation": "to love / to really like",
-      "hint": "El verbo «encantar» expresa que algo gusta mucho."
+      "hint": "El verbo «encantar» expresa que algo gusta mucho.",
+      "type": "verb"
     },
     {
       "word": "me encanta",
       "translation": "I love",
-      "hint": "Me encanta el cine."
+      "hint": "Me encanta el cine.",
+      "type": "verb"
     },
     {
       "word": "le gusta",
       "translation": "he likes / she likes",
-      "hint": "A mi hermana le gusta bailar."
+      "hint": "A mi hermana le gusta bailar.",
+      "type": "verb"
     },
     {
       "word": "nos gusta",
       "translation": "we like",
-      "hint": "Nos gusta viajar en verano."
+      "hint": "Nos gusta viajar en verano.",
+      "type": "verb"
     },
     {
       "word": "a mí también",
       "translation": "me too",
-      "hint": "—Me gusta el fútbol. —A mí también."
+      "hint": "—Me gusta el fútbol. —A mí también.",
+      "type": "vocabulary"
     },
     {
       "word": "a mí tampoco",
       "translation": "me neither",
-      "hint": "—No me gusta correr. —A mí tampoco."
+      "hint": "—No me gusta correr. —A mí tampoco.",
+      "type": "vocabulary"
     },
     {
       "word": "pero",
       "translation": "but",
-      "hint": "Me gusta el café, pero no la leche."
+      "hint": "Me gusta el café, pero no la leche.",
+      "type": "vocabulary"
     },
     {
       "word": "ni",
       "translation": "nor / neither",
-      "hint": "No me gusta el café ni el té."
+      "hint": "No me gusta el café ni el té.",
+      "type": "vocabulary"
     },
     {
       "word": "¿verdad?",
       "translation": "right / isn't that so",
-      "hint": "Te gusta el fútbol, ¿verdad?"
+      "hint": "Te gusta el fútbol, ¿verdad?",
+      "type": "vocabulary"
     },
     {
       "word": "el gusto",
       "translation": "taste / preference",
-      "hint": "Cada persona tiene su propio gusto."
+      "hint": "Cada persona tiene su propio gusto.",
+      "type": "vocabulary"
     },
     {
       "word": "el tiempo libre",
       "translation": "free time",
-      "hint": "Leo en mi tiempo libre."
+      "hint": "Leo en mi tiempo libre.",
+      "type": "vocabulary"
     },
     {
       "word": "el fútbol",
       "translation": "football / soccer",
-      "hint": "Juego al fútbol con mis amigos."
+      "hint": "Juego al fútbol con mis amigos.",
+      "type": "vocabulary"
     },
     {
       "word": "el tenis",
       "translation": "tennis",
-      "hint": "Me gusta jugar al tenis."
+      "hint": "Me gusta jugar al tenis.",
+      "type": "vocabulary"
     },
     {
       "word": "el esquí",
       "translation": "skiing",
-      "hint": "Me gusta el esquí."
+      "hint": "Me gusta el esquí.",
+      "type": "vocabulary"
     },
     {
       "word": "el baile",
       "translation": "dancing",
-      "hint": "El baile es divertido."
+      "hint": "El baile es divertido.",
+      "type": "vocabulary"
     },
     {
       "word": "la lectura",
       "translation": "reading",
-      "hint": "La lectura es mi actividad favorita."
+      "hint": "La lectura es mi actividad favorita.",
+      "type": "vocabulary"
     },
     {
       "word": "el viaje",
       "translation": "trip / journey",
-      "hint": "El viaje a España es largo."
+      "hint": "El viaje a España es largo.",
+      "type": "vocabulary"
     },
     {
       "word": "los juegos",
       "translation": "games",
-      "hint": "Me gustan los juegos de mesa."
+      "hint": "Me gustan los juegos de mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "el teatro",
       "translation": "theater / theatre",
-      "hint": "Vamos al teatro el sábado."
+      "hint": "Vamos al teatro el sábado.",
+      "type": "vocabulary"
     },
     {
       "word": "el cine",
       "translation": "cinema / movies",
-      "hint": "Me gusta el cine español."
+      "hint": "Me gusta el cine español.",
+      "type": "vocabulary"
     },
     {
       "word": "el concierto",
       "translation": "concert",
-      "hint": "Vamos a un concierto de música."
+      "hint": "Vamos a un concierto de música.",
+      "type": "vocabulary"
     },
     {
       "word": "la película",
       "translation": "film / movie",
-      "hint": "La película es muy buena."
+      "hint": "La película es muy buena.",
+      "type": "vocabulary"
     },
     {
       "word": "la música",
       "translation": "music",
-      "hint": "Escucho música en casa."
+      "hint": "Escucho música en casa.",
+      "type": "vocabulary"
     },
     {
       "word": "la discoteca",
       "translation": "nightclub",
-      "hint": "Mis amigos van a la discoteca."
+      "hint": "Mis amigos van a la discoteca.",
+      "type": "vocabulary"
     },
     {
       "word": "la moto",
       "translation": "motorcycle",
-      "hint": "Mi moto está en el garaje."
+      "hint": "Mi moto está en el garaje.",
+      "type": "vocabulary"
     },
     {
       "word": "el coche",
       "translation": "car",
-      "hint": "El coche está delante de la casa."
+      "hint": "El coche está delante de la casa.",
+      "type": "vocabulary"
     },
     {
       "word": "el ordenador",
       "translation": "computer",
-      "hint": "Uso el ordenador para estudiar."
+      "hint": "Uso el ordenador para estudiar.",
+      "type": "vocabulary"
     },
     {
       "word": "leer",
       "translation": "to read / read",
-      "hint": "Me gusta leer libros."
+      "hint": "Me gusta leer libros.",
+      "type": "verb"
     },
     {
       "word": "bailar",
       "translation": "to dance / dance",
-      "hint": "A mi amiga le gusta bailar."
+      "hint": "A mi amiga le gusta bailar.",
+      "type": "verb"
     },
     {
       "word": "viajar",
       "translation": "to travel / travel",
-      "hint": "Queremos viajar a España."
+      "hint": "Queremos viajar a España.",
+      "type": "verb"
     },
     {
       "word": "correr",
       "translation": "to run / run",
-      "hint": "Me gusta correr en el parque."
+      "hint": "Me gusta correr en el parque.",
+      "type": "verb"
     },
     {
       "word": "hablar",
       "translation": "to speak / speak",
-      "hint": "Quiero hablar español."
+      "hint": "Quiero hablar español.",
+      "type": "verb"
     },
     {
       "word": "escribir",
       "translation": "to write / write",
-      "hint": "Me gusta escribir cartas."
+      "hint": "Me gusta escribir cartas.",
+      "type": "verb"
     },
     {
       "word": "escuchar",
       "translation": "to listen / listen",
-      "hint": "Me gusta escuchar música."
+      "hint": "Me gusta escuchar música.",
+      "type": "verb"
     },
     {
       "word": "salir",
       "translation": "to go out / go out",
-      "hint": "Me gusta salir con mis amigos."
+      "hint": "Me gusta salir con mis amigos.",
+      "type": "verb"
     },
     {
       "word": "ir al cine",
       "translation": "to go to the cinema / go to the cinema",
-      "hint": "Quiero ir al cine este sábado."
+      "hint": "Quiero ir al cine este sábado.",
+      "type": "vocabulary"
     },
     {
       "word": "ir a conciertos",
       "translation": "to go to concerts / go to concerts",
-      "hint": "Nos gusta ir a conciertos."
+      "hint": "Nos gusta ir a conciertos.",
+      "type": "vocabulary"
     },
     {
       "word": "ver la televisión",
       "translation": "to watch television / watch television",
-      "hint": "Me gusta ver la televisión por la noche."
+      "hint": "Me gusta ver la televisión por la noche.",
+      "type": "vocabulary"
     },
     {
       "word": "estar en casa",
       "translation": "to be at home / be at home",
-      "hint": "Me gusta estar en casa los domingos."
+      "hint": "Me gusta estar en casa los domingos.",
+      "type": "vocabulary"
     }
   ]
 }

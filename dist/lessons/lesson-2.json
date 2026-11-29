@@ -5,402 +5,482 @@
     {
       "word": "¿De dónde eres?",
       "translation": "where are you from",
-      "hint": "¿De dónde eres? — Soy de Marruecos."
+      "hint": "¿De dónde eres? — Soy de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "¿De dónde es?",
       "translation": "where is he from / where is she from / where are you from",
-      "hint": "¿De dónde es usted? — Soy de España."
+      "hint": "¿De dónde es usted? — Soy de España.",
+      "type": "vocabulary"
     },
     {
       "word": "de",
       "translation": "from / of",
-      "hint": "Soy de Marruecos."
+      "hint": "Soy de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "dónde",
       "translation": "where",
-      "hint": "¿Dónde está María?"
+      "hint": "¿Dónde está María?",
+      "type": "vocabulary"
     },
     {
       "word": "ser",
       "translation": "to be",
-      "hint": "Quiero ser profesor."
+      "hint": "Quiero ser profesor.",
+      "type": "verb"
     },
     {
       "word": "soy",
       "translation": "I am",
-      "hint": "Soy de Casablanca."
+      "hint": "Soy de Casablanca.",
+      "type": "verb"
     },
     {
       "word": "eres",
       "translation": "you are",
-      "hint": "¿Eres de España?"
+      "hint": "¿Eres de España?",
+      "type": "verb"
     },
     {
       "word": "es",
       "translation": "he is / she is / it is",
-      "hint": "Ella es marroquí."
+      "hint": "Ella es marroquí.",
+      "type": "verb"
     },
     {
       "word": "él",
       "translation": "he",
-      "hint": "Él habla español."
+      "hint": "Él habla español.",
+      "type": "vocabulary"
     },
     {
       "word": "ella",
       "translation": "she",
-      "hint": "Ella es de Madrid."
+      "hint": "Ella es de Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "Marruecos",
       "translation": "Morocco",
-      "hint": "Marruecos está en África."
+      "hint": "Marruecos está en África.",
+      "type": "vocabulary"
     },
     {
       "word": "marroquí",
       "translation": "Moroccan",
-      "hint": "Soy marroquí y vivo en Casablanca."
+      "hint": "Soy marroquí y vivo en Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "España",
       "translation": "Spain",
-      "hint": "España está en Europa."
+      "hint": "España está en Europa.",
+      "type": "vocabulary"
     },
     {
       "word": "español",
       "translation": "Spanish",
-      "hint": "Mi amigo es español."
+      "hint": "Mi amigo es español.",
+      "type": "vocabulary"
     },
     {
       "word": "española",
       "translation": "Spanish",
-      "hint": "Mi amiga es española."
+      "hint": "Mi amiga es española.",
+      "type": "vocabulary"
     },
     {
       "word": "el país",
       "translation": "country / the country",
-      "hint": "Marruecos es un país."
+      "hint": "Marruecos es un país.",
+      "type": "vocabulary"
     },
     {
       "word": "la nacionalidad",
       "translation": "nationality / the nationality",
-      "hint": "Mi nacionalidad es marroquí."
+      "hint": "Mi nacionalidad es marroquí.",
+      "type": "vocabulary"
     },
     {
       "word": "la lengua",
       "translation": "language / the language",
-      "hint": "El español es una lengua."
+      "hint": "El español es una lengua.",
+      "type": "vocabulary"
     },
     {
       "word": "hablar",
       "translation": "to speak / speak",
-      "hint": "Quiero hablar español."
+      "hint": "Quiero hablar español.",
+      "type": "verb"
     },
     {
       "word": "hablo",
       "translation": "I speak",
-      "hint": "Hablo árabe y francés."
+      "hint": "Hablo árabe y francés.",
+      "type": "verb"
     },
     {
       "word": "hablas",
       "translation": "you speak",
-      "hint": "¿Hablas español?"
+      "hint": "¿Hablas español?",
+      "type": "verb"
     },
     {
       "word": "habla",
       "translation": "he speaks / she speaks",
-      "hint": "Ella habla francés."
+      "hint": "Ella habla francés.",
+      "type": "verb"
     },
     {
       "word": "¿Qué lenguas hablas?",
       "translation": "what languages do you speak",
-      "hint": "¿Qué lenguas hablas? — Hablo árabe."
+      "hint": "¿Qué lenguas hablas? — Hablo árabe.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué lengua se habla en…?",
       "translation": "what language is spoken in",
-      "hint": "¿Qué lengua se habla en España?"
+      "hint": "¿Qué lengua se habla en España?",
+      "type": "vocabulary"
     },
     {
       "word": "se habla",
       "translation": "is spoken / people speak",
-      "hint": "En España se habla español."
+      "hint": "En España se habla español.",
+      "type": "verb"
     },
     {
       "word": "el español / el castellano",
       "translation": "Spanish",
-      "hint": "El español también se llama castellano."
+      "hint": "El español también se llama castellano.",
+      "type": "vocabulary"
     },
     {
       "word": "el inglés",
       "translation": "English",
-      "hint": "Estudio el inglés en casa."
+      "hint": "Estudio el inglés en casa.",
+      "type": "vocabulary"
     },
     {
       "word": "el francés",
       "translation": "French",
-      "hint": "Mi amigo habla el francés."
+      "hint": "Mi amigo habla el francés.",
+      "type": "vocabulary"
     },
     {
       "word": "el alemán",
       "translation": "German",
-      "hint": "Aprendo el alemán en clase."
+      "hint": "Aprendo el alemán en clase.",
+      "type": "vocabulary"
     },
     {
       "word": "el catalán",
       "translation": "Catalan",
-      "hint": "El catalán se habla en Cataluña."
+      "hint": "El catalán se habla en Cataluña.",
+      "type": "vocabulary"
     },
     {
       "word": "el gallego",
       "translation": "Galician",
-      "hint": "El gallego se habla en Galicia."
+      "hint": "El gallego se habla en Galicia.",
+      "type": "vocabulary"
     },
     {
       "word": "el vasco",
       "translation": "Basque",
-      "hint": "El vasco se habla en el País Vasco."
+      "hint": "El vasco se habla en el País Vasco.",
+      "type": "vocabulary"
     },
     {
       "word": "no sé",
       "translation": "I don't know / I do not know",
-      "hint": "No sé la respuesta."
+      "hint": "No sé la respuesta.",
+      "type": "verb"
     },
     {
       "word": "sé",
       "translation": "I know",
-      "hint": "Sé hablar francés."
+      "hint": "Sé hablar francés.",
+      "type": "verb"
     },
     {
       "word": "¿Cómo se dice…?",
       "translation": "how do you say",
-      "hint": "¿Cómo se dice «hello» en español?"
+      "hint": "¿Cómo se dice «hello» en español?",
+      "type": "vocabulary"
     },
     {
       "word": "se dice…",
       "translation": "it is said / you say",
-      "hint": "En español se dice «hola»."
+      "hint": "En español se dice «hola».",
+      "type": "verb"
     },
     {
       "word": "¿Cómo se dice esto?",
       "translation": "how do you say this",
-      "hint": "¿Cómo se dice esto en español?"
+      "hint": "¿Cómo se dice esto en español?",
+      "type": "vocabulary"
     },
     {
       "word": "esto",
       "translation": "this",
-      "hint": "¿Cómo se escribe esto?"
+      "hint": "¿Cómo se escribe esto?",
+      "type": "vocabulary"
     },
     {
       "word": "en",
       "translation": "in",
-      "hint": "Vivo en Casablanca."
+      "hint": "Vivo en Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "más",
       "translation": "more",
-      "hint": "Habla más despacio."
+      "hint": "Habla más despacio.",
+      "type": "vocabulary"
     },
     {
       "word": "menos",
       "translation": "less",
-      "hint": "Quiero menos café, por favor."
+      "hint": "Quiero menos café, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "despacio",
       "translation": "slowly",
-      "hint": "Habla despacio, por favor."
+      "hint": "Habla despacio, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "más despacio, por favor",
       "translation": "more slowly please / more slowly, please",
-      "hint": "Más despacio, por favor."
+      "hint": "Más despacio, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "más alto, por favor",
       "translation": "louder please / louder, please",
-      "hint": "Más alto, por favor. No oigo bien."
+      "hint": "Más alto, por favor. No oigo bien.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo se escribe?",
       "translation": "how do you spell it / how is it written",
-      "hint": "¿Cómo se escribe tu nombre?"
+      "hint": "¿Cómo se escribe tu nombre?",
+      "type": "vocabulary"
     },
     {
       "word": "por favor",
       "translation": "please",
-      "hint": "Un café, por favor."
+      "hint": "Un café, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "cero",
       "translation": "zero",
-      "hint": "El número es cero."
+      "hint": "El número es cero.",
+      "type": "vocabulary"
     },
     {
       "word": "uno",
       "translation": "one",
-      "hint": "El número es uno."
+      "hint": "El número es uno.",
+      "type": "vocabulary"
     },
     {
       "word": "dos",
       "translation": "two",
-      "hint": "El número es dos."
+      "hint": "El número es dos.",
+      "type": "vocabulary"
     },
     {
       "word": "tres",
       "translation": "three",
-      "hint": "El número es tres."
+      "hint": "El número es tres.",
+      "type": "vocabulary"
     },
     {
       "word": "cuatro",
       "translation": "four",
-      "hint": "El número es cuatro."
+      "hint": "El número es cuatro.",
+      "type": "vocabulary"
     },
     {
       "word": "cinco",
       "translation": "five",
-      "hint": "El número es cinco."
+      "hint": "El número es cinco.",
+      "type": "vocabulary"
     },
     {
       "word": "seis",
       "translation": "six",
-      "hint": "El número es seis."
+      "hint": "El número es seis.",
+      "type": "vocabulary"
     },
     {
       "word": "siete",
       "translation": "seven",
-      "hint": "El número es siete."
+      "hint": "El número es siete.",
+      "type": "vocabulary"
     },
     {
       "word": "ocho",
       "translation": "eight",
-      "hint": "El número es ocho."
+      "hint": "El número es ocho.",
+      "type": "vocabulary"
     },
     {
       "word": "nueve",
       "translation": "nine",
-      "hint": "El número es nueve."
+      "hint": "El número es nueve.",
+      "type": "vocabulary"
     },
     {
       "word": "diez",
       "translation": "ten",
-      "hint": "El número es diez."
+      "hint": "El número es diez.",
+      "type": "vocabulary"
     },
     {
       "word": "once",
       "translation": "eleven",
-      "hint": "El número es once."
+      "hint": "El número es once.",
+      "type": "vocabulary"
     },
     {
       "word": "doce",
       "translation": "twelve",
-      "hint": "El número es doce."
+      "hint": "El número es doce.",
+      "type": "vocabulary"
     },
     {
       "word": "trece",
       "translation": "thirteen",
-      "hint": "El número es trece."
+      "hint": "El número es trece.",
+      "type": "vocabulary"
     },
     {
       "word": "catorce",
       "translation": "fourteen",
-      "hint": "El número es catorce."
+      "hint": "El número es catorce.",
+      "type": "vocabulary"
     },
     {
       "word": "quince",
       "translation": "fifteen",
-      "hint": "El número es quince."
+      "hint": "El número es quince.",
+      "type": "vocabulary"
     },
     {
       "word": "dieciséis",
       "translation": "sixteen",
-      "hint": "El número es dieciséis."
+      "hint": "El número es dieciséis.",
+      "type": "vocabulary"
     },
     {
       "word": "diecisiete",
       "translation": "seventeen",
-      "hint": "El número es diecisiete."
+      "hint": "El número es diecisiete.",
+      "type": "vocabulary"
     },
     {
       "word": "dieciocho",
       "translation": "eighteen",
-      "hint": "El número es dieciocho."
+      "hint": "El número es dieciocho.",
+      "type": "vocabulary"
     },
     {
       "word": "diecinueve",
       "translation": "nineteen",
-      "hint": "El número es diecinueve."
+      "hint": "El número es diecinueve.",
+      "type": "vocabulary"
     },
     {
       "word": "veinte",
       "translation": "twenty",
-      "hint": "El número es veinte."
+      "hint": "El número es veinte.",
+      "type": "vocabulary"
     },
     {
       "word": "agua",
       "translation": "water",
-      "hint": "Un vaso de agua, por favor."
+      "hint": "Un vaso de agua, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "café",
       "translation": "coffee",
-      "hint": "Quiero un café, por favor."
+      "hint": "Quiero un café, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "leche",
       "translation": "milk",
-      "hint": "La leche está fría."
+      "hint": "La leche está fría.",
+      "type": "vocabulary"
     },
     {
       "word": "café con leche",
       "translation": "coffee with milk",
-      "hint": "Un café con leche, por favor."
+      "hint": "Un café con leche, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "cerveza",
       "translation": "beer",
-      "hint": "Quiero una cerveza."
+      "hint": "Quiero una cerveza.",
+      "type": "vocabulary"
     },
     {
       "word": "vino",
       "translation": "wine",
-      "hint": "Una copa de vino, por favor."
+      "hint": "Una copa de vino, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "bocadillo",
       "translation": "sandwich",
-      "hint": "Quiero un bocadillo."
+      "hint": "Quiero un bocadillo.",
+      "type": "vocabulary"
     },
     {
       "word": "habitación",
       "translation": "room",
-      "hint": "La habitación está en el segundo piso."
+      "hint": "La habitación está en el segundo piso.",
+      "type": "vocabulary"
     },
     {
       "word": "gracias",
       "translation": "thank you / thanks",
-      "hint": "Gracias por tu ayuda."
+      "hint": "Gracias por tu ayuda.",
+      "type": "vocabulary"
     },
     {
       "word": "perdón",
       "translation": "sorry / excuse me",
-      "hint": "Perdón, ¿dónde está la estación?"
+      "hint": "Perdón, ¿dónde está la estación?",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuánto es?",
       "translation": "how much is it",
-      "hint": "¿Cuánto es? — Son cinco euros."
+      "hint": "¿Cuánto es? — Son cinco euros.",
+      "type": "vocabulary"
     },
     {
       "word": "verdadero",
       "translation": "true",
-      "hint": "La respuesta es verdadero."
+      "hint": "La respuesta es verdadero.",
+      "type": "vocabulary"
     },
     {
       "word": "falso",
       "translation": "false",
-      "hint": "La respuesta es falso."
+      "hint": "La respuesta es falso.",
+      "type": "vocabulary"
     }
   ]
 }

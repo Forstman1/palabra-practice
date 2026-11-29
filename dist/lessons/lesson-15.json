@@ -4,255 +4,318 @@
   "words": [
     {
       "word": "ayer",
-      "translation": "yesterday"
+      "translation": "yesterday",
+      "type": "vocabulary"
     },
     {
       "word": "ayer por la tarde",
-      "translation": "yesterday afternoon"
+      "translation": "yesterday afternoon",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué hiciste ayer?",
-      "translation": "what did you do yesterday"
+      "translation": "what did you do yesterday",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué hiciste ayer por la tarde?",
-      "translation": "what did you do yesterday afternoon"
+      "translation": "what did you do yesterday afternoon",
+      "type": "vocabulary"
     },
     {
       "word": "¿Saliste?",
-      "translation": "did you go out"
+      "translation": "did you go out",
+      "type": "vocabulary"
     },
     {
       "word": "me quedé en casa",
-      "translation": "I stayed at home"
+      "translation": "I stayed at home",
+      "type": "vocabulary"
     },
     {
       "word": "quedé con Gloria",
-      "translation": "I met up with Gloria"
+      "translation": "I met up with Gloria",
+      "type": "vocabulary"
     },
     {
       "word": "fuimos a dar una vuelta",
-      "translation": "we went for a walk"
+      "translation": "we went for a walk",
+      "type": "vocabulary"
     },
     {
       "word": "estuvimos en el parque",
-      "translation": "we were in the park"
+      "translation": "we were in the park",
+      "type": "vocabulary"
     },
     {
       "word": "tomamos algo",
-      "translation": "we had something to drink / we had a drink"
+      "translation": "we had something to drink / we had a drink",
+      "type": "vocabulary"
     },
     {
       "word": "volvimos a casa",
-      "translation": "we returned home / we went back home"
+      "translation": "we returned home / we went back home",
+      "type": "vocabulary"
     },
     {
       "word": "un poco tarde",
-      "translation": "a little late"
+      "translation": "a little late",
+      "type": "vocabulary"
     },
     {
       "word": "luego",
-      "translation": "then / later"
+      "translation": "then / later",
+      "type": "vocabulary"
     },
     {
       "word": "después de comer",
-      "translation": "after eating / after lunch"
+      "translation": "after eating / after lunch",
+      "type": "vocabulary"
     },
     {
       "word": "entonces",
-      "translation": "then"
+      "translation": "then",
+      "type": "vocabulary"
     },
     {
       "word": "el pasado",
-      "translation": "the past"
+      "translation": "the past",
+      "type": "vocabulary"
     },
     {
       "word": "el pretérito indefinido",
-      "translation": "the preterite / the simple past"
+      "translation": "the preterite / the simple past",
+      "type": "vocabulary"
     },
     {
       "word": "tomar",
-      "translation": "to have / to take"
+      "translation": "to have / to take",
+      "type": "verb"
     },
     {
       "word": "volver",
-      "translation": "to return / to come back"
+      "translation": "to return / to come back",
+      "type": "verb"
     },
     {
       "word": "salir",
-      "translation": "to go out"
+      "translation": "to go out",
+      "type": "verb"
     },
     {
       "word": "quedar",
-      "translation": "to meet up"
+      "translation": "to meet up",
+      "type": "verb"
     },
     {
       "word": "hacer",
-      "translation": "to do / to make"
+      "translation": "to do / to make",
+      "type": "verb"
     },
     {
       "word": "venir",
-      "translation": "to come"
+      "translation": "to come",
+      "type": "verb"
     },
     {
       "word": "ir",
-      "translation": "to go"
+      "translation": "to go",
+      "type": "verb"
     },
     {
       "word": "estar",
-      "translation": "to be"
+      "translation": "to be",
+      "type": "verb"
     },
     {
       "word": "hice",
-      "translation": "I did / I made"
+      "translation": "I did / I made",
+      "type": "verb"
     },
     {
       "word": "hiciste",
-      "translation": "you did / you made"
+      "translation": "you did / you made",
+      "type": "verb"
     },
     {
       "word": "hizo",
-      "translation": "he did / she did / you did"
+      "translation": "he did / she did / you did",
+      "type": "verb"
     },
     {
       "word": "hicimos",
-      "translation": "we did / we made"
+      "translation": "we did / we made",
+      "type": "verb"
     },
     {
       "word": "vine",
-      "translation": "I came"
+      "translation": "I came",
+      "type": "verb"
     },
     {
       "word": "viniste",
-      "translation": "you came"
+      "translation": "you came",
+      "type": "verb"
     },
     {
       "word": "vino",
-      "translation": "he came / she came / you came"
+      "translation": "he came / she came / you came",
+      "type": "verb"
     },
     {
       "word": "vinimos",
-      "translation": "we came"
+      "translation": "we came",
+      "type": "verb"
     },
     {
       "word": "fui",
-      "translation": "I went / I was"
+      "translation": "I went / I was",
+      "type": "verb"
     },
     {
       "word": "fuiste",
-      "translation": "you went / you were"
+      "translation": "you went / you were",
+      "type": "verb"
     },
     {
       "word": "fue",
-      "translation": "he went / she went / he was / she was"
+      "translation": "he went / she went / he was / she was",
+      "type": "verb"
     },
     {
       "word": "fuimos",
-      "translation": "we went / we were"
+      "translation": "we went / we were",
+      "type": "verb"
     },
     {
       "word": "estuve",
-      "translation": "I was"
+      "translation": "I was",
+      "type": "verb"
     },
     {
       "word": "estuviste",
-      "translation": "you were"
+      "translation": "you were",
+      "type": "verb"
     },
     {
       "word": "estuvo",
-      "translation": "he was / she was / you were"
+      "translation": "he was / she was / you were",
+      "type": "verb"
     },
     {
       "word": "estuvimos",
-      "translation": "we were"
+      "translation": "we were",
+      "type": "verb"
     },
     {
       "word": "tomé",
-      "translation": "I took / I had"
+      "translation": "I took / I had",
+      "type": "verb"
     },
     {
       "word": "volví",
-      "translation": "I returned / I came back"
+      "translation": "I returned / I came back",
+      "type": "verb"
     },
     {
       "word": "volviste",
-      "translation": "you returned / you came back"
+      "translation": "you returned / you came back",
+      "type": "verb"
     },
     {
       "word": "salí",
-      "translation": "I went out"
+      "translation": "I went out",
+      "type": "verb"
     },
     {
       "word": "saliste",
-      "translation": "you went out"
+      "translation": "you went out",
+      "type": "verb"
     },
     {
       "word": "me acosté",
-      "translation": "I went to bed"
+      "translation": "I went to bed",
+      "type": "verb"
     },
     {
       "word": "me levanté",
-      "translation": "I got up"
+      "translation": "I got up",
+      "type": "verb"
     },
     {
       "word": "¿Te levantaste pronto ayer?",
-      "translation": "did you get up early yesterday"
+      "translation": "did you get up early yesterday",
+      "type": "vocabulary"
     },
     {
       "word": "vimos una película",
-      "translation": "we watched a film / we watched a movie"
+      "translation": "we watched a film / we watched a movie",
+      "type": "vocabulary"
     },
     {
       "word": "hizo un examen",
-      "translation": "he took an exam / she took an exam"
+      "translation": "he took an exam / she took an exam",
+      "type": "vocabulary"
     },
     {
       "word": "conocí",
-      "translation": "I met"
+      "translation": "I met",
+      "type": "verb"
     },
     {
       "word": "bailamos",
-      "translation": "we danced / we dance"
+      "translation": "we danced / we dance",
+      "type": "verb"
     },
     {
       "word": "paseó",
-      "translation": "he went for a walk / she went for a walk"
+      "translation": "he went for a walk / she went for a walk",
+      "type": "verb"
     },
     {
       "word": "vio",
-      "translation": "he saw / she saw / he watched / she watched"
+      "translation": "he saw / she saw / he watched / she watched",
+      "type": "verb"
     },
     {
       "word": "comió",
-      "translation": "he ate / she ate"
+      "translation": "he ate / she ate",
+      "type": "verb"
     },
     {
       "word": "utilizó",
-      "translation": "he used / she used"
+      "translation": "he used / she used",
+      "type": "verb"
     },
     {
       "word": "envió",
-      "translation": "he sent / she sent"
+      "translation": "he sent / she sent",
+      "type": "verb"
     },
     {
       "word": "se acostó",
-      "translation": "he went to bed / she went to bed"
+      "translation": "he went to bed / she went to bed",
+      "type": "verb"
     },
     {
       "word": "fui al gimnasio",
-      "translation": "I went to the gym"
+      "translation": "I went to the gym",
+      "type": "vocabulary"
     },
     {
       "word": "hacer los deberes",
-      "translation": "to do homework"
+      "translation": "to do homework",
+      "type": "vocabulary"
     },
     {
       "word": "ver la televisión",
-      "translation": "to watch television"
+      "translation": "to watch television",
+      "type": "vocabulary"
     },
     {
       "word": "salir con alguien",
-      "translation": "to go out with someone"
+      "translation": "to go out with someone",
+      "type": "vocabulary"
     }
   ]
 }

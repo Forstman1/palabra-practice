@@ -5,322 +5,386 @@
     {
       "word": "la casa",
       "translation": "house / home",
-      "hint": "Mi casa tiene un jardín."
+      "hint": "Mi casa tiene un jardín.",
+      "type": "vocabulary"
     },
     {
       "word": "el piso",
       "translation": "apartment / flat",
-      "hint": "Vivo en un piso en Madrid."
+      "hint": "Vivo en un piso en Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "la habitación",
       "translation": "room",
-      "hint": "La habitación tiene una ventana."
+      "hint": "La habitación tiene una ventana.",
+      "type": "vocabulary"
     },
     {
       "word": "el salón",
       "translation": "living room",
-      "hint": "Vemos la televisión en el salón."
+      "hint": "Vemos la televisión en el salón.",
+      "type": "vocabulary"
     },
     {
       "word": "el dormitorio",
       "translation": "bedroom",
-      "hint": "La cama está en el dormitorio."
+      "hint": "La cama está en el dormitorio.",
+      "type": "vocabulary"
     },
     {
       "word": "el cuarto de baño",
       "translation": "bathroom",
-      "hint": "La ducha está en el cuarto de baño."
+      "hint": "La ducha está en el cuarto de baño.",
+      "type": "vocabulary"
     },
     {
       "word": "el comedor",
       "translation": "dining room",
-      "hint": "Comemos en el comedor."
+      "hint": "Comemos en el comedor.",
+      "type": "vocabulary"
     },
     {
       "word": "la cocina",
       "translation": "kitchen",
-      "hint": "El frigorífico está en la cocina."
+      "hint": "El frigorífico está en la cocina.",
+      "type": "vocabulary"
     },
     {
       "word": "el estudio",
       "translation": "study / home office",
-      "hint": "Trabajo en el estudio de mi casa."
+      "hint": "Trabajo en el estudio de mi casa.",
+      "type": "vocabulary"
     },
     {
       "word": "el jardín",
       "translation": "garden",
-      "hint": "Hay flores en el jardín."
+      "hint": "Hay flores en el jardín.",
+      "type": "vocabulary"
     },
     {
       "word": "la terraza",
       "translation": "terrace",
-      "hint": "La terraza tiene una mesa."
+      "hint": "La terraza tiene una mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "el garaje",
       "translation": "garage",
-      "hint": "El coche está en el garaje."
+      "hint": "El coche está en el garaje.",
+      "type": "vocabulary"
     },
     {
       "word": "la escalera",
       "translation": "stairs",
-      "hint": "Subo por la escalera."
+      "hint": "Subo por la escalera.",
+      "type": "vocabulary"
     },
     {
       "word": "el ascensor",
       "translation": "elevator / lift",
-      "hint": "Subo al tercer piso en ascensor."
+      "hint": "Subo al tercer piso en ascensor.",
+      "type": "vocabulary"
     },
     {
       "word": "la ventana",
       "translation": "window",
-      "hint": "Abro la ventana de mi habitación."
+      "hint": "Abro la ventana de mi habitación.",
+      "type": "vocabulary"
     },
     {
       "word": "la pared",
       "translation": "wall",
-      "hint": "Hay un dibujo en la pared."
+      "hint": "Hay un dibujo en la pared.",
+      "type": "vocabulary"
     },
     {
       "word": "el suelo",
       "translation": "floor",
-      "hint": "La silla está en el suelo."
+      "hint": "La silla está en el suelo.",
+      "type": "vocabulary"
     },
     {
       "word": "el techo",
       "translation": "ceiling",
-      "hint": "La lámpara está en el techo."
+      "hint": "La lámpara está en el techo.",
+      "type": "vocabulary"
     },
     {
       "word": "el sofá",
       "translation": "sofa",
-      "hint": "El sofá está en el salón."
+      "hint": "El sofá está en el salón.",
+      "type": "vocabulary"
     },
     {
       "word": "el sillón",
       "translation": "armchair",
-      "hint": "Leo en el sillón."
+      "hint": "Leo en el sillón.",
+      "type": "vocabulary"
     },
     {
       "word": "la cama",
       "translation": "bed",
-      "hint": "Duermo en la cama."
+      "hint": "Duermo en la cama.",
+      "type": "vocabulary"
     },
     {
       "word": "la mesilla",
       "translation": "bedside table",
-      "hint": "El libro está en la mesilla."
+      "hint": "El libro está en la mesilla.",
+      "type": "vocabulary"
     },
     {
       "word": "el armario",
       "translation": "wardrobe / closet",
-      "hint": "La ropa está en el armario."
+      "hint": "La ropa está en el armario.",
+      "type": "vocabulary"
     },
     {
       "word": "la estantería",
       "translation": "shelf / bookcase",
-      "hint": "Los libros están en la estantería."
+      "hint": "Los libros están en la estantería.",
+      "type": "vocabulary"
     },
     {
       "word": "la mesa",
       "translation": "table",
-      "hint": "Comemos en la mesa."
+      "hint": "Comemos en la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "la silla",
       "translation": "chair",
-      "hint": "La silla está junto a la mesa."
+      "hint": "La silla está junto a la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "la lámpara",
       "translation": "lamp",
-      "hint": "La lámpara está en la mesilla."
+      "hint": "La lámpara está en la mesilla.",
+      "type": "vocabulary"
     },
     {
       "word": "la televisión",
       "translation": "television",
-      "hint": "Veo la televisión en el salón."
+      "hint": "Veo la televisión en el salón.",
+      "type": "vocabulary"
     },
     {
       "word": "la ducha",
       "translation": "shower",
-      "hint": "Me ducho en la ducha."
+      "hint": "Me ducho en la ducha.",
+      "type": "vocabulary"
     },
     {
       "word": "la bañera",
       "translation": "bathtub",
-      "hint": "La bañera está en el baño."
+      "hint": "La bañera está en el baño.",
+      "type": "vocabulary"
     },
     {
       "word": "el lavabo",
       "translation": "sink",
-      "hint": "Me lavo las manos en el lavabo."
+      "hint": "Me lavo las manos en el lavabo.",
+      "type": "vocabulary"
     },
     {
       "word": "el váter",
       "translation": "toilet",
-      "hint": "El váter está en el cuarto de baño."
+      "hint": "El váter está en el cuarto de baño.",
+      "type": "vocabulary"
     },
     {
       "word": "el frigorífico",
       "translation": "refrigerator / fridge",
-      "hint": "La leche está en el frigorífico."
+      "hint": "La leche está en el frigorífico.",
+      "type": "vocabulary"
     },
     {
       "word": "el microondas",
       "translation": "microwave",
-      "hint": "Caliento la comida en el microondas."
+      "hint": "Caliento la comida en el microondas.",
+      "type": "vocabulary"
     },
     {
       "word": "la lavadora",
       "translation": "washing machine",
-      "hint": "La lavadora está en la cocina."
+      "hint": "La lavadora está en la cocina.",
+      "type": "vocabulary"
     },
     {
       "word": "el lavaplatos",
       "translation": "dishwasher",
-      "hint": "Los platos están en el lavaplatos."
+      "hint": "Los platos están en el lavaplatos.",
+      "type": "vocabulary"
     },
     {
       "word": "la calefacción",
       "translation": "heating",
-      "hint": "En invierno usamos la calefacción."
+      "hint": "En invierno usamos la calefacción.",
+      "type": "vocabulary"
     },
     {
       "word": "el aire acondicionado",
       "translation": "air conditioning",
-      "hint": "En verano usamos el aire acondicionado."
+      "hint": "En verano usamos el aire acondicionado.",
+      "type": "vocabulary"
     },
     {
       "word": "delante de",
       "translation": "in front of",
-      "hint": "La mesa está delante del sofá."
+      "hint": "La mesa está delante del sofá.",
+      "type": "vocabulary"
     },
     {
       "word": "detrás de",
       "translation": "behind",
-      "hint": "La lámpara está detrás del sofá."
+      "hint": "La lámpara está detrás del sofá.",
+      "type": "vocabulary"
     },
     {
       "word": "debajo de",
       "translation": "under / below",
-      "hint": "El gato está debajo de la mesa."
+      "hint": "El gato está debajo de la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "encima de",
       "translation": "on top of / above",
-      "hint": "El libro está encima de la mesa."
+      "hint": "El libro está encima de la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "a la izquierda de",
       "translation": "to the left of",
-      "hint": "La silla está a la izquierda de la mesa."
+      "hint": "La silla está a la izquierda de la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "a la derecha de",
       "translation": "to the right of",
-      "hint": "La lámpara está a la derecha del sofá."
+      "hint": "La lámpara está a la derecha del sofá.",
+      "type": "vocabulary"
     },
     {
       "word": "dentro de",
       "translation": "inside",
-      "hint": "Las llaves están dentro del bolso."
+      "hint": "Las llaves están dentro del bolso.",
+      "type": "vocabulary"
     },
     {
       "word": "fuera de",
       "translation": "outside",
-      "hint": "El coche está fuera de la casa."
+      "hint": "El coche está fuera de la casa.",
+      "type": "vocabulary"
     },
     {
       "word": "al lado de",
       "translation": "next to",
-      "hint": "La silla está al lado de la mesa."
+      "hint": "La silla está al lado de la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "enfrente de",
       "translation": "opposite / facing",
-      "hint": "La televisión está enfrente del sofá."
+      "hint": "La televisión está enfrente del sofá.",
+      "type": "vocabulary"
     },
     {
       "word": "alrededor de",
       "translation": "around",
-      "hint": "Las sillas están alrededor de la mesa."
+      "hint": "Las sillas están alrededor de la mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "entre… y…",
       "translation": "between and",
-      "hint": "El sofá está entre la ventana y la puerta."
+      "hint": "El sofá está entre la ventana y la puerta.",
+      "type": "vocabulary"
     },
     {
       "word": "cerca de",
       "translation": "near",
-      "hint": "Mi casa está cerca del parque."
+      "hint": "Mi casa está cerca del parque.",
+      "type": "vocabulary"
     },
     {
       "word": "lejos de",
       "translation": "far from",
-      "hint": "Mi casa está lejos del centro."
+      "hint": "Mi casa está lejos del centro.",
+      "type": "vocabulary"
     },
     {
       "word": "hay",
       "translation": "there is / there are",
-      "hint": "Hay dos sillas en el comedor."
+      "hint": "Hay dos sillas en el comedor.",
+      "type": "verb"
     },
     {
       "word": "¿Qué hay en el comedor?",
       "translation": "what is in the dining room / what's in the dining room",
-      "hint": "¿Qué hay en el comedor? — Una mesa."
+      "hint": "¿Qué hay en el comedor? — Una mesa.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Dónde está el sofá?",
       "translation": "where is the sofa / where's the sofa",
-      "hint": "¿Dónde está el sofá? — En el salón."
+      "hint": "¿Dónde está el sofá? — En el salón.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuántas habitaciones tiene?",
       "translation": "how many rooms does it have",
-      "hint": "¿Cuántas habitaciones tiene? — Tiene tres."
+      "hint": "¿Cuántas habitaciones tiene? — Tiene tres.",
+      "type": "vocabulary"
     },
     {
       "word": "nuevo / nueva",
       "translation": "new",
-      "hint": "El sofá es nuevo y la mesa es nueva."
+      "hint": "El sofá es nuevo y la mesa es nueva.",
+      "type": "vocabulary"
     },
     {
       "word": "antiguo / antigua",
       "translation": "old",
-      "hint": "El piso es antiguo y la casa es antigua."
+      "hint": "El piso es antiguo y la casa es antigua.",
+      "type": "vocabulary"
     },
     {
       "word": "grande",
       "translation": "big / large",
-      "hint": "Mi salón es grande."
+      "hint": "Mi salón es grande.",
+      "type": "vocabulary"
     },
     {
       "word": "pequeño / pequeña",
       "translation": "small",
-      "hint": "El piso es pequeño y la cocina es pequeña."
+      "hint": "El piso es pequeño y la cocina es pequeña.",
+      "type": "vocabulary"
     },
     {
       "word": "tranquilo / tranquila",
       "translation": "quiet / calm",
-      "hint": "El barrio es tranquilo y la calle es tranquila."
+      "hint": "El barrio es tranquilo y la calle es tranquila.",
+      "type": "vocabulary"
     },
     {
       "word": "barato / barata",
       "translation": "cheap / inexpensive",
-      "hint": "El piso es barato y la casa es barata."
+      "hint": "El piso es barato y la casa es barata.",
+      "type": "vocabulary"
     },
     {
       "word": "ancho / ancha",
       "translation": "wide",
-      "hint": "El salón es ancho y la habitación es ancha."
+      "hint": "El salón es ancho y la habitación es ancha.",
+      "type": "vocabulary"
     },
     {
       "word": "estrecho / estrecha",
       "translation": "narrow",
-      "hint": "El pasillo es estrecho y la cocina es estrecha."
+      "hint": "El pasillo es estrecho y la cocina es estrecha.",
+      "type": "vocabulary"
     }
   ]
 }

@@ -5,397 +5,476 @@
     {
       "word": "la familia",
       "translation": "family",
-      "hint": "Mi familia vive en Casablanca."
+      "hint": "Mi familia vive en Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "el padre",
       "translation": "father",
-      "hint": "Mi padre se llama Ahmed."
+      "hint": "Mi padre se llama Ahmed.",
+      "type": "vocabulary"
     },
     {
       "word": "la madre",
       "translation": "mother",
-      "hint": "Mi madre se llama Sara."
+      "hint": "Mi madre se llama Sara.",
+      "type": "vocabulary"
     },
     {
       "word": "los padres",
       "translation": "parents",
-      "hint": "Mis padres viven en Marruecos."
+      "hint": "Mis padres viven en Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el hijo",
       "translation": "son",
-      "hint": "Su hijo tiene cinco años."
+      "hint": "Su hijo tiene cinco años.",
+      "type": "vocabulary"
     },
     {
       "word": "la hija",
       "translation": "daughter",
-      "hint": "Su hija estudia español."
+      "hint": "Su hija estudia español.",
+      "type": "vocabulary"
     },
     {
       "word": "los hijos",
       "translation": "children",
-      "hint": "Mis hijos van a la escuela."
+      "hint": "Mis hijos van a la escuela.",
+      "type": "vocabulary"
     },
     {
       "word": "el hermano",
       "translation": "brother",
-      "hint": "Mi hermano vive en Madrid."
+      "hint": "Mi hermano vive en Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "la hermana",
       "translation": "sister",
-      "hint": "Mi hermana es profesora."
+      "hint": "Mi hermana es profesora.",
+      "type": "vocabulary"
     },
     {
       "word": "el abuelo",
       "translation": "grandfather",
-      "hint": "Mi abuelo tiene ochenta años."
+      "hint": "Mi abuelo tiene ochenta años.",
+      "type": "vocabulary"
     },
     {
       "word": "la abuela",
       "translation": "grandmother",
-      "hint": "Mi abuela vive en Casablanca."
+      "hint": "Mi abuela vive en Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "el nieto",
       "translation": "grandson",
-      "hint": "Su nieto es muy joven."
+      "hint": "Su nieto es muy joven.",
+      "type": "vocabulary"
     },
     {
       "word": "la nieta",
       "translation": "granddaughter",
-      "hint": "Su nieta se llama Ana."
+      "hint": "Su nieta se llama Ana.",
+      "type": "vocabulary"
     },
     {
       "word": "el tío",
       "translation": "uncle",
-      "hint": "Mi tío vive en España."
+      "hint": "Mi tío vive en España.",
+      "type": "vocabulary"
     },
     {
       "word": "la tía",
       "translation": "aunt",
-      "hint": "Mi tía trabaja en un hospital."
+      "hint": "Mi tía trabaja en un hospital.",
+      "type": "vocabulary"
     },
     {
       "word": "el sobrino",
       "translation": "nephew",
-      "hint": "Mi sobrino tiene diez años."
+      "hint": "Mi sobrino tiene diez años.",
+      "type": "vocabulary"
     },
     {
       "word": "la sobrina",
       "translation": "niece",
-      "hint": "Mi sobrina estudia en la escuela."
+      "hint": "Mi sobrina estudia en la escuela.",
+      "type": "vocabulary"
     },
     {
       "word": "el primo",
       "translation": "male cousin",
-      "hint": "Mi primo vive en Rabat."
+      "hint": "Mi primo vive en Rabat.",
+      "type": "vocabulary"
     },
     {
       "word": "la prima",
       "translation": "female cousin",
-      "hint": "Mi prima habla francés."
+      "hint": "Mi prima habla francés.",
+      "type": "vocabulary"
     },
     {
       "word": "el marido / el esposo",
       "translation": "husband",
-      "hint": "Su marido es profesor y su esposo se llama Luis."
+      "hint": "Su marido es profesor y su esposo se llama Luis.",
+      "type": "vocabulary"
     },
     {
       "word": "la mujer / la esposa",
       "translation": "wife",
-      "hint": "Su mujer es médica y su esposa se llama Ana."
+      "hint": "Su mujer es médica y su esposa se llama Ana.",
+      "type": "vocabulary"
     },
     {
       "word": "el novio",
       "translation": "boyfriend",
-      "hint": "El novio de María se llama Luis."
+      "hint": "El novio de María se llama Luis.",
+      "type": "vocabulary"
     },
     {
       "word": "la novia",
       "translation": "girlfriend",
-      "hint": "La novia de Luis se llama María."
+      "hint": "La novia de Luis se llama María.",
+      "type": "vocabulary"
     },
     {
       "word": "casado / casada",
       "translation": "married",
-      "hint": "Juan está casado y Ana está casada."
+      "hint": "Juan está casado y Ana está casada.",
+      "type": "vocabulary"
     },
     {
       "word": "soltero / soltera",
       "translation": "single",
-      "hint": "Juan está soltero y Ana está soltera."
+      "hint": "Juan está soltero y Ana está soltera.",
+      "type": "vocabulary"
     },
     {
       "word": "el estado civil",
       "translation": "marital status",
-      "hint": "¿Cuál es tu estado civil?"
+      "hint": "¿Cuál es tu estado civil?",
+      "type": "vocabulary"
     },
     {
       "word": "la edad",
       "translation": "age",
-      "hint": "¿Cuál es su edad?"
+      "hint": "¿Cuál es su edad?",
+      "type": "vocabulary"
     },
     {
       "word": "el año",
       "translation": "year",
-      "hint": "Un año tiene doce meses."
+      "hint": "Un año tiene doce meses.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Estás casado?",
       "translation": "are you married",
-      "hint": "¿Estás casado? — Sí, estoy casado."
+      "hint": "¿Estás casado? — Sí, estoy casado.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Estás casada?",
       "translation": "are you married",
-      "hint": "¿Estás casada? — No, estoy soltera."
+      "hint": "¿Estás casada? — No, estoy soltera.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Tienes hijos?",
       "translation": "do you have children",
-      "hint": "¿Tienes hijos? — Sí, dos."
+      "hint": "¿Tienes hijos? — Sí, dos.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Tienes hermanos?",
       "translation": "do you have siblings / do you have brothers or sisters",
-      "hint": "¿Tienes hermanos? — Sí, un hermano."
+      "hint": "¿Tienes hermanos? — Sí, un hermano.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuántos años tiene?",
       "translation": "how old is he / how old is she",
-      "hint": "¿Cuántos años tiene tu hermana?"
+      "hint": "¿Cuántos años tiene tu hermana?",
+      "type": "vocabulary"
     },
     {
       "word": "¿A qué te dedicas?",
       "translation": "what do you do for work / what do you do",
-      "hint": "¿A qué te dedicas? — Soy ingeniero."
+      "hint": "¿A qué te dedicas? — Soy ingeniero.",
+      "type": "vocabulary"
     },
     {
       "word": "tenemos",
       "translation": "we have",
-      "hint": "Tenemos dos hijos."
+      "hint": "Tenemos dos hijos.",
+      "type": "verb"
     },
     {
       "word": "mi",
       "translation": "my",
-      "hint": "Mi hermana vive aquí."
+      "hint": "Mi hermana vive aquí.",
+      "type": "vocabulary"
     },
     {
       "word": "tu",
       "translation": "your",
-      "hint": "¿Tu hermano trabaja aquí?"
+      "hint": "¿Tu hermano trabaja aquí?",
+      "type": "vocabulary"
     },
     {
       "word": "su",
       "translation": "his / her / your",
-      "hint": "Su madre es profesora."
+      "hint": "Su madre es profesora.",
+      "type": "vocabulary"
     },
     {
       "word": "los dos",
       "translation": "both of them / both",
-      "hint": "Mis padres trabajan; los dos son profesores."
+      "hint": "Mis padres trabajan; los dos son profesores.",
+      "type": "vocabulary"
     },
     {
       "word": "joven",
       "translation": "young",
-      "hint": "Mi hermano es joven."
+      "hint": "Mi hermano es joven.",
+      "type": "vocabulary"
     },
     {
       "word": "alto / alta",
       "translation": "tall",
-      "hint": "Mi hermano es alto y mi hermana es alta."
+      "hint": "Mi hermano es alto y mi hermana es alta.",
+      "type": "vocabulary"
     },
     {
       "word": "bajo / baja",
       "translation": "short",
-      "hint": "Mi hermano es bajo y mi hermana es baja."
+      "hint": "Mi hermano es bajo y mi hermana es baja.",
+      "type": "vocabulary"
     },
     {
       "word": "guapo / guapa",
       "translation": "handsome / pretty",
-      "hint": "Él es guapo y ella es guapa."
+      "hint": "Él es guapo y ella es guapa.",
+      "type": "vocabulary"
     },
     {
       "word": "moreno / morena",
       "translation": "dark-haired / dark-complexioned",
-      "hint": "Mi hermano es moreno y mi hermana es morena."
+      "hint": "Mi hermano es moreno y mi hermana es morena.",
+      "type": "vocabulary"
     },
     {
       "word": "las gafas",
       "translation": "glasses",
-      "hint": "Mi madre lleva gafas."
+      "hint": "Mi madre lleva gafas.",
+      "type": "vocabulary"
     },
     {
       "word": "los ojos",
       "translation": "eyes",
-      "hint": "Mi hermano tiene los ojos marrones."
+      "hint": "Mi hermano tiene los ojos marrones.",
+      "type": "vocabulary"
     },
     {
       "word": "marrón / marrones",
       "translation": "brown",
-      "hint": "Tiene un perro marrón y dos perros marrones."
+      "hint": "Tiene un perro marrón y dos perros marrones.",
+      "type": "vocabulary"
     },
     {
       "word": "inteligente",
       "translation": "intelligent / smart",
-      "hint": "Mi hermana es inteligente."
+      "hint": "Mi hermana es inteligente.",
+      "type": "vocabulary"
     },
     {
       "word": "tonto / tonta",
       "translation": "silly / foolish",
-      "hint": "El personaje es tonto y su amiga es tonta."
+      "hint": "El personaje es tonto y su amiga es tonta.",
+      "type": "vocabulary"
     },
     {
       "word": "tímido / tímida",
       "translation": "shy",
-      "hint": "Mi hermano es tímido y mi hermana es tímida."
+      "hint": "Mi hermano es tímido y mi hermana es tímida.",
+      "type": "vocabulary"
     },
     {
       "word": "simpático / simpática",
       "translation": "friendly / nice",
-      "hint": "Mi hermano es simpático y mi hermana es simpática."
+      "hint": "Mi hermano es simpático y mi hermana es simpática.",
+      "type": "vocabulary"
     },
     {
       "word": "antipático / antipática",
       "translation": "unfriendly / unpleasant",
-      "hint": "Él es antipático y ella es antipática."
+      "hint": "Él es antipático y ella es antipática.",
+      "type": "vocabulary"
     },
     {
       "word": "gracioso / graciosa",
       "translation": "funny",
-      "hint": "Mi amigo es gracioso y mi amiga es graciosa."
+      "hint": "Mi amigo es gracioso y mi amiga es graciosa.",
+      "type": "vocabulary"
     },
     {
       "word": "alegre",
       "translation": "cheerful",
-      "hint": "Mi abuela es alegre."
+      "hint": "Mi abuela es alegre.",
+      "type": "vocabulary"
     },
     {
       "word": "serio / seria",
       "translation": "serious",
-      "hint": "Mi padre es serio y mi madre es seria."
+      "hint": "Mi padre es serio y mi madre es seria.",
+      "type": "vocabulary"
     },
     {
       "word": "sociable",
       "translation": "sociable",
-      "hint": "Mi amiga es sociable."
+      "hint": "Mi amiga es sociable.",
+      "type": "vocabulary"
     },
     {
       "word": "trabajador / trabajadora",
       "translation": "hard-working / hardworking",
-      "hint": "Mi padre es trabajador y mi madre es trabajadora."
+      "hint": "Mi padre es trabajador y mi madre es trabajadora.",
+      "type": "vocabulary"
     },
     {
       "word": "bastante",
       "translation": "quite / fairly",
-      "hint": "Mi hermano es bastante alto."
+      "hint": "Mi hermano es bastante alto.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo es?",
       "translation": "what is he like / what is she like",
-      "hint": "¿Cómo es tu hermana? — Es simpática."
+      "hint": "¿Cómo es tu hermana? — Es simpática.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Quién es?",
       "translation": "who is he / who is she",
-      "hint": "¿Quién es? — Es mi padre."
+      "hint": "¿Quién es? — Es mi padre.",
+      "type": "vocabulary"
     },
     {
       "word": "el familiar / la familiar",
       "translation": "relative / family member",
-      "hint": "Un familiar de María vive en Madrid."
+      "hint": "Un familiar de María vive en Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "el hermano mayor",
       "translation": "older brother",
-      "hint": "Mi hermano mayor tiene treinta años."
+      "hint": "Mi hermano mayor tiene treinta años.",
+      "type": "vocabulary"
     },
     {
       "word": "mayor",
       "translation": "older / eldest",
-      "hint": "Mi hermana es mayor que yo."
+      "hint": "Mi hermana es mayor que yo.",
+      "type": "vocabulary"
     },
     {
       "word": "mis",
       "translation": "my",
-      "hint": "Mis padres viven aquí."
+      "hint": "Mis padres viven aquí.",
+      "type": "vocabulary"
     },
     {
       "word": "tus",
       "translation": "your",
-      "hint": "¿Tus hermanos viven aquí?"
+      "hint": "¿Tus hermanos viven aquí?",
+      "type": "vocabulary"
     },
     {
       "word": "sus",
       "translation": "his / her / your",
-      "hint": "Sus hijos estudian en Madrid."
+      "hint": "Sus hijos estudian en Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "tengo",
       "translation": "I have",
-      "hint": "Tengo una hermana."
+      "hint": "Tengo una hermana.",
+      "type": "verb"
     },
     {
       "word": "tienes",
       "translation": "you have",
-      "hint": "¿Tienes hermanos?"
+      "hint": "¿Tienes hermanos?",
+      "type": "verb"
     },
     {
       "word": "tiene",
       "translation": "he has / she has",
-      "hint": "Mi madre tiene dos hijos."
+      "hint": "Mi madre tiene dos hijos.",
+      "type": "verb"
     },
     {
       "word": "tenéis",
       "translation": "you have",
-      "hint": "¿Tenéis hermanos? — Sí, tenemos dos."
+      "hint": "¿Tenéis hermanos? — Sí, tenemos dos.",
+      "type": "verb"
     },
     {
       "word": "¿Cuántos años tiene tu hijo?",
       "translation": "how old is your son",
-      "hint": "¿Cuántos años tiene tu hijo? — Tiene cinco."
+      "hint": "¿Cuántos años tiene tu hijo? — Tiene cinco.",
+      "type": "vocabulary"
     },
     {
       "word": "está casado / casada",
       "translation": "he is married / she is married",
-      "hint": "Mi hermano está casado y mi hermana está casada."
+      "hint": "Mi hermano está casado y mi hermana está casada.",
+      "type": "vocabulary"
     },
     {
       "word": "está soltero / soltera",
       "translation": "he is single / she is single",
-      "hint": "Mi hermano está soltero y mi hermana está soltera."
+      "hint": "Mi hermano está soltero y mi hermana está soltera.",
+      "type": "vocabulary"
     },
     {
       "word": "jubilado / jubilada",
       "translation": "retired",
-      "hint": "Mi abuelo está jubilado y mi abuela está jubilada."
+      "hint": "Mi abuelo está jubilado y mi abuela está jubilada.",
+      "type": "vocabulary"
     },
     {
       "word": "la barba",
       "translation": "beard",
-      "hint": "Mi padre tiene barba."
+      "hint": "Mi padre tiene barba.",
+      "type": "vocabulary"
     },
     {
       "word": "lleva barba",
       "translation": "he has a beard",
-      "hint": "Mi hermano lleva barba."
+      "hint": "Mi hermano lleva barba.",
+      "type": "vocabulary"
     },
     {
       "word": "tiene los ojos negros",
       "translation": "he has black eyes / she has black eyes",
-      "hint": "Mi hermana tiene los ojos negros."
+      "hint": "Mi hermana tiene los ojos negros.",
+      "type": "vocabulary"
     },
     {
       "word": "muchas gracias",
       "translation": "thank you very much",
-      "hint": "Muchas gracias por tu ayuda."
+      "hint": "Muchas gracias por tu ayuda.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Quién es este?",
       "translation": "who is this",
-      "hint": "¿Quién es este? — Es mi hermano."
+      "hint": "¿Quién es este? — Es mi hermano.",
+      "type": "vocabulary"
     }
   ]
 }

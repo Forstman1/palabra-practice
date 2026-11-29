@@ -4,239 +4,298 @@
   "words": [
     {
       "word": "saber",
-      "translation": "to know / to know how"
+      "translation": "to know / to know how",
+      "type": "verb"
     },
     {
       "word": "sé",
-      "translation": "I know / I know how"
+      "translation": "I know / I know how",
+      "type": "verb"
     },
     {
       "word": "sabes",
-      "translation": "you know / you know how"
+      "translation": "you know / you know how",
+      "type": "verb"
     },
     {
       "word": "no sé",
-      "translation": "I don't know / I do not know"
+      "translation": "I don't know / I do not know",
+      "type": "verb"
     },
     {
       "word": "¿Sabes nadar?",
-      "translation": "can you swim / do you know how to swim"
+      "translation": "can you swim / do you know how to swim",
+      "type": "vocabulary"
     },
     {
       "word": "sé nadar",
-      "translation": "I can swim / I know how to swim"
+      "translation": "I can swim / I know how to swim",
+      "type": "vocabulary"
     },
     {
       "word": "¿Sabes conducir?",
-      "translation": "can you drive / do you know how to drive"
+      "translation": "can you drive / do you know how to drive",
+      "type": "vocabulary"
     },
     {
       "word": "¿Sabes esquiar?",
-      "translation": "can you ski / do you know how to ski"
+      "translation": "can you ski / do you know how to ski",
+      "type": "vocabulary"
     },
     {
       "word": "saber informática",
-      "translation": "to know about computers / to know computing"
+      "translation": "to know about computers / to know computing",
+      "type": "vocabulary"
     },
     {
       "word": "conocer",
-      "translation": "to know / to be familiar with"
+      "translation": "to know / to be familiar with",
+      "type": "verb"
     },
     {
       "word": "conozco",
-      "translation": "I know / I am familiar with"
+      "translation": "I know / I am familiar with",
+      "type": "verb"
     },
     {
       "word": "conoces",
-      "translation": "you know / you are familiar with"
+      "translation": "you know / you are familiar with",
+      "type": "verb"
     },
     {
       "word": "no conozco",
-      "translation": "I don't know / I do not know"
+      "translation": "I don't know / I do not know",
+      "type": "verb"
     },
     {
       "word": "¿Conoces a Diana?",
-      "translation": "do you know Diana"
+      "translation": "do you know Diana",
+      "type": "vocabulary"
     },
     {
       "word": "conocer otras culturas",
-      "translation": "to learn about other cultures / to know other cultures"
+      "translation": "to learn about other cultures / to know other cultures",
+      "type": "vocabulary"
     },
     {
       "word": "nadar",
-      "translation": "to swim / swim"
+      "translation": "to swim / swim",
+      "type": "verb"
     },
     {
       "word": "cantar",
-      "translation": "to sing / sing"
+      "translation": "to sing / sing",
+      "type": "verb"
     },
     {
       "word": "jugar a las cartas",
-      "translation": "to play cards / play cards"
+      "translation": "to play cards / play cards",
+      "type": "vocabulary"
     },
     {
       "word": "tocar un instrumento musical",
-      "translation": "to play a musical instrument / play a musical instrument"
+      "translation": "to play a musical instrument / play a musical instrument",
+      "type": "vocabulary"
     },
     {
       "word": "jugar al ajedrez",
-      "translation": "to play chess / play chess"
+      "translation": "to play chess / play chess",
+      "type": "vocabulary"
     },
     {
       "word": "conducir",
-      "translation": "to drive / drive"
+      "translation": "to drive / drive",
+      "type": "verb"
     },
     {
       "word": "jugar al baloncesto",
-      "translation": "to play basketball / play basketball"
+      "translation": "to play basketball / play basketball",
+      "type": "vocabulary"
     },
     {
       "word": "esquiar",
-      "translation": "to ski / ski"
+      "translation": "to ski / ski",
+      "type": "verb"
     },
     {
       "word": "pintar",
-      "translation": "to paint / paint"
+      "translation": "to paint / paint",
+      "type": "verb"
     },
     {
       "word": "bailar",
-      "translation": "to dance / dance"
+      "translation": "to dance / dance",
+      "type": "verb"
     },
     {
       "word": "tocar la guitarra",
-      "translation": "to play the guitar / play the guitar"
+      "translation": "to play the guitar / play the guitar",
+      "type": "vocabulary"
     },
     {
       "word": "jugar al fútbol",
-      "translation": "to play football / play soccer"
+      "translation": "to play football / play soccer",
+      "type": "vocabulary"
     },
     {
       "word": "cocinar",
-      "translation": "to cook / cook"
+      "translation": "to cook / cook",
+      "type": "verb"
     },
     {
       "word": "hablar idiomas",
-      "translation": "to speak languages / speak languages"
+      "translation": "to speak languages / speak languages",
+      "type": "vocabulary"
     },
     {
       "word": "viajar",
-      "translation": "to travel / travel"
+      "translation": "to travel / travel",
+      "type": "verb"
     },
     {
       "word": "bien",
-      "translation": "well"
+      "translation": "well",
+      "type": "vocabulary"
     },
     {
       "word": "bastante bien",
-      "translation": "quite well / fairly well"
+      "translation": "quite well / fairly well",
+      "type": "vocabulary"
     },
     {
       "word": "mal",
-      "translation": "badly"
+      "translation": "badly",
+      "type": "vocabulary"
     },
     {
       "word": "así, así",
-      "translation": "so-so / so so"
+      "translation": "so-so / so so",
+      "type": "vocabulary"
     },
     {
       "word": "¿Nadas bien?",
-      "translation": "do you swim well"
+      "translation": "do you swim well",
+      "type": "vocabulary"
     },
     {
       "word": "yo también",
-      "translation": "me too / I do too"
+      "translation": "me too / I do too",
+      "type": "vocabulary"
     },
     {
       "word": "yo tampoco",
-      "translation": "me neither / I don't either"
+      "translation": "me neither / I don't either",
+      "type": "vocabulary"
     },
     {
       "word": "yo sí",
-      "translation": "I do"
+      "translation": "I do",
+      "type": "vocabulary"
     },
     {
       "word": "yo no",
-      "translation": "I don't / I do not"
+      "translation": "I don't / I do not",
+      "type": "vocabulary"
     },
     {
       "word": "creer",
-      "translation": "to believe / to think"
+      "translation": "to believe / to think",
+      "type": "verb"
     },
     {
       "word": "yo creo que…",
-      "translation": "I think that"
+      "translation": "I think that",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué opinas?",
-      "translation": "what do you think"
+      "translation": "what do you think",
+      "type": "vocabulary"
     },
     {
       "word": "interesante",
-      "translation": "interesting"
+      "translation": "interesting",
+      "type": "vocabulary"
     },
     {
       "word": "importante",
-      "translation": "important"
+      "translation": "important",
+      "type": "vocabulary"
     },
     {
       "word": "bueno / buena",
-      "translation": "good"
+      "translation": "good",
+      "type": "vocabulary"
     },
     {
       "word": "divertido / divertida",
-      "translation": "fun / entertaining"
+      "translation": "fun / entertaining",
+      "type": "vocabulary"
     },
     {
       "word": "difícil",
-      "translation": "difficult / hard"
+      "translation": "difficult / hard",
+      "type": "vocabulary"
     },
     {
       "word": "necesario / necesaria",
-      "translation": "necessary"
+      "translation": "necessary",
+      "type": "vocabulary"
     },
     {
       "word": "malo / mala",
-      "translation": "bad"
+      "translation": "bad",
+      "type": "vocabulary"
     },
     {
       "word": "aburrido / aburrida",
-      "translation": "boring"
+      "translation": "boring",
+      "type": "vocabulary"
     },
     {
       "word": "fácil",
-      "translation": "easy"
+      "translation": "easy",
+      "type": "vocabulary"
     },
     {
       "word": "útil",
-      "translation": "useful"
+      "translation": "useful",
+      "type": "vocabulary"
     },
     {
       "word": "demasiado",
-      "translation": "too much / too"
+      "translation": "too much / too",
+      "type": "vocabulary"
     },
     {
       "word": "el idioma",
-      "translation": "language"
+      "translation": "language",
+      "type": "vocabulary"
     },
     {
       "word": "la informática",
-      "translation": "computing / information technology"
+      "translation": "computing / information technology",
+      "type": "vocabulary"
     },
     {
       "word": "la cultura",
-      "translation": "culture"
+      "translation": "culture",
+      "type": "vocabulary"
     },
     {
       "word": "el instrumento musical",
-      "translation": "musical instrument"
+      "translation": "musical instrument",
+      "type": "vocabulary"
     },
     {
       "word": "el ajedrez",
-      "translation": "chess"
+      "translation": "chess",
+      "type": "vocabulary"
     },
     {
       "word": "las cartas",
-      "translation": "cards"
+      "translation": "cards",
+      "type": "vocabulary"
     }
   ]
 }

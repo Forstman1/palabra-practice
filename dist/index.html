@@ -23,19 +23,25 @@
   <main class="shell workspace">
     <header class="study-heading">
       <div>
+        <p class="eyebrow">A little practice, every day</p>
         <h1>Practice</h1>
-        <p class="deck-meta"><span id="deckName">My word list</span><span id="groupRange" hidden></span></p>
+        <p class="deck-meta"><span id="deckName">Lesson 1 · Greetings</span><span id="groupRange" hidden></span></p>
       </div>
       <button class="button quiet" id="manageWords" type="button">View words <span class="word-count" id="count">0</span></button>
     </header>
 
+    <nav class="section-switch" aria-label="Practice section">
+      <button type="button" class="section-choice" id="vocabularySection" aria-pressed="true"><strong>Vocabulary</strong><span>Words & phrases</span></button>
+      <button type="button" class="section-choice" id="verbsSection" aria-pressed="false"><strong>Verbs</strong><span>Actions & verb forms</span></button>
+    </nav>
+
     <details id="setup" class="setup" open>
       <summary>Practice setup</summary>
       <div class="setup-fields">
+        <p class="saved-progress" id="savedProgress" role="status">Your lesson position is saved in this browser.</p>
         <div class="field">
           <label for="pool">Word pool</label>
           <select id="pool">
-              <option value="custom">My word list</option>
               <option value="lesson-1">Lesson 1 · Greetings</option>
               <option value="lesson-2">Lesson 2 · Origin and languages</option>
               <option value="lesson-3">Lesson 3 · Personal information</option>
@@ -71,7 +77,7 @@
           </select>
         </div>
       </div>
-      <div class="setup-footer"><button class="button quiet" id="edit" type="button">Edit my word list</button></div>
+      <div hidden><button id="edit" type="button">Edit my word list</button></div>
     </details>
 
     <section class="practice" aria-label="Flashcard practice">

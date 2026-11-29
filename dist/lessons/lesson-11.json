@@ -4,171 +4,213 @@
   "words": [
     {
       "word": "el día",
-      "translation": "day"
+      "translation": "day",
+      "type": "vocabulary"
     },
     {
       "word": "un día normal",
-      "translation": "a normal day"
+      "translation": "a normal day",
+      "type": "vocabulary"
     },
     {
       "word": "todos los días",
-      "translation": "every day"
+      "translation": "every day",
+      "type": "vocabulary"
     },
     {
       "word": "levantarse",
-      "translation": "to get up / get up"
+      "translation": "to get up / get up",
+      "type": "verb"
     },
     {
       "word": "me levanto",
-      "translation": "I get up"
+      "translation": "I get up",
+      "type": "verb"
     },
     {
       "word": "¿A qué hora te levantas?",
-      "translation": "what time do you get up"
+      "translation": "what time do you get up",
+      "type": "vocabulary"
     },
     {
       "word": "ducharse",
-      "translation": "to take a shower / take a shower"
+      "translation": "to take a shower / take a shower",
+      "type": "verb"
     },
     {
       "word": "me ducho",
-      "translation": "I take a shower"
+      "translation": "I take a shower",
+      "type": "verb"
     },
     {
       "word": "lavarse",
-      "translation": "to wash oneself"
+      "translation": "to wash oneself",
+      "type": "verb"
     },
     {
       "word": "me lavo los dientes",
-      "translation": "I brush my teeth"
+      "translation": "I brush my teeth",
+      "type": "vocabulary"
     },
     {
       "word": "desayunar",
-      "translation": "to have breakfast / have breakfast"
+      "translation": "to have breakfast / have breakfast",
+      "type": "verb"
     },
     {
       "word": "desayuno",
-      "translation": "I have breakfast"
+      "translation": "I have breakfast",
+      "type": "verb"
     },
     {
       "word": "comer",
-      "translation": "to eat / to have lunch"
+      "translation": "to eat / to have lunch",
+      "type": "verb"
     },
     {
       "word": "como",
-      "translation": "I eat / I have lunch"
+      "translation": "I eat / I have lunch",
+      "type": "verb"
     },
     {
       "word": "cenar",
-      "translation": "to have dinner / have dinner"
+      "translation": "to have dinner / have dinner",
+      "type": "verb"
     },
     {
       "word": "ceno",
-      "translation": "I have dinner"
+      "translation": "I have dinner",
+      "type": "verb"
     },
     {
       "word": "trabajar",
-      "translation": "to work / work"
+      "translation": "to work / work",
+      "type": "verb"
     },
     {
       "word": "empiezo a trabajar",
-      "translation": "I start working"
+      "translation": "I start working",
+      "type": "vocabulary"
     },
     {
       "word": "terminar",
-      "translation": "to finish / finish"
+      "translation": "to finish / finish",
+      "type": "verb"
     },
     {
       "word": "termino de trabajar",
-      "translation": "I finish working"
+      "translation": "I finish working",
+      "type": "vocabulary"
     },
     {
       "word": "volver",
-      "translation": "to return / come back"
+      "translation": "to return / come back",
+      "type": "verb"
     },
     {
       "word": "vuelvo a casa",
-      "translation": "I return home / I come back home"
+      "translation": "I return home / I come back home",
+      "type": "vocabulary"
     },
     {
       "word": "acostarse",
-      "translation": "to go to bed / go to bed"
+      "translation": "to go to bed / go to bed",
+      "type": "verb"
     },
     {
       "word": "me acuesto",
-      "translation": "I go to bed"
+      "translation": "I go to bed",
+      "type": "verb"
     },
     {
       "word": "¿A qué hora te acuestas?",
-      "translation": "what time do you go to bed"
+      "translation": "what time do you go to bed",
+      "type": "vocabulary"
     },
     {
       "word": "leer",
-      "translation": "to read / read"
+      "translation": "to read / read",
+      "type": "verb"
     },
     {
       "word": "leo el periódico",
-      "translation": "I read the newspaper"
+      "translation": "I read the newspaper",
+      "type": "vocabulary"
     },
     {
       "word": "ir al cine",
-      "translation": "to go to the cinema / go to the cinema"
+      "translation": "to go to the cinema / go to the cinema",
+      "type": "vocabulary"
     },
     {
       "word": "salir",
-      "translation": "to go out / go out"
+      "translation": "to go out / go out",
+      "type": "verb"
     },
     {
       "word": "hacer",
-      "translation": "to do / make"
+      "translation": "to do / make",
+      "type": "verb"
     },
     {
       "word": "hago",
-      "translation": "I do / I make"
+      "translation": "I do / I make",
+      "type": "verb"
     },
     {
       "word": "¿Qué haces por la tarde?",
-      "translation": "what do you do in the afternoon"
+      "translation": "what do you do in the afternoon",
+      "type": "vocabulary"
     },
     {
       "word": "normalmente",
-      "translation": "normally / usually"
+      "translation": "normally / usually",
+      "type": "vocabulary"
     },
     {
       "word": "siempre",
-      "translation": "always"
+      "translation": "always",
+      "type": "vocabulary"
     },
     {
       "word": "luego",
-      "translation": "then / later"
+      "translation": "then / later",
+      "type": "vocabulary"
     },
     {
       "word": "sobre las diez",
-      "translation": "around ten o'clock / around ten"
+      "translation": "around ten o'clock / around ten",
+      "type": "vocabulary"
     },
     {
       "word": "más o menos",
-      "translation": "more or less / approximately"
+      "translation": "more or less / approximately",
+      "type": "vocabulary"
     },
     {
       "word": "más tarde",
-      "translation": "later"
+      "translation": "later",
+      "type": "vocabulary"
     },
     {
       "word": "un cuarto de hora",
-      "translation": "a quarter of an hour / fifteen minutes"
+      "translation": "a quarter of an hour / fifteen minutes",
+      "type": "vocabulary"
     },
     {
       "word": "por la mañana",
-      "translation": "in the morning"
+      "translation": "in the morning",
+      "type": "vocabulary"
     },
     {
       "word": "por la tarde",
-      "translation": "in the afternoon"
+      "translation": "in the afternoon",
+      "type": "vocabulary"
     },
     {
       "word": "por la noche",
-      "translation": "at night / in the evening"
+      "translation": "at night / in the evening",
+      "type": "vocabulary"
     }
   ]
 }

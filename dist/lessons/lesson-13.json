@@ -4,275 +4,343 @@
   "words": [
     {
       "word": "el trabajo",
-      "translation": "work / job"
+      "translation": "work / job",
+      "type": "vocabulary"
     },
     {
       "word": "trabajar",
-      "translation": "to work / work"
+      "translation": "to work / work",
+      "type": "verb"
     },
     {
       "word": "los estudios",
-      "translation": "studies"
+      "translation": "studies",
+      "type": "vocabulary"
     },
     {
       "word": "el jefe / la jefa",
-      "translation": "boss"
+      "translation": "boss",
+      "type": "vocabulary"
     },
     {
       "word": "el cliente / la clienta",
-      "translation": "customer / client"
+      "translation": "customer / client",
+      "type": "vocabulary"
     },
     {
       "word": "la empresa",
-      "translation": "company"
+      "translation": "company",
+      "type": "vocabulary"
     },
     {
       "word": "la oficina",
-      "translation": "office"
+      "translation": "office",
+      "type": "vocabulary"
     },
     {
       "word": "la reunión",
-      "translation": "meeting"
+      "translation": "meeting",
+      "type": "vocabulary"
     },
     {
       "word": "la reunión de equipo",
-      "translation": "team meeting"
+      "translation": "team meeting",
+      "type": "vocabulary"
     },
     {
       "word": "el sueldo",
-      "translation": "salary / pay"
+      "translation": "salary / pay",
+      "type": "vocabulary"
     },
     {
       "word": "las vacaciones",
-      "translation": "vacation / holidays"
+      "translation": "vacation / holidays",
+      "type": "vocabulary"
     },
     {
       "word": "las condiciones de trabajo",
-      "translation": "working conditions"
+      "translation": "working conditions",
+      "type": "vocabulary"
     },
     {
       "word": "estar en paro",
-      "translation": "to be unemployed / be unemployed"
+      "translation": "to be unemployed / be unemployed",
+      "type": "vocabulary"
     },
     {
       "word": "estoy en paro",
-      "translation": "I'm unemployed / I am unemployed"
+      "translation": "I'm unemployed / I am unemployed",
+      "type": "vocabulary"
     },
     {
       "word": "ganar",
-      "translation": "to earn / earn"
+      "translation": "to earn / earn",
+      "type": "verb"
     },
     {
       "word": "gano poco",
-      "translation": "I earn little / I don't earn much / I do not earn much"
+      "translation": "I earn little / I don't earn much / I do not earn much",
+      "type": "vocabulary"
     },
     {
       "word": "trabajar mucho",
-      "translation": "to work a lot / work a lot"
+      "translation": "to work a lot / work a lot",
+      "type": "vocabulary"
     },
     {
       "word": "hablar por teléfono",
-      "translation": "to talk on the phone / talk on the phone"
+      "translation": "to talk on the phone / talk on the phone",
+      "type": "vocabulary"
     },
     {
       "word": "enviar correos electrónicos",
-      "translation": "to send emails / send emails"
+      "translation": "to send emails / send emails",
+      "type": "vocabulary"
     },
     {
       "word": "llegar tarde",
-      "translation": "to arrive late / arrive late"
+      "translation": "to arrive late / arrive late",
+      "type": "vocabulary"
     },
     {
       "word": "ir al extranjero",
-      "translation": "to go abroad / go abroad"
+      "translation": "to go abroad / go abroad",
+      "type": "vocabulary"
     },
     {
       "word": "el taxista / la taxista",
-      "translation": "taxi driver"
+      "translation": "taxi driver",
+      "type": "vocabulary"
     },
     {
       "word": "el fotógrafo / la fotógrafa",
-      "translation": "photographer"
+      "translation": "photographer",
+      "type": "vocabulary"
     },
     {
       "word": "el músico / la música",
-      "translation": "musician"
+      "translation": "musician",
+      "type": "vocabulary"
     },
     {
       "word": "el peluquero / la peluquera",
-      "translation": "hairdresser"
+      "translation": "hairdresser",
+      "type": "vocabulary"
     },
     {
       "word": "el funcionario / la funcionaria",
-      "translation": "civil servant"
+      "translation": "civil servant",
+      "type": "vocabulary"
     },
     {
       "word": "el empresario / la empresaria",
-      "translation": "businessperson"
+      "translation": "businessperson",
+      "type": "vocabulary"
     },
     {
       "word": "la azafata",
-      "translation": "flight attendant"
+      "translation": "flight attendant",
+      "type": "vocabulary"
     },
     {
       "word": "el profesor / la profesora",
-      "translation": "teacher"
+      "translation": "teacher",
+      "type": "vocabulary"
     },
     {
       "word": "hacer fotos",
-      "translation": "to take photos / take photos"
+      "translation": "to take photos / take photos",
+      "type": "vocabulary"
     },
     {
       "word": "dar clases",
-      "translation": "to teach / give classes"
+      "translation": "to teach / give classes",
+      "type": "vocabulary"
     },
     {
       "word": "conducir",
-      "translation": "to drive / drive"
+      "translation": "to drive / drive",
+      "type": "verb"
     },
     {
       "word": "cortar el pelo",
-      "translation": "to cut hair / cut hair"
+      "translation": "to cut hair / cut hair",
+      "type": "vocabulary"
     },
     {
       "word": "tocar la guitarra",
-      "translation": "to play the guitar / play the guitar"
+      "translation": "to play the guitar / play the guitar",
+      "type": "vocabulary"
     },
     {
       "word": "tener una empresa",
-      "translation": "to own a company / have a company"
+      "translation": "to own a company / have a company",
+      "type": "vocabulary"
     },
     {
       "word": "el medio de transporte",
-      "translation": "means of transport"
+      "translation": "means of transport",
+      "type": "vocabulary"
     },
     {
       "word": "el metro",
-      "translation": "metro / subway"
+      "translation": "metro / subway",
+      "type": "vocabulary"
     },
     {
       "word": "el autobús",
-      "translation": "bus"
+      "translation": "bus",
+      "type": "vocabulary"
     },
     {
       "word": "el tren",
-      "translation": "train"
+      "translation": "train",
+      "type": "vocabulary"
     },
     {
       "word": "el avión",
-      "translation": "plane"
+      "translation": "plane",
+      "type": "vocabulary"
     },
     {
       "word": "el coche",
-      "translation": "car"
+      "translation": "car",
+      "type": "vocabulary"
     },
     {
       "word": "la bicicleta",
-      "translation": "bicycle"
+      "translation": "bicycle",
+      "type": "vocabulary"
     },
     {
       "word": "la moto",
-      "translation": "motorcycle"
+      "translation": "motorcycle",
+      "type": "vocabulary"
     },
     {
       "word": "el taxi",
-      "translation": "taxi"
+      "translation": "taxi",
+      "type": "vocabulary"
     },
     {
       "word": "a pie",
-      "translation": "on foot"
+      "translation": "on foot",
+      "type": "vocabulary"
     },
     {
       "word": "andando",
-      "translation": "walking / on foot"
+      "translation": "walking / on foot",
+      "type": "vocabulary"
     },
     {
       "word": "en coche",
-      "translation": "by car"
+      "translation": "by car",
+      "type": "vocabulary"
     },
     {
       "word": "en autobús",
-      "translation": "by bus"
+      "translation": "by bus",
+      "type": "vocabulary"
     },
     {
       "word": "en tren",
-      "translation": "by train"
+      "translation": "by train",
+      "type": "vocabulary"
     },
     {
       "word": "en avión",
-      "translation": "by plane"
+      "translation": "by plane",
+      "type": "vocabulary"
     },
     {
       "word": "ir",
-      "translation": "to go / go"
+      "translation": "to go / go",
+      "type": "verb"
     },
     {
       "word": "venir",
-      "translation": "to come / come"
+      "translation": "to come / come",
+      "type": "verb"
     },
     {
       "word": "¿Cómo vas al trabajo?",
-      "translation": "how do you get to work"
+      "translation": "how do you get to work",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo vienes a clase?",
-      "translation": "how do you come to class"
+      "translation": "how do you come to class",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuánto tardas?",
-      "translation": "how long does it take you"
+      "translation": "how long does it take you",
+      "type": "vocabulary"
     },
     {
       "word": "tardar",
-      "translation": "to take time / take time"
+      "translation": "to take time / take time",
+      "type": "verb"
     },
     {
       "word": "una vez al día",
-      "translation": "once a day"
+      "translation": "once a day",
+      "type": "vocabulary"
     },
     {
       "word": "una vez a la semana",
-      "translation": "once a week"
+      "translation": "once a week",
+      "type": "vocabulary"
     },
     {
       "word": "tres veces al mes",
-      "translation": "three times a month"
+      "translation": "three times a month",
+      "type": "vocabulary"
     },
     {
       "word": "cuatro veces al año",
-      "translation": "four times a year"
+      "translation": "four times a year",
+      "type": "vocabulary"
     },
     {
       "word": "muchas veces al día",
-      "translation": "many times a day"
+      "translation": "many times a day",
+      "type": "vocabulary"
     },
     {
       "word": "una vez cada tres días",
-      "translation": "once every three days"
+      "translation": "once every three days",
+      "type": "vocabulary"
     },
     {
       "word": "¿Con qué frecuencia…?",
-      "translation": "how often"
+      "translation": "how often",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuántas horas trabajas al día?",
-      "translation": "how many hours do you work per day"
+      "translation": "how many hours do you work per day",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué horario tienes?",
-      "translation": "what is your schedule / what's your schedule"
+      "translation": "what is your schedule / what's your schedule",
+      "type": "vocabulary"
     },
     {
       "word": "¿Te gusta tu trabajo?",
-      "translation": "do you like your job"
+      "translation": "do you like your job",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué es lo que más te gusta de tu trabajo?",
-      "translation": "what do you like most about your job"
+      "translation": "what do you like most about your job",
+      "type": "vocabulary"
     },
     {
       "word": "¿Qué es lo que menos te gusta de tu trabajo?",
-      "translation": "what do you like least about your job"
+      "translation": "what do you like least about your job",
+      "type": "vocabulary"
     }
   ]
 }

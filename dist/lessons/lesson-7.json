@@ -5,382 +5,458 @@
     {
       "word": "el pueblo",
       "translation": "town / village",
-      "hint": "Mi abuelo vive en un pueblo pequeño."
+      "hint": "Mi abuelo vive en un pueblo pequeño.",
+      "type": "vocabulary"
     },
     {
       "word": "la ciudad",
       "translation": "city",
-      "hint": "Casablanca es una ciudad grande."
+      "hint": "Casablanca es una ciudad grande.",
+      "type": "vocabulary"
     },
     {
       "word": "la capital",
       "translation": "capital city nel país|country",
-      "hint": "Madrid es la capital de España."
+      "hint": "Madrid es la capital de España.",
+      "type": "vocabulary"
     },
     {
       "word": "el habitante",
       "translation": "inhabitant",
-      "hint": "Cada habitante vive en la ciudad."
+      "hint": "Cada habitante vive en la ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "la población",
       "translation": "population / town",
-      "hint": "La población de este pueblo es pequeña."
+      "hint": "La población de este pueblo es pequeña.",
+      "type": "vocabulary"
     },
     {
       "word": "el mapa",
       "translation": "map",
-      "hint": "Busco la ciudad en el mapa."
+      "hint": "Busco la ciudad en el mapa.",
+      "type": "vocabulary"
     },
     {
       "word": "la costa",
       "translation": "coast",
-      "hint": "Casablanca está en la costa."
+      "hint": "Casablanca está en la costa.",
+      "type": "vocabulary"
     },
     {
       "word": "la playa",
       "translation": "beach",
-      "hint": "Vamos a la playa en verano."
+      "hint": "Vamos a la playa en verano.",
+      "type": "vocabulary"
     },
     {
       "word": "el puerto",
       "translation": "port",
-      "hint": "El puerto está cerca del centro."
+      "hint": "El puerto está cerca del centro.",
+      "type": "vocabulary"
     },
     {
       "word": "la isla",
       "translation": "island",
-      "hint": "Mallorca es una isla."
+      "hint": "Mallorca es una isla.",
+      "type": "vocabulary"
     },
     {
       "word": "el río",
       "translation": "river",
-      "hint": "El río pasa por la ciudad."
+      "hint": "El río pasa por la ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "el océano",
       "translation": "ocean",
-      "hint": "El océano está al oeste de Marruecos."
+      "hint": "El océano está al oeste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el desierto",
       "translation": "desert",
-      "hint": "El desierto es muy grande."
+      "hint": "El desierto es muy grande.",
+      "type": "vocabulary"
     },
     {
       "word": "el bosque",
       "translation": "forest",
-      "hint": "Hay árboles en el bosque."
+      "hint": "Hay árboles en el bosque.",
+      "type": "vocabulary"
     },
     {
       "word": "el parque",
       "translation": "park",
-      "hint": "Paseamos por el parque."
+      "hint": "Paseamos por el parque.",
+      "type": "vocabulary"
     },
     {
       "word": "el museo",
       "translation": "museum",
-      "hint": "Visitamos el museo de la ciudad."
+      "hint": "Visitamos el museo de la ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "el monumento",
       "translation": "monument",
-      "hint": "Este monumento es antiguo."
+      "hint": "Este monumento es antiguo.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Dónde está?",
       "translation": "where is it",
-      "hint": "¿Dónde está el museo?"
+      "hint": "¿Dónde está el museo?",
+      "type": "vocabulary"
     },
     {
       "word": "está",
       "translation": "it is",
-      "hint": "El museo está en el centro."
+      "hint": "El museo está en el centro.",
+      "type": "verb"
     },
     {
       "word": "el norte",
       "translation": "north",
-      "hint": "Tánger está en el norte de Marruecos."
+      "hint": "Tánger está en el norte de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el sur",
       "translation": "south",
-      "hint": "Agadir está al sur de Casablanca."
+      "hint": "Agadir está al sur de Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "el este",
       "translation": "east",
-      "hint": "Oujda está en el este de Marruecos."
+      "hint": "Oujda está en el este de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el oeste",
       "translation": "west",
-      "hint": "El océano está al oeste de Marruecos."
+      "hint": "El océano está al oeste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el noreste",
       "translation": "northeast",
-      "hint": "Oujda está en el noreste de Marruecos."
+      "hint": "Oujda está en el noreste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el noroeste",
       "translation": "northwest",
-      "hint": "Tánger está en el noroeste de Marruecos."
+      "hint": "Tánger está en el noroeste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el sureste",
       "translation": "southeast",
-      "hint": "Errachidia está en el sureste de Marruecos."
+      "hint": "Errachidia está en el sureste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el suroeste",
       "translation": "southwest",
-      "hint": "Agadir está en el suroeste de Marruecos."
+      "hint": "Agadir está en el suroeste de Marruecos.",
+      "type": "vocabulary"
     },
     {
       "word": "el centro",
       "translation": "center / centre",
-      "hint": "La tienda está en el centro."
+      "hint": "La tienda está en el centro.",
+      "type": "vocabulary"
     },
     {
       "word": "cerca de",
       "translation": "near / close to",
-      "hint": "La playa está cerca del puerto."
+      "hint": "La playa está cerca del puerto.",
+      "type": "vocabulary"
     },
     {
       "word": "lejos de",
       "translation": "far from",
-      "hint": "El desierto está lejos de esta ciudad."
+      "hint": "El desierto está lejos de esta ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "entre",
       "translation": "between",
-      "hint": "El parque está entre el museo y la estación."
+      "hint": "El parque está entre el museo y la estación.",
+      "type": "vocabulary"
     },
     {
       "word": "en la costa",
       "translation": "on the coast",
-      "hint": "Casablanca está en la costa."
+      "hint": "Casablanca está en la costa.",
+      "type": "vocabulary"
     },
     {
       "word": "en el norte",
       "translation": "in the north",
-      "hint": "Tánger está en el norte."
+      "hint": "Tánger está en el norte.",
+      "type": "vocabulary"
     },
     {
       "word": "al sur de",
       "translation": "south of",
-      "hint": "Agadir está al sur de Casablanca."
+      "hint": "Agadir está al sur de Casablanca.",
+      "type": "vocabulary"
     },
     {
       "word": "grande",
       "translation": "big / large",
-      "hint": "Casablanca es una ciudad grande."
+      "hint": "Casablanca es una ciudad grande.",
+      "type": "vocabulary"
     },
     {
       "word": "pequeño / pequeña",
       "translation": "small",
-      "hint": "El pueblo es pequeño y la ciudad es pequeña."
+      "hint": "El pueblo es pequeño y la ciudad es pequeña.",
+      "type": "vocabulary"
     },
     {
       "word": "bonito / bonita",
       "translation": "beautiful / pretty",
-      "hint": "El parque es bonito y la playa es bonita."
+      "hint": "El parque es bonito y la playa es bonita.",
+      "type": "vocabulary"
     },
     {
       "word": "tranquilo / tranquila",
       "translation": "quiet / calm",
-      "hint": "El pueblo es tranquilo y la playa es tranquila."
+      "hint": "El pueblo es tranquilo y la playa es tranquila.",
+      "type": "vocabulary"
     },
     {
       "word": "moderno / moderna",
       "translation": "modern",
-      "hint": "El museo es moderno y la estación es moderna."
+      "hint": "El museo es moderno y la estación es moderna.",
+      "type": "vocabulary"
     },
     {
       "word": "antiguo / antigua",
       "translation": "old / ancient",
-      "hint": "El edificio es antiguo y la iglesia es antigua."
+      "hint": "El edificio es antiguo y la iglesia es antigua.",
+      "type": "vocabulary"
     },
     {
       "word": "importante",
       "translation": "important",
-      "hint": "El puerto es importante para la ciudad."
+      "hint": "El puerto es importante para la ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "famoso / famosa",
       "translation": "famous",
-      "hint": "El museo es famoso y la playa es famosa."
+      "hint": "El museo es famoso y la playa es famosa.",
+      "type": "vocabulary"
     },
     {
       "word": "turístico / turística",
       "translation": "touristy",
-      "hint": "El centro es turístico y la zona es turística."
+      "hint": "El centro es turístico y la zona es turística.",
+      "type": "vocabulary"
     },
     {
       "word": "dinámico / dinámica",
       "translation": "dynamic",
-      "hint": "El barrio es dinámico y la ciudad es dinámica."
+      "hint": "El barrio es dinámico y la ciudad es dinámica.",
+      "type": "vocabulary"
     },
     {
       "word": "aburrido / aburrida",
       "translation": "boring",
-      "hint": "El pueblo es aburrido y la ciudad es aburrida."
+      "hint": "El pueblo es aburrido y la ciudad es aburrida.",
+      "type": "vocabulary"
     },
     {
       "word": "muchos / muchas",
       "translation": "many / a lot of",
-      "hint": "Hay muchos museos y muchas tiendas."
+      "hint": "Hay muchos museos y muchas tiendas.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo es?",
       "translation": "what is it like",
-      "hint": "¿Cómo es tu ciudad? — Es grande."
+      "hint": "¿Cómo es tu ciudad? — Es grande.",
+      "type": "vocabulary"
     },
     {
       "word": "tiene",
       "translation": "it has",
-      "hint": "Mi ciudad tiene un museo."
+      "hint": "Mi ciudad tiene un museo.",
+      "type": "verb"
     },
     {
       "word": "porque",
       "translation": "because",
-      "hint": "Me gusta la ciudad porque es tranquila."
+      "hint": "Me gusta la ciudad porque es tranquila.",
+      "type": "vocabulary"
     },
     {
       "word": "por",
       "translation": "for / because of",
-      "hint": "Paseamos por el parque."
+      "hint": "Paseamos por el parque.",
+      "type": "vocabulary"
     },
     {
       "word": "es famoso por…",
       "translation": "it is famous for",
-      "hint": "Granada es famosa por la Alhambra."
+      "hint": "Granada es famosa por la Alhambra.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuál es la capital de…?",
       "translation": "what is the capital of",
-      "hint": "¿Cuál es la capital de España? — Madrid."
+      "hint": "¿Cuál es la capital de España? — Madrid.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cuántos habitantes tiene?",
       "translation": "how many inhabitants does it have",
-      "hint": "¿Cuántos habitantes tiene el pueblo?"
+      "hint": "¿Cuántos habitantes tiene el pueblo?",
+      "type": "vocabulary"
     },
     {
       "word": "más de",
       "translation": "more than",
-      "hint": "Este pueblo tiene más de mil habitantes."
+      "hint": "Este pueblo tiene más de mil habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "menos de",
       "translation": "fewer than / less than",
-      "hint": "Este pueblo tiene menos de mil habitantes."
+      "hint": "Este pueblo tiene menos de mil habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "casi",
       "translation": "almost",
-      "hint": "La ciudad tiene casi un millón de habitantes."
+      "hint": "La ciudad tiene casi un millón de habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "aproximadamente",
       "translation": "approximately",
-      "hint": "El pueblo tiene aproximadamente mil habitantes."
+      "hint": "El pueblo tiene aproximadamente mil habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "cien mil",
       "translation": "one hundred thousand",
-      "hint": "La ciudad tiene cien mil habitantes."
+      "hint": "La ciudad tiene cien mil habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "un millón",
       "translation": "one million",
-      "hint": "La ciudad tiene un millón de habitantes."
+      "hint": "La ciudad tiene un millón de habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "dos millones",
       "translation": "two million",
-      "hint": "La ciudad tiene dos millones de habitantes."
+      "hint": "La ciudad tiene dos millones de habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "medio millón",
       "translation": "half a million",
-      "hint": "La ciudad tiene medio millón de habitantes."
+      "hint": "La ciudad tiene medio millón de habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "la región",
       "translation": "region",
-      "hint": "Andalucía es una región de España."
+      "hint": "Andalucía es una región de España.",
+      "type": "vocabulary"
     },
     {
       "word": "el mar",
       "translation": "sea",
-      "hint": "El mar está cerca de la ciudad."
+      "hint": "El mar está cerca de la ciudad.",
+      "type": "vocabulary"
     },
     {
       "word": "la cordillera",
       "translation": "mountain range",
-      "hint": "El Atlas es una cordillera."
+      "hint": "El Atlas es una cordillera.",
+      "type": "vocabulary"
     },
     {
       "word": "la geografía",
       "translation": "geography",
-      "hint": "Estudio geografía en la escuela."
+      "hint": "Estudio geografía en la escuela.",
+      "type": "vocabulary"
     },
     {
       "word": "la situación",
       "translation": "location / situation",
-      "hint": "La situación del museo es buena: está en el centro."
+      "hint": "La situación del museo es buena: está en el centro.",
+      "type": "vocabulary"
     },
     {
       "word": "la situación geográfica",
       "translation": "geographical location",
-      "hint": "La situación geográfica de Tánger es interesante."
+      "hint": "La situación geográfica de Tánger es interesante.",
+      "type": "vocabulary"
     },
     {
       "word": "el recuerdo",
       "translation": "souvenir / memory",
-      "hint": "Compro un recuerdo en el mercado."
+      "hint": "Compro un recuerdo en el mercado.",
+      "type": "vocabulary"
     },
     {
       "word": "histórico / histórica",
       "translation": "historic",
-      "hint": "El centro histórico y la ciudad histórica son bonitos."
+      "hint": "El centro histórico y la ciudad histórica son bonitos.",
+      "type": "vocabulary"
     },
     {
       "word": "industrial",
       "translation": "industrial",
-      "hint": "Esta es una ciudad industrial."
+      "hint": "Esta es una ciudad industrial.",
+      "type": "vocabulary"
     },
     {
       "word": "el mundo",
       "translation": "world",
-      "hint": "Hay muchas ciudades en el mundo."
+      "hint": "Hay muchas ciudades en el mundo.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Por qué?",
       "translation": "why",
-      "hint": "¿Por qué estudias español?"
+      "hint": "¿Por qué estudias español?",
+      "type": "vocabulary"
     },
     {
       "word": "¿Por qué vives en este pueblo?",
       "translation": "why do you live in this town",
-      "hint": "¿Por qué vives en este pueblo? — Porque es tranquilo."
+      "hint": "¿Por qué vives en este pueblo? — Porque es tranquilo.",
+      "type": "vocabulary"
     },
     {
       "word": "unos / unas",
       "translation": "approximately / about",
-      "hint": "El pueblo tiene unos mil habitantes."
+      "hint": "El pueblo tiene unos mil habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "un millón y medio",
       "translation": "one and a half million",
-      "hint": "La ciudad tiene un millón y medio de habitantes."
+      "hint": "La ciudad tiene un millón y medio de habitantes.",
+      "type": "vocabulary"
     },
     {
       "word": "doscientos mil",
       "translation": "two hundred thousand",
-      "hint": "La ciudad tiene doscientos mil habitantes."
+      "hint": "La ciudad tiene doscientos mil habitantes.",
+      "type": "vocabulary"
     }
   ]
 }

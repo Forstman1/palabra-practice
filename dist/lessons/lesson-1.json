@@ -5,277 +5,332 @@
     {
       "word": "hola",
       "translation": "hello / hi",
-      "hint": "¡Hola, Sami! ¿Qué tal?"
+      "hint": "¡Hola, Sami! ¿Qué tal?",
+      "type": "vocabulary"
     },
     {
       "word": "buenos días",
       "translation": "good morning",
-      "hint": "Buenos días, profesora."
+      "hint": "Buenos días, profesora.",
+      "type": "vocabulary"
     },
     {
       "word": "buenas tardes",
       "translation": "good afternoon",
-      "hint": "Buenas tardes, señor García."
+      "hint": "Buenas tardes, señor García.",
+      "type": "vocabulary"
     },
     {
       "word": "buenas noches",
       "translation": "good evening / good night",
-      "hint": "Buenas noches, hasta mañana."
+      "hint": "Buenas noches, hasta mañana.",
+      "type": "vocabulary"
     },
     {
       "word": "adiós",
       "translation": "goodbye / bye",
-      "hint": "Adiós, nos vemos mañana."
+      "hint": "Adiós, nos vemos mañana.",
+      "type": "vocabulary"
     },
     {
       "word": "hasta mañana",
       "translation": "see you tomorrow",
-      "hint": "Hasta mañana, María."
+      "hint": "Hasta mañana, María.",
+      "type": "vocabulary"
     },
     {
       "word": "el nombre",
       "translation": "first name / name",
-      "hint": "Mi nombre es Sami."
+      "hint": "Mi nombre es Sami.",
+      "type": "vocabulary"
     },
     {
       "word": "el apellido",
       "translation": "surname / last name",
-      "hint": "Mi apellido es Hafid."
+      "hint": "Mi apellido es Hafid.",
+      "type": "vocabulary"
     },
     {
       "word": "llamarse",
       "translation": "to be called",
-      "hint": "Mi amiga quiere llamarse Ana."
+      "hint": "Mi amiga quiere llamarse Ana.",
+      "type": "verb"
     },
     {
       "word": "me llamo",
       "translation": "my name is",
-      "hint": "Hola, me llamo Sami."
+      "hint": "Hola, me llamo Sami.",
+      "type": "verb"
     },
     {
       "word": "te llamas",
       "translation": "your name is",
-      "hint": "¿Te llamas María?"
+      "hint": "¿Te llamas María?",
+      "type": "verb"
     },
     {
       "word": "¿Cómo te llamas?",
       "translation": "what is your name / what’s your name / what's your name",
-      "hint": "¿Cómo te llamas? — Me llamo Sami."
+      "hint": "¿Cómo te llamas? — Me llamo Sami.",
+      "type": "vocabulary"
     },
     {
       "word": "apellidarse",
       "translation": "to have a surname",
-      "hint": "En español, usamos «apellidarse» para hablar del apellido."
+      "hint": "En español, usamos «apellidarse» para hablar del apellido.",
+      "type": "verb"
     },
     {
       "word": "me apellido",
       "translation": "my surname is / my last name is",
-      "hint": "Me apellido Hafid."
+      "hint": "Me apellido Hafid.",
+      "type": "verb"
     },
     {
       "word": "te apellidas",
       "translation": "your surname is / your last name is",
-      "hint": "¿Te apellidas García?"
+      "hint": "¿Te apellidas García?",
+      "type": "verb"
     },
     {
       "word": "¿Cómo te apellidas?",
       "translation": "what is your surname / what is your last name / what's your surname / what's your last name",
-      "hint": "¿Cómo te apellidas? — Me apellido Hafid."
+      "hint": "¿Cómo te apellidas? — Me apellido Hafid.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Y tú?",
       "translation": "and you",
-      "hint": "Yo soy de Marruecos. ¿Y tú?"
+      "hint": "Yo soy de Marruecos. ¿Y tú?",
+      "type": "vocabulary"
     },
     {
       "word": "yo",
       "translation": "I",
-      "hint": "Yo me llamo Sami."
+      "hint": "Yo me llamo Sami.",
+      "type": "vocabulary"
     },
     {
       "word": "tú",
       "translation": "you",
-      "hint": "Tú te llamas María."
+      "hint": "Tú te llamas María.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo?",
       "translation": "what / how",
-      "hint": "¿Cómo? No entiendo."
+      "hint": "¿Cómo? No entiendo.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Cómo se escribe?",
       "translation": "how do you spell it / how is it written",
-      "hint": "¿Cómo se escribe tu apellido?"
+      "hint": "¿Cómo se escribe tu apellido?",
+      "type": "vocabulary"
     },
     {
       "word": "no entiendo",
       "translation": "I don't understand / I do not understand",
-      "hint": "No entiendo. ¿Puedes repetir?"
+      "hint": "No entiendo. ¿Puedes repetir?",
+      "type": "verb"
     },
     {
       "word": "¿Puedes repetir, por favor?",
       "translation": "can you repeat please / can you repeat, please",
-      "hint": "¿Puedes repetir, por favor?"
+      "hint": "¿Puedes repetir, por favor?",
+      "type": "vocabulary"
     },
     {
       "word": "repetir",
       "translation": "to repeat / repeat",
-      "hint": "¿Puedes repetir tu nombre?"
+      "hint": "¿Puedes repetir tu nombre?",
+      "type": "verb"
     },
     {
       "word": "por favor",
       "translation": "please",
-      "hint": "Habla más despacio, por favor."
+      "hint": "Habla más despacio, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "¿Está bien así?",
       "translation": "is it right like this / is it okay like this",
-      "hint": "¿Está bien así? — Sí, está bien."
+      "hint": "¿Está bien así? — Sí, está bien.",
+      "type": "vocabulary"
     },
     {
       "word": "sí",
       "translation": "yes",
-      "hint": "¿Te llamas Sami? — Sí."
+      "hint": "¿Te llamas Sami? — Sí.",
+      "type": "vocabulary"
     },
     {
       "word": "no",
       "translation": "no",
-      "hint": "¿Te llamas Juan? — No."
+      "hint": "¿Te llamas Juan? — No.",
+      "type": "vocabulary"
     },
     {
       "word": "bien",
       "translation": "well / good / fine",
-      "hint": "Estoy bien, gracias."
+      "hint": "Estoy bien, gracias.",
+      "type": "vocabulary"
     },
     {
       "word": "mal",
       "translation": "badly / wrong",
-      "hint": "Mi nombre está mal escrito."
+      "hint": "Mi nombre está mal escrito.",
+      "type": "vocabulary"
     },
     {
       "word": "así",
       "translation": "like this / this way",
-      "hint": "¿Se escribe así?"
+      "hint": "¿Se escribe así?",
+      "type": "vocabulary"
     },
     {
       "word": "la letra",
       "translation": "letter / the letter",
-      "hint": "La letra «a» está en mi nombre."
+      "hint": "La letra «a» está en mi nombre.",
+      "type": "vocabulary"
     },
     {
       "word": "deletrear",
       "translation": "to spell out / spell out",
-      "hint": "¿Puedes deletrear tu apellido?"
+      "hint": "¿Puedes deletrear tu apellido?",
+      "type": "verb"
     },
     {
       "word": "escucha",
       "translation": "listen",
-      "hint": "Escucha al profesor."
+      "hint": "Escucha al profesor.",
+      "type": "verb"
     },
     {
       "word": "lee",
       "translation": "read",
-      "hint": "Lee la palabra en voz alta."
+      "hint": "Lee la palabra en voz alta.",
+      "type": "verb"
     },
     {
       "word": "escribe",
       "translation": "write",
-      "hint": "Escribe tu nombre en la pizarra."
+      "hint": "Escribe tu nombre en la pizarra.",
+      "type": "verb"
     },
     {
       "word": "repite",
       "translation": "repeat",
-      "hint": "Repite la palabra, por favor."
+      "hint": "Repite la palabra, por favor.",
+      "type": "verb"
     },
     {
       "word": "pregunta",
       "translation": "ask",
-      "hint": "Pregunta a tu compañero."
+      "hint": "Pregunta a tu compañero.",
+      "type": "verb"
     },
     {
       "word": "mira",
       "translation": "look",
-      "hint": "Mira la pizarra."
+      "hint": "Mira la pizarra.",
+      "type": "verb"
     },
     {
       "word": "marca",
       "translation": "mark / tick",
-      "hint": "Marca la respuesta correcta."
+      "hint": "Marca la respuesta correcta.",
+      "type": "verb"
     },
     {
       "word": "subraya",
       "translation": "underline",
-      "hint": "Subraya tu nombre."
+      "hint": "Subraya tu nombre.",
+      "type": "verb"
     },
     {
       "word": "observa",
       "translation": "observe / look at",
-      "hint": "Observa el dibujo."
+      "hint": "Observa el dibujo.",
+      "type": "verb"
     },
     {
       "word": "habla",
       "translation": "speak / talk",
-      "hint": "Habla más despacio, por favor."
+      "hint": "Habla más despacio, por favor.",
+      "type": "verb"
     },
     {
       "word": "habla con tu compañero",
       "translation": "speak with your classmate / talk to your classmate",
-      "hint": "Habla con tu compañero de clase."
+      "hint": "Habla con tu compañero de clase.",
+      "type": "vocabulary"
     },
     {
       "word": "el compañero / la compañera",
       "translation": "classmate / partner",
-      "hint": "El compañero y la compañera hablan español."
+      "hint": "El compañero y la compañera hablan español.",
+      "type": "vocabulary"
     },
     {
       "word": "el profesor / la profesora",
       "translation": "teacher",
-      "hint": "El profesor y la profesora saludan a la clase."
+      "hint": "El profesor y la profesora saludan a la clase.",
+      "type": "vocabulary"
     },
     {
       "word": "el español",
       "translation": "Spanish",
-      "hint": "Aprendo el español en clase."
+      "hint": "Aprendo el español en clase.",
+      "type": "vocabulary"
     },
     {
       "word": "la palabra",
       "translation": "word / the word",
-      "hint": "¿Cómo se escribe la palabra «hola»?"
+      "hint": "¿Cómo se escribe la palabra «hola»?",
+      "type": "vocabulary"
     },
     {
       "word": "la lengua",
       "translation": "language / the language",
-      "hint": "El español es una lengua."
+      "hint": "El español es una lengua.",
+      "type": "vocabulary"
     },
     {
       "word": "el dibujo",
       "translation": "drawing / picture",
-      "hint": "Mira el dibujo en el libro."
+      "hint": "Mira el dibujo en el libro.",
+      "type": "vocabulary"
     },
     {
       "word": "la pizarra",
       "translation": "board / the board",
-      "hint": "Escribe tu nombre en la pizarra."
+      "hint": "Escribe tu nombre en la pizarra.",
+      "type": "vocabulary"
     },
     {
       "word": "la instrucción",
       "translation": "instruction",
-      "hint": "Lee la instrucción, por favor."
+      "hint": "Lee la instrucción, por favor.",
+      "type": "vocabulary"
     },
     {
       "word": "el saludo",
       "translation": "greeting",
-      "hint": "«Hola» es un saludo."
+      "hint": "«Hola» es un saludo.",
+      "type": "vocabulary"
     },
     {
       "word": "presentarse",
       "translation": "to introduce oneself / introduce oneself",
-      "hint": "Es importante presentarse en clase."
+      "hint": "Es importante presentarse en clase.",
+      "type": "verb"
     },
     {
       "word": "despedirse",
       "translation": "to say goodbye / say goodbye",
-      "hint": "Es hora de despedirse: ¡adiós!"
+      "hint": "Es hora de despedirse: ¡adiós!",
+      "type": "verb"
     }
   ]
 }
