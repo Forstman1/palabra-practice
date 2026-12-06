@@ -3,49 +3,9 @@
   "source": "ELE Actual A1, Lesson 12",
   "words": [
     {
-      "word": "el fin de semana",
-      "translation": "weekend",
-      "type": "vocabulary"
-    },
-    {
-      "word": "los fines de semana",
-      "translation": "on weekends / at weekends",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ir de compras",
-      "translation": "to go shopping / go shopping",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hacer la compra",
-      "translation": "to do the grocery shopping / do the grocery shopping",
-      "type": "vocabulary"
-    },
-    {
-      "word": "lavar la ropa",
-      "translation": "to wash the clothes / do the laundry",
-      "type": "vocabulary"
-    },
-    {
-      "word": "limpiar la casa",
-      "translation": "to clean the house / clean the house",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hacer la limpieza",
-      "translation": "to do the cleaning / do the cleaning",
-      "type": "vocabulary"
-    },
-    {
       "word": "pasear",
       "translation": "to go for a walk / go for a walk",
       "type": "verb"
-    },
-    {
-      "word": "montar en bicicleta",
-      "translation": "to ride a bicycle / ride a bicycle",
-      "type": "vocabulary"
     },
     {
       "word": "cocinar",
@@ -53,79 +13,14 @@
       "type": "verb"
     },
     {
-      "word": "ir al campo",
-      "translation": "to go to the countryside / go to the countryside",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ir a la montaña",
-      "translation": "to go to the mountains / go to the mountains",
-      "type": "vocabulary"
-    },
-    {
       "word": "esquiar",
       "translation": "to ski / ski",
       "type": "verb"
     },
     {
-      "word": "comer fuera",
-      "translation": "to eat out / eat out",
-      "type": "vocabulary"
-    },
-    {
-      "word": "cenar fuera",
-      "translation": "to have dinner out / have dinner out",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hacer deporte",
-      "translation": "to do sports / do sports",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hacer gimnasia",
-      "translation": "to exercise / exercise / do gymnastics",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ir de copas",
-      "translation": "to go out for drinks / go out for drinks",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ver exposiciones",
-      "translation": "to see exhibitions / see exhibitions",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ir a conciertos",
-      "translation": "to go to concerts / go to concerts",
-      "type": "vocabulary"
-    },
-    {
-      "word": "escuchar música",
-      "translation": "to listen to music / listen to music",
-      "type": "vocabulary"
-    },
-    {
       "word": "descansar",
       "translation": "to rest / rest",
       "type": "verb"
-    },
-    {
-      "word": "trabajar en el jardín",
-      "translation": "to work in the garden / work in the garden",
-      "type": "vocabulary"
-    },
-    {
-      "word": "salir con amigos",
-      "translation": "to go out with friends / go out with friends",
-      "type": "vocabulary"
-    },
-    {
-      "word": "pasar la tarde en casa",
-      "translation": "to spend the afternoon at home / spend the afternoon at home",
-      "type": "vocabulary"
     },
     {
       "word": "siempre",
@@ -135,16 +30,6 @@
     {
       "word": "normalmente",
       "translation": "normally / usually",
-      "type": "vocabulary"
-    },
-    {
-      "word": "a menudo",
-      "translation": "often",
-      "type": "vocabulary"
-    },
-    {
-      "word": "a veces",
-      "translation": "sometimes",
       "type": "vocabulary"
     },
     {
@@ -173,29 +58,9 @@
       "type": "vocabulary"
     },
     {
-      "word": "¿Qué haces los sábados por la mañana?",
-      "translation": "what do you do on Saturday mornings",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué hacéis los fines de semana?",
-      "translation": "what do you do on weekends / what do you do at weekends",
-      "type": "vocabulary"
-    },
-    {
       "word": "nosotros / nosotras",
       "translation": "we",
       "type": "vocabulary"
-    },
-    {
-      "word": "nos levantamos",
-      "translation": "we get up",
-      "type": "verb"
-    },
-    {
-      "word": "nos acostamos",
-      "translation": "we go to bed",
-      "type": "verb"
     },
     {
       "word": "comemos",

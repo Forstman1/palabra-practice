@@ -301,7 +301,7 @@ $('pool').addEventListener('change', async event => {
     $('startAt').value = start + 1;
     $('groupSize').value = size;
     $('poolInfo').classList.remove('error');
-    $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words and phrases'} in this lesson.`;
+    $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words'} in this lesson.`;
     $('lessonOptions').hidden = total === 0;
     showPoolStatus('');
     applyGroup(start, size);
@@ -329,7 +329,7 @@ $('lessonOptions').addEventListener('submit', event => {
   }
 
   $('poolInfo').classList.remove('error');
-  $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words and phrases'} in this lesson.`;
+  $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words'} in this lesson.`;
   applyGroup(start - 1, size);
   if (compact.matches) $('setup').open = false;
   if (!$('answerForm').hidden) $('answer').focus({ preventScroll: true });

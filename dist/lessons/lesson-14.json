@@ -18,36 +18,6 @@
       "type": "verb"
     },
     {
-      "word": "no sé",
-      "translation": "I don't know / I do not know",
-      "type": "verb"
-    },
-    {
-      "word": "¿Sabes nadar?",
-      "translation": "can you swim / do you know how to swim",
-      "type": "vocabulary"
-    },
-    {
-      "word": "sé nadar",
-      "translation": "I can swim / I know how to swim",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Sabes conducir?",
-      "translation": "can you drive / do you know how to drive",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Sabes esquiar?",
-      "translation": "can you ski / do you know how to ski",
-      "type": "vocabulary"
-    },
-    {
-      "word": "saber informática",
-      "translation": "to know about computers / to know computing",
-      "type": "vocabulary"
-    },
-    {
       "word": "conocer",
       "translation": "to know / to be familiar with",
       "type": "verb"
@@ -63,21 +33,6 @@
       "type": "verb"
     },
     {
-      "word": "no conozco",
-      "translation": "I don't know / I do not know",
-      "type": "verb"
-    },
-    {
-      "word": "¿Conoces a Diana?",
-      "translation": "do you know Diana",
-      "type": "vocabulary"
-    },
-    {
-      "word": "conocer otras culturas",
-      "translation": "to learn about other cultures / to know other cultures",
-      "type": "vocabulary"
-    },
-    {
       "word": "nadar",
       "translation": "to swim / swim",
       "type": "verb"
@@ -88,29 +43,9 @@
       "type": "verb"
     },
     {
-      "word": "jugar a las cartas",
-      "translation": "to play cards / play cards",
-      "type": "vocabulary"
-    },
-    {
-      "word": "tocar un instrumento musical",
-      "translation": "to play a musical instrument / play a musical instrument",
-      "type": "vocabulary"
-    },
-    {
-      "word": "jugar al ajedrez",
-      "translation": "to play chess / play chess",
-      "type": "vocabulary"
-    },
-    {
       "word": "conducir",
       "translation": "to drive / drive",
       "type": "verb"
-    },
-    {
-      "word": "jugar al baloncesto",
-      "translation": "to play basketball / play basketball",
-      "type": "vocabulary"
     },
     {
       "word": "esquiar",
@@ -128,24 +63,9 @@
       "type": "verb"
     },
     {
-      "word": "tocar la guitarra",
-      "translation": "to play the guitar / play the guitar",
-      "type": "vocabulary"
-    },
-    {
-      "word": "jugar al fútbol",
-      "translation": "to play football / play soccer",
-      "type": "vocabulary"
-    },
-    {
       "word": "cocinar",
       "translation": "to cook / cook",
       "type": "verb"
-    },
-    {
-      "word": "hablar idiomas",
-      "translation": "to speak languages / speak languages",
-      "type": "vocabulary"
     },
     {
       "word": "viajar",
@@ -158,59 +78,14 @@
       "type": "vocabulary"
     },
     {
-      "word": "bastante bien",
-      "translation": "quite well / fairly well",
-      "type": "vocabulary"
-    },
-    {
       "word": "mal",
       "translation": "badly",
-      "type": "vocabulary"
-    },
-    {
-      "word": "así, así",
-      "translation": "so-so / so so",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Nadas bien?",
-      "translation": "do you swim well",
-      "type": "vocabulary"
-    },
-    {
-      "word": "yo también",
-      "translation": "me too / I do too",
-      "type": "vocabulary"
-    },
-    {
-      "word": "yo tampoco",
-      "translation": "me neither / I don't either",
-      "type": "vocabulary"
-    },
-    {
-      "word": "yo sí",
-      "translation": "I do",
-      "type": "vocabulary"
-    },
-    {
-      "word": "yo no",
-      "translation": "I don't / I do not",
       "type": "vocabulary"
     },
     {
       "word": "creer",
       "translation": "to believe / to think",
       "type": "verb"
-    },
-    {
-      "word": "yo creo que…",
-      "translation": "I think that",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué opinas?",
-      "translation": "what do you think",
-      "type": "vocabulary"
     },
     {
       "word": "interesante",
@@ -280,11 +155,6 @@
     {
       "word": "la cultura",
       "translation": "culture",
-      "type": "vocabulary"
-    },
-    {
-      "word": "el instrumento musical",
-      "translation": "musical instrument",
       "type": "vocabulary"
     },
     {

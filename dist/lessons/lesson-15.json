@@ -8,68 +8,8 @@
       "type": "vocabulary"
     },
     {
-      "word": "ayer por la tarde",
-      "translation": "yesterday afternoon",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué hiciste ayer?",
-      "translation": "what did you do yesterday",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué hiciste ayer por la tarde?",
-      "translation": "what did you do yesterday afternoon",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Saliste?",
-      "translation": "did you go out",
-      "type": "vocabulary"
-    },
-    {
-      "word": "me quedé en casa",
-      "translation": "I stayed at home",
-      "type": "vocabulary"
-    },
-    {
-      "word": "quedé con Gloria",
-      "translation": "I met up with Gloria",
-      "type": "vocabulary"
-    },
-    {
-      "word": "fuimos a dar una vuelta",
-      "translation": "we went for a walk",
-      "type": "vocabulary"
-    },
-    {
-      "word": "estuvimos en el parque",
-      "translation": "we were in the park",
-      "type": "vocabulary"
-    },
-    {
-      "word": "tomamos algo",
-      "translation": "we had something to drink / we had a drink",
-      "type": "vocabulary"
-    },
-    {
-      "word": "volvimos a casa",
-      "translation": "we returned home / we went back home",
-      "type": "vocabulary"
-    },
-    {
-      "word": "un poco tarde",
-      "translation": "a little late",
-      "type": "vocabulary"
-    },
-    {
       "word": "luego",
       "translation": "then / later",
-      "type": "vocabulary"
-    },
-    {
-      "word": "después de comer",
-      "translation": "after eating / after lunch",
       "type": "vocabulary"
     },
     {
@@ -80,11 +20,6 @@
     {
       "word": "el pasado",
       "translation": "the past",
-      "type": "vocabulary"
-    },
-    {
-      "word": "el pretérito indefinido",
-      "translation": "the preterite / the simple past",
       "type": "vocabulary"
     },
     {
@@ -233,31 +168,6 @@
       "type": "verb"
     },
     {
-      "word": "me acosté",
-      "translation": "I went to bed",
-      "type": "verb"
-    },
-    {
-      "word": "me levanté",
-      "translation": "I got up",
-      "type": "verb"
-    },
-    {
-      "word": "¿Te levantaste pronto ayer?",
-      "translation": "did you get up early yesterday",
-      "type": "vocabulary"
-    },
-    {
-      "word": "vimos una película",
-      "translation": "we watched a film / we watched a movie",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hizo un examen",
-      "translation": "he took an exam / she took an exam",
-      "type": "vocabulary"
-    },
-    {
       "word": "conocí",
       "translation": "I met",
       "type": "verb"
@@ -291,31 +201,6 @@
       "word": "envió",
       "translation": "he sent / she sent",
       "type": "verb"
-    },
-    {
-      "word": "se acostó",
-      "translation": "he went to bed / she went to bed",
-      "type": "verb"
-    },
-    {
-      "word": "fui al gimnasio",
-      "translation": "I went to the gym",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hacer los deberes",
-      "translation": "to do homework",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ver la televisión",
-      "translation": "to watch television",
-      "type": "vocabulary"
-    },
-    {
-      "word": "salir con alguien",
-      "translation": "to go out with someone",
-      "type": "vocabulary"
     }
   ]
 }

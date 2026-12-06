@@ -43,11 +43,6 @@
       "type": "vocabulary"
     },
     {
-      "word": "la reunión de equipo",
-      "translation": "team meeting",
-      "type": "vocabulary"
-    },
-    {
       "word": "el sueldo",
       "translation": "salary / pay",
       "type": "vocabulary"
@@ -58,54 +53,9 @@
       "type": "vocabulary"
     },
     {
-      "word": "las condiciones de trabajo",
-      "translation": "working conditions",
-      "type": "vocabulary"
-    },
-    {
-      "word": "estar en paro",
-      "translation": "to be unemployed / be unemployed",
-      "type": "vocabulary"
-    },
-    {
-      "word": "estoy en paro",
-      "translation": "I'm unemployed / I am unemployed",
-      "type": "vocabulary"
-    },
-    {
       "word": "ganar",
       "translation": "to earn / earn",
       "type": "verb"
-    },
-    {
-      "word": "gano poco",
-      "translation": "I earn little / I don't earn much / I do not earn much",
-      "type": "vocabulary"
-    },
-    {
-      "word": "trabajar mucho",
-      "translation": "to work a lot / work a lot",
-      "type": "vocabulary"
-    },
-    {
-      "word": "hablar por teléfono",
-      "translation": "to talk on the phone / talk on the phone",
-      "type": "vocabulary"
-    },
-    {
-      "word": "enviar correos electrónicos",
-      "translation": "to send emails / send emails",
-      "type": "vocabulary"
-    },
-    {
-      "word": "llegar tarde",
-      "translation": "to arrive late / arrive late",
-      "type": "vocabulary"
-    },
-    {
-      "word": "ir al extranjero",
-      "translation": "to go abroad / go abroad",
-      "type": "vocabulary"
     },
     {
       "word": "el taxista / la taxista",
@@ -148,39 +98,9 @@
       "type": "vocabulary"
     },
     {
-      "word": "hacer fotos",
-      "translation": "to take photos / take photos",
-      "type": "vocabulary"
-    },
-    {
-      "word": "dar clases",
-      "translation": "to teach / give classes",
-      "type": "vocabulary"
-    },
-    {
       "word": "conducir",
       "translation": "to drive / drive",
       "type": "verb"
-    },
-    {
-      "word": "cortar el pelo",
-      "translation": "to cut hair / cut hair",
-      "type": "vocabulary"
-    },
-    {
-      "word": "tocar la guitarra",
-      "translation": "to play the guitar / play the guitar",
-      "type": "vocabulary"
-    },
-    {
-      "word": "tener una empresa",
-      "translation": "to own a company / have a company",
-      "type": "vocabulary"
-    },
-    {
-      "word": "el medio de transporte",
-      "translation": "means of transport",
-      "type": "vocabulary"
     },
     {
       "word": "el metro",
@@ -223,33 +143,8 @@
       "type": "vocabulary"
     },
     {
-      "word": "a pie",
-      "translation": "on foot",
-      "type": "vocabulary"
-    },
-    {
       "word": "andando",
       "translation": "walking / on foot",
-      "type": "vocabulary"
-    },
-    {
-      "word": "en coche",
-      "translation": "by car",
-      "type": "vocabulary"
-    },
-    {
-      "word": "en autobús",
-      "translation": "by bus",
-      "type": "vocabulary"
-    },
-    {
-      "word": "en tren",
-      "translation": "by train",
-      "type": "vocabulary"
-    },
-    {
-      "word": "en avión",
-      "translation": "by plane",
       "type": "vocabulary"
     },
     {
@@ -263,84 +158,9 @@
       "type": "verb"
     },
     {
-      "word": "¿Cómo vas al trabajo?",
-      "translation": "how do you get to work",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Cómo vienes a clase?",
-      "translation": "how do you come to class",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Cuánto tardas?",
-      "translation": "how long does it take you",
-      "type": "vocabulary"
-    },
-    {
       "word": "tardar",
       "translation": "to take time / take time",
       "type": "verb"
-    },
-    {
-      "word": "una vez al día",
-      "translation": "once a day",
-      "type": "vocabulary"
-    },
-    {
-      "word": "una vez a la semana",
-      "translation": "once a week",
-      "type": "vocabulary"
-    },
-    {
-      "word": "tres veces al mes",
-      "translation": "three times a month",
-      "type": "vocabulary"
-    },
-    {
-      "word": "cuatro veces al año",
-      "translation": "four times a year",
-      "type": "vocabulary"
-    },
-    {
-      "word": "muchas veces al día",
-      "translation": "many times a day",
-      "type": "vocabulary"
-    },
-    {
-      "word": "una vez cada tres días",
-      "translation": "once every three days",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Con qué frecuencia…?",
-      "translation": "how often",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Cuántas horas trabajas al día?",
-      "translation": "how many hours do you work per day",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué horario tienes?",
-      "translation": "what is your schedule / what's your schedule",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Te gusta tu trabajo?",
-      "translation": "do you like your job",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué es lo que más te gusta de tu trabajo?",
-      "translation": "what do you like most about your job",
-      "type": "vocabulary"
-    },
-    {
-      "word": "¿Qué es lo que menos te gusta de tu trabajo?",
-      "translation": "what do you like least about your job",
-      "type": "vocabulary"
     }
   ]
 }
