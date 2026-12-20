@@ -5,202 +5,242 @@
     {
       "word": "ayer",
       "translation": "yesterday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Ayer fui al cine."
     },
     {
       "word": "luego",
       "translation": "then / later",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Comí y luego salí."
     },
     {
       "word": "entonces",
       "translation": "then",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Entonces volví a casa."
     },
     {
       "word": "el pasado",
       "translation": "the past",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En el pasado vivía en Rabat."
     },
     {
       "word": "tomar",
       "translation": "to have / to take",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vamos a tomar un café."
     },
     {
       "word": "volver",
       "translation": "to return / to come back",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero volver mañana."
     },
     {
       "word": "salir",
       "translation": "to go out",
-      "type": "verb"
+      "type": "verb",
+      "hint": "No quiero salir hoy."
     },
     {
       "word": "quedar",
       "translation": "to meet up",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Quieres quedar el sábado?"
     },
     {
       "word": "hacer",
       "translation": "to do / to make",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Qué vas a hacer el domingo?"
     },
     {
       "word": "venir",
       "translation": "to come",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Puedes venir a mi casa?"
     },
     {
       "word": "ir",
       "translation": "to go",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero ir a la playa."
     },
     {
       "word": "estar",
       "translation": "to be",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta estar en casa."
     },
     {
       "word": "hice",
       "translation": "I did / I made",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ayer hice la cena."
     },
     {
       "word": "hiciste",
       "translation": "you did / you made",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Qué hiciste ayer?"
     },
     {
       "word": "hizo",
       "translation": "he did / she did / you did",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella hizo un pastel."
     },
     {
       "word": "hicimos",
       "translation": "we did / we made",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hicimos una fiesta."
     },
     {
       "word": "vine",
       "translation": "I came",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vine en autobús."
     },
     {
       "word": "viniste",
       "translation": "you came",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Cómo viniste?"
     },
     {
       "word": "vino",
       "translation": "he came / she came / you came",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Mi amigo vino a mi casa."
     },
     {
       "word": "vinimos",
       "translation": "we came",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vinimos en tren."
     },
     {
       "word": "fui",
       "translation": "I went / I was",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ayer fui al cine."
     },
     {
       "word": "fuiste",
       "translation": "you went / you were",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Adónde fuiste?"
     },
     {
       "word": "fue",
       "translation": "he went / she went / he was / she was",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella fue a Madrid."
     },
     {
       "word": "fuimos",
       "translation": "we went / we were",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Fuimos a la playa."
     },
     {
       "word": "estuve",
       "translation": "I was",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Estuve en casa."
     },
     {
       "word": "estuviste",
       "translation": "you were",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Dónde estuviste ayer?"
     },
     {
       "word": "estuvo",
       "translation": "he was / she was / you were",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Él estuvo en Sevilla."
     },
     {
       "word": "estuvimos",
       "translation": "we were",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Estuvimos en un restaurante."
     },
     {
       "word": "tomé",
       "translation": "I took / I had",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Tomé un café."
     },
     {
       "word": "volví",
       "translation": "I returned / I came back",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Volví a casa tarde."
     },
     {
       "word": "volviste",
       "translation": "you returned / you came back",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Cuándo volviste?"
     },
     {
       "word": "salí",
       "translation": "I went out",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Salí con mis amigos."
     },
     {
       "word": "saliste",
       "translation": "you went out",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Saliste el sábado?"
     },
     {
       "word": "conocí",
       "translation": "I met",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Conocí a Ana en Madrid."
     },
     {
       "word": "bailamos",
       "translation": "we danced / we dance",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Bailamos toda la noche."
     },
     {
       "word": "paseó",
       "translation": "he went for a walk / she went for a walk",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella paseó por el parque."
     },
     {
       "word": "vio",
       "translation": "he saw / she saw / he watched / she watched",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Él vio una película."
     },
     {
       "word": "comió",
       "translation": "he ate / she ate",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella comió paella."
     },
     {
       "word": "utilizó",
       "translation": "he used / she used",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Él utilizó el ordenador."
     },
     {
       "word": "envió",
       "translation": "he sent / she sent",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella envió un mensaje."
     }
   ]
 }

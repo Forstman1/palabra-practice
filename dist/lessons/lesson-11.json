@@ -5,107 +5,128 @@
     {
       "word": "el día",
       "translation": "day",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hoy es un día normal."
     },
     {
       "word": "levantarse",
       "translation": "to get up / get up",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta levantarse tarde."
     },
     {
       "word": "ducharse",
       "translation": "to take a shower / take a shower",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Él prefiere ducharse por la noche."
     },
     {
       "word": "lavarse",
       "translation": "to wash oneself",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hay que lavarse las manos."
     },
     {
       "word": "desayunar",
       "translation": "to have breakfast / have breakfast",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero desayunar en casa."
     },
     {
       "word": "desayuno",
       "translation": "I have breakfast",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Desayuno a las ocho."
     },
     {
       "word": "comer",
       "translation": "to eat / to have lunch",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vamos a comer a las dos."
     },
     {
       "word": "como",
       "translation": "I eat / I have lunch",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Como en un restaurante."
     },
     {
       "word": "cenar",
       "translation": "to have dinner / have dinner",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta cenar con mi familia."
     },
     {
       "word": "ceno",
       "translation": "I have dinner",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ceno a las nueve."
     },
     {
       "word": "trabajar",
       "translation": "to work / work",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Empiezo a trabajar a las nueve."
     },
     {
       "word": "terminar",
       "translation": "to finish / finish",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Voy a terminar a las cinco."
     },
     {
       "word": "volver",
       "translation": "to return / come back",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero volver a casa pronto."
     },
     {
       "word": "acostarse",
       "translation": "to go to bed / go to bed",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Es bueno acostarse temprano."
     },
     {
       "word": "leer",
       "translation": "to read / read",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta leer por la noche."
     },
     {
       "word": "salir",
       "translation": "to go out / go out",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero salir con mis amigos."
     },
     {
       "word": "hacer",
       "translation": "to do / make",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Qué vas a hacer hoy?"
     },
     {
       "word": "hago",
       "translation": "I do / I make",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hago deporte por la tarde."
     },
     {
       "word": "normalmente",
       "translation": "normally / usually",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Normalmente me levanto a las siete."
     },
     {
       "word": "siempre",
       "translation": "always",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Siempre desayuno café."
     },
     {
       "word": "luego",
       "translation": "then / later",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Primero me ducho y luego desayuno."
     }
   ]
 }

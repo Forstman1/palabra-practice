@@ -36,12 +36,18 @@ let lessonRequest;
 let current = null;
 let lastPair = null;
 let queue = [];
+let deck = [];
+let reviewPool = [];
+const reviewCards = new Set();
+const wordStats = readSetting('palabra-word-stats', {});
+let letterLevel = 0;
 let shown = 0;
 let attempts = 0;
 let correct = 0;
 let answered = false;
 
 $('mode').value = mode;
+$('reviewMix').checked = readSetting('palabra-review-mix', true) !== false;
 const compact = window.matchMedia('(max-width: 53rem)');
 $('setup').open = !compact.matches;
 compact.addEventListener('change', event => { $('setup').open = !event.matches; });
@@ -100,18 +106,108 @@ function saveCard(pair, changes) {
 
 function updateVisibleWords() {
   visibleWords = getGroup().filter(pair => cardState(pair) === 'active');
-  queue = queue.filter(entry => visibleWords.includes(entry.pair));
+  // Earlier words in the same lesson come back as review cards, so moving on
+  // to the next group does not drop the words practised before it.
+  const mixEarlier = $('reviewMix').checked && activePool !== 'custom' && groupStart > 0;
+  reviewPool = mixEarlier ? sourceWords().slice(0, groupStart).filter(pair => cardState(pair) === 'active') : [];
+  queue = queue.filter(entry => isPlayable(entry.pair));
+  deck = deck.filter(isPlayable);
   $('count').textContent = visibleWords.length;
   $('deckName').textContent = Array.from($('pool').options).find(option => option.value === activePool).textContent;
   $('groupRange').hidden = activePool === 'custom';
   $('groupRange').textContent = groupLength ? `Words ${groupStart + 1}–${groupStart + groupLength}` : 'No words in this section';
 }
 
+function isPlayable(pair) {
+  return visibleWords.includes(pair) || reviewPool.includes(pair);
+}
+
+function shuffle(items) {
+  const list = [...items];
+  for (let i = list.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+}
+
+function statsFor(pair) {
+  return wordStats[activePool]?.[keyOf(pair)] ?? { right: 0, wrong: 0 };
+}
+
+function recordResult(pair, ok) {
+  const pool = wordStats[activePool] ??= {};
+  const stats = pool[keyOf(pair)] ??= { right: 0, wrong: 0 };
+  stats[ok ? 'right' : 'wrong'] += 1;
+  localStorage.setItem('palabra-word-stats', JSON.stringify(wordStats));
+}
+
+// Deal the group like a shuffled deck: every word appears once per round
+// before any word repeats. Weaker earlier words are mixed in as review cards.
+function refillDeck() {
+  reviewCards.clear();
+  const reviewCount = reviewPool.length ? Math.min(reviewPool.length, Math.max(2, Math.round(visibleWords.length * 0.4))) : 0;
+  const review = reviewPool
+    .map(pair => {
+      const { right, wrong } = statsFor(pair);
+      return { pair, score: wrong * 2 - right + Math.random() * 1.5 };
+    })
+    .sort((a, b) => b.score - a.score)
+    .slice(0, reviewCount)
+    .map(entry => entry.pair);
+  review.forEach(pair => reviewCards.add(pair));
+  deck = shuffle([...visibleWords, ...review]);
+  if (deck.length > 1 && deck[deck.length - 1] === lastPair) [deck[0], deck[deck.length - 1]] = [deck[deck.length - 1], deck[0]];
+}
+
 function pickWord() {
   const due = queue.findIndex(entry => entry.due <= shown);
   if (due >= 0) return queue.splice(due, 1)[0].pair;
-  const choices = visibleWords.length > 1 ? visibleWords.filter(pair => pair !== lastPair) : visibleWords;
-  return choices[Math.floor(Math.random() * choices.length)];
+  if (!deck.length) refillDeck();
+  return deck.pop();
+}
+
+function answerOptions(pair, direction) {
+  return cardText(pair)[direction === 'es' ? 1 : 0].split('/').map(option => option.trim()).filter(Boolean);
+}
+
+function renderLetterHint() {
+  const answer = answerOptions(current.pair, current.direction)[0] || '';
+  // A leading article (el, la, los, las) is shown for free.
+  const article = current.direction === 'en' ? answer.match(/^(el|la|los|las|un|una)\s/i)?.[0] ?? '' : '';
+  let letters = -article.replace(/\s/g, '').length;
+  let hidden = 0;
+  const shownText = Array.from(answer).map(char => {
+    if (!/\p{L}/u.test(char)) return char === ' ' ? '\u2003' : char;
+    letters += 1;
+    if (letters <= Math.max(letterLevel, 0)) return char;
+    hidden += 1;
+    return '_';
+  }).join(' ');
+  $('letterHint').textContent = shownText;
+  $('letterHint').lang = current.direction === 'es' ? 'en' : 'es';
+  $('letterHint').hidden = false;
+  $('letterButton').hidden = hidden === 0;
+  $('letterButton').textContent = 'Show another letter';
+}
+
+function escapeRegExp(text) {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+// When the answer is Spanish, hide it inside the example sentence.
+function exampleText(pair, direction) {
+  const sentence = pair[4] || '';
+  if (direction !== 'en' || !sentence) return sentence;
+  const forms = new Set();
+  for (const option of cardText(pair)[0].split('/')) {
+    const form = option.trim().replace(/[¿?¡!…]/g, '').trim();
+    if (!form) continue;
+    forms.add(form);
+    forms.add(form.replace(/^(el|la|los|las|un|una)\s+/i, ''));
+  }
+  const pattern = [...forms].filter(Boolean).sort((a, b) => b.length - a.length).map(escapeRegExp).join('|');
+  return pattern ? sentence.replace(new RegExp(`(?<!\\p{L})(?:${pattern})(?!\\p{L})`, 'giu'), '_____') : sentence;
 }
 
 function showWord(element, value, language) {
@@ -136,9 +232,14 @@ function nextWord(focus = false) {
   $('resultActions').hidden = true;
   $('hintButton').hidden = true;
   $('hintButton').setAttribute('aria-expanded', 'false');
-  $('hintButton').textContent = 'Show hint';
+  $('hintButton').textContent = 'Show example';
   $('hintContent').hidden = true;
   $('hintText').textContent = '';
+  letterLevel = 0;
+  $('letterHint').hidden = true;
+  $('letterHint').textContent = '';
+  $('letterButton').textContent = 'Show a letter';
+  $('reviewBadge').hidden = true;
   $('answer').value = '';
   clearAnswerError();
   answered = false;
@@ -146,6 +247,7 @@ function nextWord(focus = false) {
   const pair = pickWord();
   $('answerForm').hidden = !pair;
   $('reveal').hidden = !pair;
+  $('letterButton').hidden = !pair;
   if (!pair) {
     current = null;
     $('direction').textContent = '';
@@ -159,7 +261,8 @@ function nextWord(focus = false) {
   const direction = mode === 'mixed' ? (Math.random() < .5 ? 'es' : 'en') : mode;
   current = { pair, direction };
   $('hintButton').hidden = !pair[4];
-  $('hintText').textContent = pair[4] || '';
+  $('hintText').textContent = exampleText(pair, direction);
+  $('reviewBadge').hidden = !reviewCards.has(pair);
   lastPair = pair;
   shown += 1;
   $('direction').textContent = direction === 'es' ? 'Spanish to English' : 'English to Spanish';
@@ -206,12 +309,16 @@ function resolveAnswer(reveal = false) {
   const ok = !reveal && target.split('/').some(option => normalize(option) === normalize(input));
   answered = true;
   if (!reveal) attempts += 1;
+  recordResult(pair, ok);
   if (ok) {
     correct += 1;
     queue = queue.filter(entry => entry.pair !== pair);
   } else {
+    // Put a missed word back a few cards later in this round, instead of
+    // looping it, so the rest of the group still comes up.
     queue = queue.filter(entry => entry.pair !== pair);
-    queue.push({ pair, due: shown + Math.min(2, Math.max(0, visibleWords.length - 1)) });
+    deck = deck.filter(entry => entry !== pair);
+    deck.splice(Math.max(0, deck.length - 3), 0, pair);
   }
 
   const feedback = ok ? 'Correct' : reveal ? 'Answer revealed' : 'Try this translation';
@@ -221,8 +328,8 @@ function resolveAnswer(reveal = false) {
   $('backDirection').textContent = $('direction').textContent;
   $('backNumber').textContent = $('cardCount').textContent;
   showWord($('backWord'), target, direction === 'es' ? 'en' : 'es');
-  $('backContext').textContent = pair[2] || '';
-  $('backContext').hidden = !pair[2];
+  $('backContext').textContent = pair[2] || pair[4] || '';
+  $('backContext').hidden = !(pair[2] || pair[4]);
   $('frontFace').setAttribute('aria-hidden', 'true');
   $('backFace').removeAttribute('aria-hidden');
   $('flashcard').dataset.result = ok ? 'correct' : reveal ? 'revealed' : 'wrong';
@@ -235,6 +342,8 @@ function resolveAnswer(reveal = false) {
   $('reveal').hidden = true;
   $('hintButton').hidden = true;
   $('hintContent').hidden = true;
+  $('letterButton').hidden = true;
+  $('letterHint').hidden = true;
   $('resultActions').hidden = false;
   $('announcement').textContent = `${feedback}. ${target}${pair[2] ? '. ' + pair[2] : ''}`;
   $('next').focus({ preventScroll: true });
@@ -242,6 +351,7 @@ function resolveAnswer(reveal = false) {
 
 function resetSession() {
   queue = [];
+  deck = [];
   lastPair = null;
   shown = attempts = correct = 0;
   $('attempts').textContent = '0';
@@ -277,6 +387,7 @@ $('pool').addEventListener('change', async event => {
   lessonRequest?.abort();
   showPoolStatus('');
   $('startLesson').disabled = $('manageWords').disabled = false;
+  $('studyWords').hidden = chosen === 'custom';
   if (chosen === 'custom') {
     useCustomList();
     return;
@@ -304,8 +415,10 @@ $('pool').addEventListener('change', async event => {
     $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words'} in this lesson.`;
     $('lessonOptions').hidden = total === 0;
     showPoolStatus('');
+    const userChoice = !restoringProgress;
     applyGroup(start, size);
     restoringProgress = false;
+    if (userChoice) openStudy();
   } catch {
     if (request.signal.aborted) return;
     $('pool').value = activePool;
@@ -332,6 +445,7 @@ $('lessonOptions').addEventListener('submit', event => {
   $('poolInfo').textContent = `${sourceWords().length} ${section === 'verbs' ? 'verbs' : 'words'} in this lesson.`;
   applyGroup(start - 1, size);
   if (compact.matches) $('setup').open = false;
+  openStudy();
   if (!$('answerForm').hidden) $('answer').focus({ preventScroll: true });
   else $('manageWords').focus({ preventScroll: true });
 });
@@ -341,6 +455,19 @@ $('mode').addEventListener('change', event => {
   localStorage.setItem('palabra-mode', mode);
   queue = [];
   nextWord();
+});
+
+$('reviewMix').addEventListener('change', event => {
+  localStorage.setItem('palabra-review-mix', JSON.stringify(event.target.checked));
+  updateVisibleWords();
+  deck = [];
+});
+
+$('letterButton').addEventListener('click', () => {
+  if (!current || answered) return;
+  letterLevel += 1;
+  renderLetterHint();
+  $('answer').focus({ preventScroll: true });
 });
 
 $('answerForm').addEventListener('submit', event => {
@@ -471,6 +598,78 @@ function renderWords() {
   $('wordsList').replaceChildren(...getGroup().map(renderWordRow));
 }
 
+// A short explanation of each word, worked out from the lesson data:
+// gender and number for nouns, verb group and reflexive verbs, adjective endings.
+function describeWord(pair) {
+  const word = cardText(pair)[0].trim();
+  const lower = word.toLocaleLowerCase();
+  if (isVerb(pair)) {
+    const infinitive = lower.match(/^[a-záéíóúñ]+?(ar|er|ir)(se)?$/);
+    if (infinitive && !lower.includes(' ')) {
+      const group = `-${infinitive[1]} verb`;
+      return infinitive[2]
+        ? `Verb, infinitive (${group}). Reflexive: used with me, te, se… as in “me ${lower.slice(0, -2)}…”.`
+        : `Verb, infinitive (${group}). This is the dictionary form: “${cardText(pair)[1].split('/')[0].trim()}”.`;
+    }
+    return `Verb form, already conjugated: “${cardText(pair)[1].split('/')[0].trim()}”.`;
+  }
+  const options = word.split('/').map(option => option.trim());
+  const articles = options.map(option => option.match(/^(el|la|los|las)\s/i)?.[1].toLowerCase());
+  if (articles.every(Boolean)) {
+    if (options.length > 1) return 'Noun with a masculine form (el) and a feminine form (la).';
+    const article = articles[0];
+    const gender = article === 'el' || article === 'los' ? 'masculine' : 'feminine';
+    const number = article === 'los' || article === 'las' ? 'plural' : 'singular';
+    return `Noun, ${gender} ${number}: learn it with “${article}”.`;
+  }
+  if (options.length === 2 && /o$/.test(options[0]) && /a$/.test(options[1])) {
+    return `Adjective: “${options[0]}” with masculine words, “${options[1]}” with feminine words.`;
+  }
+  if (/[?¿]/.test(word)) return 'Question or phrase: learn it as one piece.';
+  if (word.includes(' ')) return 'Phrase: learn it as one piece.';
+  return 'Word to learn as it is (it does not change form).';
+}
+
+function renderStudyItem(pair) {
+  const item = document.createElement('li');
+  item.className = 'study-item';
+  const head = document.createElement('div');
+  head.className = 'study-head';
+  const word = document.createElement('strong');
+  word.className = 'study-word';
+  word.lang = 'es';
+  const translation = document.createElement('span');
+  translation.className = 'study-translation';
+  [word.textContent, translation.textContent] = cardText(pair);
+  head.append(word, translation);
+  const kind = document.createElement('p');
+  kind.className = 'study-kind';
+  kind.textContent = describeWord(pair);
+  item.append(head, kind);
+  const example = pair[4] || pair[2];
+  if (example) {
+    const sentence = document.createElement('p');
+    sentence.className = 'study-example';
+    sentence.lang = 'es';
+    sentence.textContent = example;
+    item.append(sentence);
+  }
+  return item;
+}
+
+function openStudy() {
+  if (!visibleWords.length) return;
+  $('studyIntro').textContent = `${visibleWords.length} ${visibleWords.length === 1 ? 'word' : 'words'} in this group. Read each one, see what kind of word it is, and say the example out loud. Then start practising.`;
+  $('studyList').replaceChildren(...visibleWords.map(renderStudyItem));
+  if (!$('studyModal').open) $('studyModal').showModal();
+}
+
+$('studyWords').addEventListener('click', openStudy);
+$('studyClose').addEventListener('click', () => {
+  $('studyModal').close();
+  if (!$('answerForm').hidden) $('answer').focus({ preventScroll: true });
+});
+
 $('manageWords').addEventListener('click', () => {
   renderWords();
   $('wordsModal').showModal();
@@ -599,5 +798,5 @@ $('hintButton').addEventListener('click', () => {
   const open = $('hintContent').hidden;
   $('hintContent').hidden = !open;
   $('hintButton').setAttribute('aria-expanded', String(open));
-  $('hintButton').textContent = open ? 'Hide hint' : 'Show hint';
+  $('hintButton').textContent = open ? 'Hide example' : 'Show example';
 });

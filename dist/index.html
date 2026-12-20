@@ -27,7 +27,10 @@
         <h1>Practice</h1>
         <p class="deck-meta"><span id="deckName">Lesson 1 · Greetings</span><span id="groupRange" hidden></span></p>
       </div>
-      <button class="button quiet" id="manageWords" type="button">View words <span class="word-count" id="count">0</span></button>
+      <div class="heading-actions">
+        <button class="button quiet" id="studyWords" type="button">Study words</button>
+        <button class="button quiet" id="manageWords" type="button">View words <span class="word-count" id="count">0</span></button>
+      </div>
     </header>
 
     <nav class="section-switch" aria-label="Practice section">
@@ -64,6 +67,7 @@
             <div class="field"><label for="startAt">Start at word</label><input id="startAt" type="number" min="1" value="1" inputmode="numeric"></div>
             <div class="field"><label for="groupSize">Group size</label><input id="groupSize" type="number" min="1" value="10" inputmode="numeric"></div>
           </div>
+          <label class="check-field" for="reviewMix"><input id="reviewMix" type="checkbox" checked> Mix in earlier words from this lesson</label>
           <p id="poolInfo" class="meta" aria-live="polite"></p>
           <button class="button quiet" id="startLesson" type="submit">Start group</button>
         </form>
@@ -87,6 +91,7 @@
             <div class="flashcard-face card-front" id="frontFace">
               <div class="card-meta"><span id="direction"></span><span id="cardCount"></span></div>
               <div class="card-content">
+                <p class="review-badge" id="reviewBadge" hidden>Review</p>
                 <p class="card-label" id="frontLabel">Translate this</p>
                 <p class="word" id="word"></p>
               </div>
@@ -113,8 +118,10 @@
         <p class="meta error" id="answerError" hidden>Type a translation or show the answer.</p>
       </form>
       <div class="answer-actions">
-        <button class="button text-button" id="hintButton" type="button" aria-expanded="false" aria-controls="hintContent" hidden>Show hint</button>
+        <button class="button text-button" id="letterButton" type="button" aria-controls="letterHint">Show a letter</button>
+        <button class="button text-button" id="hintButton" type="button" aria-expanded="false" aria-controls="hintContent" hidden>Show example</button>
         <button class="button text-button" id="reveal" type="button">Show answer</button>
+        <p class="letter-hint" id="letterHint" aria-live="polite" hidden></p>
         <div class="hint-content" id="hintContent" hidden><span>In context</span><p id="hintText" lang="es"></p></div>
         <div class="result-actions" id="resultActions" hidden>
           <p class="your-answer" id="yourAnswer" hidden></p>
@@ -161,6 +168,16 @@
     </div>
     <div class="dialog-actions">
       <button class="button primary" id="wordsClose" type="button" autofocus>Done</button>
+    </div>
+  </dialog>
+  <dialog id="studyModal" aria-labelledby="studyTitle">
+    <div class="dialog-body">
+      <h2 id="studyTitle">Study these words first</h2>
+      <p class="group-help" id="studyIntro">Read each word, what kind of word it is and how it is used. Say the examples out loud, then start practising.</p>
+      <ol class="study-list" id="studyList"></ol>
+    </div>
+    <div class="dialog-actions">
+      <button class="button primary" id="studyClose" type="button" autofocus>Start practising</button>
     </div>
   </dialog>
   <template id="wordEditor">
