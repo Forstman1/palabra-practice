@@ -5,162 +5,194 @@
     {
       "word": "el trabajo",
       "translation": "work / job",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi trabajo es interesante."
     },
     {
       "word": "trabajar",
       "translation": "to work / work",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta trabajar en equipo."
     },
     {
       "word": "los estudios",
       "translation": "studies",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mis estudios son muy importantes."
     },
     {
       "word": "el jefe / la jefa",
       "translation": "boss",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi jefa es muy simpática."
     },
     {
       "word": "el cliente / la clienta",
       "translation": "customer / client",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El cliente llega a las diez."
     },
     {
       "word": "la empresa",
       "translation": "company",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajo en una empresa grande."
     },
     {
       "word": "la oficina",
       "translation": "office",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La oficina está en el centro."
     },
     {
       "word": "la reunión",
       "translation": "meeting",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Tengo una reunión a las once."
     },
     {
       "word": "el sueldo",
       "translation": "salary / pay",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El sueldo es bueno."
     },
     {
       "word": "las vacaciones",
       "translation": "vacation / holidays",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En agosto tengo vacaciones."
     },
     {
       "word": "ganar",
       "translation": "to earn / earn",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero ganar más dinero."
     },
     {
       "word": "el taxista / la taxista",
       "translation": "taxi driver",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El taxista conduce por la ciudad."
     },
     {
       "word": "el fotógrafo / la fotógrafa",
       "translation": "photographer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi hermana es fotógrafa."
     },
     {
       "word": "el músico / la música",
       "translation": "musician",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El músico toca la guitarra."
     },
     {
       "word": "el peluquero / la peluquera",
       "translation": "hairdresser",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La peluquera trabaja en el centro."
     },
     {
       "word": "el funcionario / la funcionaria",
       "translation": "civil servant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi padre es funcionario."
     },
     {
       "word": "el empresario / la empresaria",
       "translation": "businessperson",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Ella es empresaria."
     },
     {
       "word": "la azafata",
       "translation": "flight attendant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La azafata trabaja en el avión."
     },
     {
       "word": "el profesor / la profesora",
       "translation": "teacher",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La profesora es de Sevilla."
     },
     {
       "word": "conducir",
       "translation": "to drive / drive",
-      "type": "verb"
+      "type": "verb",
+      "hint": "No me gusta conducir."
     },
     {
       "word": "el metro",
       "translation": "metro / subway",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Voy al trabajo en metro."
     },
     {
       "word": "el autobús",
       "translation": "bus",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El autobús tarda veinte minutos."
     },
     {
       "word": "el tren",
       "translation": "train",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Viajo en tren a Barcelona."
     },
     {
       "word": "el avión",
       "translation": "plane",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El avión sale a las seis."
     },
     {
       "word": "el coche",
       "translation": "car",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Voy a la oficina en coche."
     },
     {
       "word": "la bicicleta",
       "translation": "bicycle",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Voy a clase en bicicleta."
     },
     {
       "word": "la moto",
       "translation": "motorcycle",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi hermano tiene una moto."
     },
     {
       "word": "el taxi",
       "translation": "taxi",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Tomo un taxi al aeropuerto."
     },
     {
       "word": "andando",
       "translation": "walking / on foot",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Voy al trabajo andando."
     },
     {
       "word": "ir",
       "translation": "to go / go",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Cómo vas a ir al trabajo?"
     },
     {
       "word": "venir",
       "translation": "to come / come",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Quieres venir conmigo?"
     },
     {
       "word": "tardar",
       "translation": "to take time / take time",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Voy a tardar diez minutos."
     }
   ]
 }

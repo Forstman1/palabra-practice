@@ -5,97 +5,116 @@
     {
       "word": "pasear",
       "translation": "to go for a walk / go for a walk",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta pasear por el parque."
     },
     {
       "word": "cocinar",
       "translation": "to cook / cook",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Los sábados me gusta cocinar."
     },
     {
       "word": "esquiar",
       "translation": "to ski / ski",
-      "type": "verb"
+      "type": "verb",
+      "hint": "En invierno vamos a esquiar."
     },
     {
       "word": "descansar",
       "translation": "to rest / rest",
-      "type": "verb"
+      "type": "verb",
+      "hint": "El domingo quiero descansar."
     },
     {
       "word": "siempre",
       "translation": "always",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Siempre salgo los viernes."
     },
     {
       "word": "normalmente",
       "translation": "normally / usually",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Normalmente como en casa."
     },
     {
       "word": "nunca",
       "translation": "never",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Nunca trabajo los domingos."
     },
     {
       "word": "pronto",
       "translation": "early",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Me levanto pronto."
     },
     {
       "word": "tarde",
       "translation": "late",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los sábados me acuesto tarde."
     },
     {
       "word": "los sábados",
       "translation": "on Saturdays",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los sábados vamos al cine."
     },
     {
       "word": "los domingos",
       "translation": "on Sundays",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los domingos como con mi familia."
     },
     {
       "word": "nosotros / nosotras",
       "translation": "we",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Nosotros vivimos en Madrid."
     },
     {
       "word": "comemos",
       "translation": "we eat",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Comemos a las dos."
     },
     {
       "word": "cenamos",
       "translation": "we have dinner",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Cenamos en un restaurante."
     },
     {
       "word": "paseamos",
       "translation": "we go for a walk",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Paseamos por la playa."
     },
     {
       "word": "salimos",
       "translation": "we go out",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Salimos con amigos el sábado."
     },
     {
       "word": "vamos",
       "translation": "we go",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vamos al cine."
     },
     {
       "word": "leemos",
       "translation": "we read",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Leemos el periódico."
     },
     {
       "word": "hacemos",
       "translation": "we do / we make",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hacemos deporte el domingo."
     }
   ]
 }

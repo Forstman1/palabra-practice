@@ -5,317 +5,380 @@
     {
       "word": "el objeto",
       "translation": "object",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Qué es este objeto?"
     },
     {
       "word": "el ordenador",
       "translation": "computer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi ordenador está en la mesa."
     },
     {
       "word": "el libro",
       "translation": "book",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo un libro en casa."
     },
     {
       "word": "el cuaderno",
       "translation": "notebook",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Escribo en mi cuaderno."
     },
     {
       "word": "el diccionario",
       "translation": "dictionary",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Busco la palabra en el diccionario."
     },
     {
       "word": "el periódico",
       "translation": "newspaper",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo el periódico por la mañana."
     },
     {
       "word": "el mapa",
       "translation": "map",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Miro el mapa de España."
     },
     {
       "word": "la postal",
       "translation": "postcard",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Envío una postal a mi familia."
     },
     {
       "word": "la carta",
       "translation": "letter",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Escribo una carta a mi amiga."
     },
     {
       "word": "el sobre",
       "translation": "envelope",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La carta está dentro del sobre."
     },
     {
       "word": "el sello",
       "translation": "stamp",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Pongo un sello en la carta."
     },
     {
       "word": "el bolígrafo",
       "translation": "pen",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Escribo con un bolígrafo azul."
     },
     {
       "word": "la agenda",
       "translation": "diary / planner",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Escribo la cita en mi agenda."
     },
     {
       "word": "el bolso",
       "translation": "handbag / bag",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi bolso está en la silla."
     },
     {
       "word": "la llave",
       "translation": "key",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La llave está en la mesa."
     },
     {
       "word": "la mesa",
       "translation": "table",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El libro está sobre la mesa."
     },
     {
       "word": "la silla",
       "translation": "chair",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hay una silla junto a la mesa."
     },
     {
       "word": "la lámpara",
       "translation": "lamp",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La lámpara está en el salón."
     },
     {
       "word": "hay",
       "translation": "there is / there are",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hay un libro en la mesa."
     },
     {
       "word": "quiero",
       "translation": "I want",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero comprar un diccionario."
     },
     {
       "word": "quería",
       "translation": "I wanted / I would like",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quería un café, por favor."
     },
     {
       "word": "tienen",
       "translation": "they have / you have",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Tienen agua?"
     },
     {
       "word": "el precio",
       "translation": "price",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio del libro es diez euros."
     },
     {
       "word": "la moneda",
       "translation": "currency / coin",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Esta moneda es de un euro."
     },
     {
       "word": "el billete",
       "translation": "banknote",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Pago con un billete de veinte euros."
     },
     {
       "word": "el euro",
       "translation": "euro",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El bolígrafo cuesta un euro."
     },
     {
       "word": "el dólar",
       "translation": "dollar",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de un dólar."
     },
     {
       "word": "el mercado",
       "translation": "market",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro fruta en el mercado."
     },
     {
       "word": "la tienda",
       "translation": "shop / store",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hay una tienda cerca de mi casa."
     },
     {
       "word": "comprar",
       "translation": "to buy / buy",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero comprar un libro."
     },
     {
       "word": "este",
       "translation": "this",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Este libro es interesante."
     },
     {
       "word": "esta",
       "translation": "this",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Esta silla es roja."
     },
     {
       "word": "ese",
       "translation": "that",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Ese libro es de María."
     },
     {
       "word": "esa",
       "translation": "that",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Esa lámpara es bonita."
     },
     {
       "word": "estos / estas",
       "translation": "these",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Estos libros y estas revistas son nuevos."
     },
     {
       "word": "esos / esas",
       "translation": "those",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Esos libros y esas revistas son de Ana."
     },
     {
       "word": "unos / unas",
       "translation": "some",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Quiero unos libros y unas revistas."
     },
     {
       "word": "cien",
       "translation": "one hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de cien euros."
     },
     {
       "word": "doscientos",
       "translation": "two hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de doscientos euros."
     },
     {
       "word": "trescientos",
       "translation": "three hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de trescientos euros."
     },
     {
       "word": "cuatrocientos",
       "translation": "four hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de cuatrocientos euros."
     },
     {
       "word": "quinientos",
       "translation": "five hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de quinientos euros."
     },
     {
       "word": "seiscientos",
       "translation": "six hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de seiscientos euros."
     },
     {
       "word": "setecientos",
       "translation": "seven hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de setecientos euros."
     },
     {
       "word": "ochocientos",
       "translation": "eight hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de ochocientos euros."
     },
     {
       "word": "novecientos",
       "translation": "nine hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de novecientos euros."
     },
     {
       "word": "mil",
       "translation": "one thousand / a thousand",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El precio es de mil euros."
     },
     {
       "word": "el cliente / la clienta",
       "translation": "customer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El cliente pregunta a la dependienta."
     },
     {
       "word": "el dependiente / la dependienta",
       "translation": "shop assistant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La dependienta trabaja en la tienda."
     },
     {
       "word": "la librería",
       "translation": "bookshop / bookstore",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro un libro en la librería."
     },
     {
       "word": "la papelería",
       "translation": "stationery shop",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro papel en la papelería."
     },
     {
       "word": "el estanco",
       "translation": "tobacco shop",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro un sello en el estanco."
     },
     {
       "word": "la revista",
       "translation": "magazine",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo una revista en el tren."
     },
     {
       "word": "el reloj",
       "translation": "watch / clock",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi reloj está en la mesa."
     },
     {
       "word": "las gafas",
       "translation": "glasses",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mis gafas están en el bolso."
     },
     {
       "word": "el céntimo",
       "translation": "cent",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Esta moneda es de un céntimo."
     },
     {
       "word": "rojo / roja",
       "translation": "red",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El libro es rojo y la mesa es roja."
     },
     {
       "word": "negro / negra",
       "translation": "black",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El bolso es negro y la silla es negra."
     },
     {
       "word": "aquí",
       "translation": "here",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El libro está aquí."
     },
     {
       "word": "tenemos",
       "translation": "we have",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Tenemos diccionarios de español."
     },
     {
       "word": "vale",
       "translation": "okay / ok",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vale, gracias."
     },
     {
       "word": "cuesta",
       "translation": "it costs",
-      "type": "verb"
+      "type": "verb",
+      "hint": "El libro cuesta diez euros."
     },
     {
       "word": "cuestan",
       "translation": "they cost",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Las gafas cuestan veinte euros."
     }
   ]
 }

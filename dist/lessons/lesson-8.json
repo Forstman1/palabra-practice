@@ -5,227 +5,272 @@
     {
       "word": "la casa",
       "translation": "house / home",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi casa tiene un jardín."
     },
     {
       "word": "el piso",
       "translation": "apartment / flat",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en un piso en Madrid."
     },
     {
       "word": "la habitación",
       "translation": "room",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La habitación tiene una ventana."
     },
     {
       "word": "el salón",
       "translation": "living room",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vemos la televisión en el salón."
     },
     {
       "word": "el dormitorio",
       "translation": "bedroom",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La cama está en el dormitorio."
     },
     {
       "word": "el comedor",
       "translation": "dining room",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Comemos en el comedor."
     },
     {
       "word": "la cocina",
       "translation": "kitchen",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El frigorífico está en la cocina."
     },
     {
       "word": "el estudio",
       "translation": "study / home office",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajo en el estudio de mi casa."
     },
     {
       "word": "el jardín",
       "translation": "garden",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hay flores en el jardín."
     },
     {
       "word": "la terraza",
       "translation": "terrace",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La terraza tiene una mesa."
     },
     {
       "word": "el garaje",
       "translation": "garage",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El coche está en el garaje."
     },
     {
       "word": "la escalera",
       "translation": "stairs",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Subo por la escalera."
     },
     {
       "word": "el ascensor",
       "translation": "elevator / lift",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Subo al tercer piso en ascensor."
     },
     {
       "word": "la ventana",
       "translation": "window",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Abro la ventana de mi habitación."
     },
     {
       "word": "la pared",
       "translation": "wall",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hay un dibujo en la pared."
     },
     {
       "word": "el suelo",
       "translation": "floor",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La silla está en el suelo."
     },
     {
       "word": "el techo",
       "translation": "ceiling",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La lámpara está en el techo."
     },
     {
       "word": "el sofá",
       "translation": "sofa",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El sofá está en el salón."
     },
     {
       "word": "el sillón",
       "translation": "armchair",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo en el sillón."
     },
     {
       "word": "la cama",
       "translation": "bed",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Duermo en la cama."
     },
     {
       "word": "la mesilla",
       "translation": "bedside table",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El libro está en la mesilla."
     },
     {
       "word": "el armario",
       "translation": "wardrobe / closet",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La ropa está en el armario."
     },
     {
       "word": "la estantería",
       "translation": "shelf / bookcase",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los libros están en la estantería."
     },
     {
       "word": "la mesa",
       "translation": "table",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Comemos en la mesa."
     },
     {
       "word": "la silla",
       "translation": "chair",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La silla está junto a la mesa."
     },
     {
       "word": "la lámpara",
       "translation": "lamp",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La lámpara está en la mesilla."
     },
     {
       "word": "la televisión",
       "translation": "television",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Veo la televisión en el salón."
     },
     {
       "word": "la ducha",
       "translation": "shower",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Me ducho en la ducha."
     },
     {
       "word": "la bañera",
       "translation": "bathtub",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La bañera está en el baño."
     },
     {
       "word": "el lavabo",
       "translation": "sink",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Me lavo las manos en el lavabo."
     },
     {
       "word": "el váter",
       "translation": "toilet",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El váter está en el cuarto de baño."
     },
     {
       "word": "el frigorífico",
       "translation": "refrigerator / fridge",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La leche está en el frigorífico."
     },
     {
       "word": "el microondas",
       "translation": "microwave",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Caliento la comida en el microondas."
     },
     {
       "word": "la lavadora",
       "translation": "washing machine",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La lavadora está en la cocina."
     },
     {
       "word": "el lavaplatos",
       "translation": "dishwasher",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los platos están en el lavaplatos."
     },
     {
       "word": "la calefacción",
       "translation": "heating",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En invierno usamos la calefacción."
     },
     {
       "word": "hay",
       "translation": "there is / there are",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hay dos sillas en el comedor."
     },
     {
       "word": "nuevo / nueva",
       "translation": "new",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El sofá es nuevo y la mesa es nueva."
     },
     {
       "word": "antiguo / antigua",
       "translation": "old",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El piso es antiguo y la casa es antigua."
     },
     {
       "word": "grande",
       "translation": "big / large",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi salón es grande."
     },
     {
       "word": "pequeño / pequeña",
       "translation": "small",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El piso es pequeño y la cocina es pequeña."
     },
     {
       "word": "tranquilo / tranquila",
       "translation": "quiet / calm",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El barrio es tranquilo y la calle es tranquila."
     },
     {
       "word": "barato / barata",
       "translation": "cheap / inexpensive",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El piso es barato y la casa es barata."
     },
     {
       "word": "ancho / ancha",
       "translation": "wide",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El salón es ancho y la habitación es ancha."
     },
     {
       "word": "estrecho / estrecha",
       "translation": "narrow",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El pasillo es estrecho y la cocina es estrecha."
     }
   ]
 }

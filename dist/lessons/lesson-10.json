@@ -5,257 +5,308 @@
     {
       "word": "el barrio",
       "translation": "neighborhood / neighbourhood",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi barrio tiene un parque."
     },
     {
       "word": "la calle",
       "translation": "street",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en una calle tranquila."
     },
     {
       "word": "el parque",
       "translation": "park",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los niños juegan en el parque."
     },
     {
       "word": "la iglesia",
       "translation": "church",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La iglesia está en el centro."
     },
     {
       "word": "el colegio",
       "translation": "school",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El colegio está cerca de mi casa."
     },
     {
       "word": "la biblioteca",
       "translation": "library",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo libros en la biblioteca."
     },
     {
       "word": "el hospital",
       "translation": "hospital",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El médico trabaja en el hospital."
     },
     {
       "word": "la farmacia",
       "translation": "pharmacy",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro medicinas en la farmacia."
     },
     {
       "word": "el supermercado",
       "translation": "supermarket",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro comida en el supermercado."
     },
     {
       "word": "la tienda",
       "translation": "shop / store",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La tienda abre a las diez."
     },
     {
       "word": "el ayuntamiento",
       "translation": "town hall",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El ayuntamiento está en la plaza."
     },
     {
       "word": "el aparcamiento",
       "translation": "parking lot / car park",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El coche está en el aparcamiento."
     },
     {
       "word": "el cine",
       "translation": "cinema",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vamos al cine esta noche."
     },
     {
       "word": "el teatro",
       "translation": "theater / theatre",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El teatro está en el centro."
     },
     {
       "word": "el restaurante",
       "translation": "restaurant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Comemos en un restaurante."
     },
     {
       "word": "la hora",
       "translation": "time / hour",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Sabes la hora?"
     },
     {
       "word": "el horario",
       "translation": "schedule / opening hours",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Miro el horario de la tienda."
     },
     {
       "word": "abierto / abierta",
       "translation": "open",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El museo está abierto y la tienda está abierta."
     },
     {
       "word": "cerrado / cerrada",
       "translation": "closed",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El museo está cerrado y la tienda está cerrada."
     },
     {
       "word": "abre",
       "translation": "it opens",
-      "type": "verb"
+      "type": "verb",
+      "hint": "La farmacia abre a las nueve."
     },
     {
       "word": "cierra",
       "translation": "it closes",
-      "type": "verb"
+      "type": "verb",
+      "hint": "La tienda cierra a las ocho."
     },
     {
       "word": "antes",
       "translation": "before",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Desayuno antes de trabajar."
     },
     {
       "word": "después",
       "translation": "after",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Estudio después del trabajo."
     },
     {
       "word": "lunes",
       "translation": "Monday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El lunes estudio español."
     },
     {
       "word": "martes",
       "translation": "Tuesday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El martes estudio español."
     },
     {
       "word": "miércoles",
       "translation": "Wednesday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El miércoles estudio español."
     },
     {
       "word": "jueves",
       "translation": "Thursday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El jueves estudio español."
     },
     {
       "word": "viernes",
       "translation": "Friday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El viernes estudio español."
     },
     {
       "word": "sábado",
       "translation": "Saturday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El sábado estudio español."
     },
     {
       "word": "domingo",
       "translation": "Sunday",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El domingo estudio español."
     },
     {
       "word": "enero",
       "translation": "January",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en enero."
     },
     {
       "word": "febrero",
       "translation": "February",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en febrero."
     },
     {
       "word": "marzo",
       "translation": "March",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en marzo."
     },
     {
       "word": "abril",
       "translation": "April",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en abril."
     },
     {
       "word": "mayo",
       "translation": "May",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en mayo."
     },
     {
       "word": "junio",
       "translation": "June",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en junio."
     },
     {
       "word": "julio",
       "translation": "July",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en julio."
     },
     {
       "word": "agosto",
       "translation": "August",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en agosto."
     },
     {
       "word": "septiembre",
       "translation": "September",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en septiembre."
     },
     {
       "word": "octubre",
       "translation": "October",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en octubre."
     },
     {
       "word": "noviembre",
       "translation": "November",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en noviembre."
     },
     {
       "word": "diciembre",
       "translation": "December",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi viaje es en diciembre."
     },
     {
       "word": "la primavera",
       "translation": "spring",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En primavera hay flores."
     },
     {
       "word": "el verano",
       "translation": "summer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En verano hace calor."
     },
     {
       "word": "el otoño",
       "translation": "autumn / fall",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En otoño las hojas cambian de color."
     },
     {
       "word": "el invierno",
       "translation": "winter",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "En invierno hace frío."
     },
     {
       "word": "el tiempo",
       "translation": "weather / time",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hoy el tiempo es bueno."
     },
     {
       "word": "llueve",
       "translation": "it's raining / it is raining",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Hoy llueve en mi ciudad."
     },
     {
       "word": "nieva",
       "translation": "it's snowing / it is snowing",
-      "type": "verb"
+      "type": "verb",
+      "hint": "En invierno nieva en las montañas."
     },
     {
       "word": "el clima",
       "translation": "climate",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El clima de esta ciudad es seco."
     },
     {
       "word": "preferido / preferida",
       "translation": "favorite / favourite",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi mes preferido es mayo y mi estación preferida es la primavera."
     }
   ]
 }

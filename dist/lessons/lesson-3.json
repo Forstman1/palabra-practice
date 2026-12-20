@@ -5,417 +5,500 @@
     {
       "word": "trabajar",
       "translation": "to work / work",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero trabajar en un hospital."
     },
     {
       "word": "trabajo",
       "translation": "I work",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Trabajo en una oficina."
     },
     {
       "word": "trabajas",
       "translation": "you work",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Trabajas en Madrid?"
     },
     {
       "word": "trabaja",
       "translation": "he works / she works",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Mi hermana trabaja en un banco."
     },
     {
       "word": "estudiar",
       "translation": "to study / study",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta estudiar español."
     },
     {
       "word": "estudio",
       "translation": "I study",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Estudio español en casa."
     },
     {
       "word": "estudias",
       "translation": "you study",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Estudias medicina?"
     },
     {
       "word": "estudia",
       "translation": "he studies / she studies",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Mi amigo estudia física."
     },
     {
       "word": "el trabajo",
       "translation": "work / job",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi trabajo está cerca de casa."
     },
     {
       "word": "los estudios",
       "translation": "studies",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mis estudios son importantes para mí."
     },
     {
       "word": "la profesión",
       "translation": "profession / occupation",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Cuál es tu profesión?"
     },
     {
       "word": "el estudiante / la estudiante",
       "translation": "student",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El estudiante y la estudiante leen."
     },
     {
       "word": "el médico / la médica",
       "translation": "doctor",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El médico y la médica trabajan en el hospital."
     },
     {
       "word": "el profesor / la profesora",
       "translation": "teacher",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El profesor y la profesora hablan español."
     },
     {
       "word": "el periodista / la periodista",
       "translation": "journalist",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El periodista escribe en el periódico."
     },
     {
       "word": "el camarero / la camarera",
       "translation": "waiter / waitress",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La camarera trabaja en un restaurante."
     },
     {
       "word": "el dependiente / la dependienta",
       "translation": "shop assistant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La dependienta trabaja en una tienda."
     },
     {
       "word": "el secretario / la secretaria",
       "translation": "secretary",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La secretaria trabaja en una oficina."
     },
     {
       "word": "el abogado / la abogada",
       "translation": "lawyer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La abogada trabaja en una empresa."
     },
     {
       "word": "el ingeniero / la ingeniera",
       "translation": "engineer",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El ingeniero trabaja en una empresa."
     },
     {
       "word": "el director / la directora",
       "translation": "director / manager",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La directora trabaja en una escuela."
     },
     {
       "word": "la oficina",
       "translation": "office",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajo en una oficina."
     },
     {
       "word": "el hospital",
       "translation": "hospital",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La médica trabaja en el hospital."
     },
     {
       "word": "la tienda",
       "translation": "shop / store",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Compro leche en la tienda."
     },
     {
       "word": "la escuela",
       "translation": "school",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La profesora trabaja en la escuela."
     },
     {
       "word": "el colegio",
       "translation": "school",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi hija estudia en el colegio."
     },
     {
       "word": "la universidad",
       "translation": "university",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Estudio en la universidad."
     },
     {
       "word": "el banco",
       "translation": "bank",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi hermana trabaja en un banco."
     },
     {
       "word": "el restaurante",
       "translation": "restaurant",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Comemos en un restaurante."
     },
     {
       "word": "el bar",
       "translation": "bar",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Tomamos café en el bar."
     },
     {
       "word": "el periódico",
       "translation": "newspaper",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Leo el periódico por la mañana."
     },
     {
       "word": "la empresa",
       "translation": "company",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajo en una empresa."
     },
     {
       "word": "el campo",
       "translation": "countryside / field",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi abuelo vive en el campo."
     },
     {
       "word": "la medicina",
       "translation": "medicine",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi hermana estudia medicina."
     },
     {
       "word": "la física",
       "translation": "physics",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Estudio física en la universidad."
     },
     {
       "word": "la psicología",
       "translation": "psychology",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Ella estudia psicología."
     },
     {
       "word": "vivir",
       "translation": "to live / live",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero vivir en España."
     },
     {
       "word": "vivo",
       "translation": "I live",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Vivo en Casablanca."
     },
     {
       "word": "vives",
       "translation": "you live",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Vives en Madrid?"
     },
     {
       "word": "vive",
       "translation": "he lives / she lives",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Mi amigo vive en Granada."
     },
     {
       "word": "la dirección",
       "translation": "address",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Cuál es tu dirección?"
     },
     {
       "word": "la calle",
       "translation": "street",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en la calle Mayor."
     },
     {
       "word": "la avenida",
       "translation": "avenue",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La tienda está en la avenida."
     },
     {
       "word": "la plaza",
       "translation": "square",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El café está en la plaza."
     },
     {
       "word": "el paseo",
       "translation": "avenue / promenade",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Caminamos por el paseo."
     },
     {
       "word": "el número",
       "translation": "number",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi casa es el número diez."
     },
     {
       "word": "la ciudad",
       "translation": "city",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Casablanca es una ciudad."
     },
     {
       "word": "el piso",
       "translation": "floor / apartment",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el segundo piso."
     },
     {
       "word": "el teléfono",
       "translation": "telephone / phone",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Tienes teléfono?"
     },
     {
       "word": "el móvil",
       "translation": "mobile phone / cell phone",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Mi móvil está en casa."
     },
     {
       "word": "tener",
       "translation": "to have / have",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero tener un móvil."
     },
     {
       "word": "tengo",
       "translation": "I have",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Tengo un hermano."
     },
     {
       "word": "tienes",
       "translation": "you have",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Tienes un teléfono?"
     },
     {
       "word": "tiene",
       "translation": "he has / she has",
-      "type": "verb"
+      "type": "verb",
+      "hint": "María tiene un móvil."
     },
     {
       "word": "veintiuno",
       "translation": "twenty-one / twenty one",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es veintiuno."
     },
     {
       "word": "veintidós",
       "translation": "twenty-two / twenty two",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es veintidós."
     },
     {
       "word": "treinta",
       "translation": "thirty",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es treinta."
     },
     {
       "word": "cuarenta",
       "translation": "forty",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es cuarenta."
     },
     {
       "word": "cincuenta",
       "translation": "fifty",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es cincuenta."
     },
     {
       "word": "sesenta",
       "translation": "sixty",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es sesenta."
     },
     {
       "word": "setenta",
       "translation": "seventy",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es setenta."
     },
     {
       "word": "ochenta",
       "translation": "eighty",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es ochenta."
     },
     {
       "word": "noventa",
       "translation": "ninety",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es noventa."
     },
     {
       "word": "cien",
       "translation": "one hundred / a hundred",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El número es cien."
     },
     {
       "word": "y",
       "translation": "and",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hablo español y francés."
     },
     {
       "word": "primero",
       "translation": "first",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el primero piso."
     },
     {
       "word": "segundo",
       "translation": "second",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el segundo piso."
     },
     {
       "word": "tercero",
       "translation": "third",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el tercero piso."
     },
     {
       "word": "cuarto",
       "translation": "fourth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el cuarto piso."
     },
     {
       "word": "quinto",
       "translation": "fifth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el quinto piso."
     },
     {
       "word": "sexto",
       "translation": "sixth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el sexto piso."
     },
     {
       "word": "séptimo",
       "translation": "seventh",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el séptimo piso."
     },
     {
       "word": "octavo",
       "translation": "eighth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el octavo piso."
     },
     {
       "word": "noveno",
       "translation": "ninth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el noveno piso."
     },
     {
       "word": "décimo",
       "translation": "tenth",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Vivo en el décimo piso."
     },
     {
       "word": "qué",
       "translation": "what",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Qué estudias?"
     },
     {
       "word": "cuál",
       "translation": "which / what",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Cuál es tu nombre?"
     },
     {
       "word": "dónde",
       "translation": "where",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Dónde trabajas?"
     },
     {
       "word": "en",
       "translation": "in / at",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajo en una oficina."
     },
     {
       "word": "un",
       "translation": "a / an",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Tengo un hermano."
     },
     {
       "word": "una",
       "translation": "a / an",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Tengo una hermana."
     },
     {
       "word": "o",
       "translation": "or",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "¿Estudias o trabajas?"
     },
     {
       "word": "pero",
       "translation": "but",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hablo francés, pero no alemán."
     }
   ]
 }

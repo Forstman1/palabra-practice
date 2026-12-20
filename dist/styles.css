@@ -204,3 +204,17 @@ body:has(dialog[open]) { overflow: hidden; }
 .saved-progress { padding: .75rem; border-radius: .6rem; color: #dcebcf; background: #293524; font-size: .82rem; line-height: 1.45; }
 .flashcard-face { border-radius: 1.15rem; box-shadow: 0 16px 45px #0002; }
 @media (max-width: 53rem) { .workspace { grid-template-areas: "heading" "sections" "setup" "practice"; } }
+
+.check-field { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .9rem; cursor: pointer; }
+.check-field input { width: 1.1rem; height: 1.1rem; accent-color: #b5cba4; }
+.letter-hint { margin: .5rem 0 1rem; padding: .75rem 1.1rem; border: 1px dashed #546748; border-radius: .8rem; font-size: 1.35rem; letter-spacing: .18em; font-variant-numeric: tabular-nums; color: #f2f5e9; text-align: center; }
+.review-badge { display: inline-block; margin: 0 0 .4rem; padding: .15rem .6rem; border-radius: 999px; background: #3a4a33; color: #d5dfc7; font-size: .75rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.study-list { list-style: none; margin: 0; padding: 0; counter-reset: study; }
+.study-item { padding-block: .9rem; border-top: 1px solid var(--line); counter-increment: study; }
+.study-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .7rem; }
+.study-head::before { content: counter(study); min-width: 1.5rem; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.study-word { font-size: 1.15rem; }
+.study-translation { color: #d5dfc7; }
+.study-kind { margin: .3rem 0 0 2.2rem; color: var(--muted); font-size: .85rem; }
+.dialog-body .study-example { margin: .4rem 0 0 2.2rem; padding-left: .7rem; border-left: 2px solid #546748; color: #f2f5e9; font-style: italic; }
+.heading-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .55rem; }

@@ -5,167 +5,200 @@
     {
       "word": "saber",
       "translation": "to know / to know how",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero saber nadar."
     },
     {
       "word": "sé",
       "translation": "I know / I know how",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Sé hablar inglés."
     },
     {
       "word": "sabes",
       "translation": "you know / you know how",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Sabes cocinar?"
     },
     {
       "word": "conocer",
       "translation": "to know / to be familiar with",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Quiero conocer México."
     },
     {
       "word": "conozco",
       "translation": "I know / I am familiar with",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Conozco a tu hermano."
     },
     {
       "word": "conoces",
       "translation": "you know / you are familiar with",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Conoces Madrid?"
     },
     {
       "word": "nadar",
       "translation": "to swim / swim",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta nadar en el mar."
     },
     {
       "word": "cantar",
       "translation": "to sing / sing",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Ella sabe cantar muy bien."
     },
     {
       "word": "conducir",
       "translation": "to drive / drive",
-      "type": "verb"
+      "type": "verb",
+      "hint": "¿Sabes conducir?"
     },
     {
       "word": "esquiar",
       "translation": "to ski / ski",
-      "type": "verb"
+      "type": "verb",
+      "hint": "No sé esquiar."
     },
     {
       "word": "pintar",
       "translation": "to paint / paint",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Mi hijo sabe pintar."
     },
     {
       "word": "bailar",
       "translation": "to dance / dance",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me encanta bailar salsa."
     },
     {
       "word": "cocinar",
       "translation": "to cook / cook",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Sé cocinar paella."
     },
     {
       "word": "viajar",
       "translation": "to travel / travel",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Me gusta viajar."
     },
     {
       "word": "bien",
       "translation": "well",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Hablo español bien."
     },
     {
       "word": "mal",
       "translation": "badly",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Canto muy mal."
     },
     {
       "word": "creer",
       "translation": "to believe / to think",
-      "type": "verb"
+      "type": "verb",
+      "hint": "Es difícil creer eso."
     },
     {
       "word": "interesante",
       "translation": "interesting",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El libro es interesante."
     },
     {
       "word": "importante",
       "translation": "important",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Es importante estudiar."
     },
     {
       "word": "bueno / buena",
       "translation": "good",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Es una buena idea."
     },
     {
       "word": "divertido / divertida",
       "translation": "fun / entertaining",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Bailar es divertido."
     },
     {
       "word": "difícil",
       "translation": "difficult / hard",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El ajedrez es difícil."
     },
     {
       "word": "necesario / necesaria",
       "translation": "necessary",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Es necesario practicar."
     },
     {
       "word": "malo / mala",
       "translation": "bad",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "No es una mala idea."
     },
     {
       "word": "aburrido / aburrida",
       "translation": "boring",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "La película es aburrida."
     },
     {
       "word": "fácil",
       "translation": "easy",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El español es fácil."
     },
     {
       "word": "útil",
       "translation": "useful",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El inglés es muy útil."
     },
     {
       "word": "demasiado",
       "translation": "too much / too",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Trabajas demasiado."
     },
     {
       "word": "el idioma",
       "translation": "language",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "El español es un idioma bonito."
     },
     {
       "word": "la informática",
       "translation": "computing / information technology",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Estudio informática."
     },
     {
       "word": "la cultura",
       "translation": "culture",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Me interesa la cultura española."
     },
     {
       "word": "el ajedrez",
       "translation": "chess",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Juego al ajedrez con mi padre."
     },
     {
       "word": "las cartas",
       "translation": "cards",
-      "type": "vocabulary"
+      "type": "vocabulary",
+      "hint": "Los domingos jugamos a las cartas."
     }
   ]
 }
